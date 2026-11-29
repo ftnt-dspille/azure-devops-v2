@@ -41,4 +41,4 @@ capture: setup
 
 live: setup
 	@test -n "$(INSTANCE)" || { echo "usage: make live INSTANCE=<pyfsr-alias>" >&2; exit 2; }
-	$(ENVRUN) ADO_RUN_TAG=$${ADO_RUN_TAG:-$$(date +%H%M%S)} $(PYTHON) -m pyfsr.connector_live --instance $(INSTANCE)
+	$(ENVRUN) env ADO_RUN_TAG=$${ADO_RUN_TAG:-$$(date +%H%M%S)} $(PYTHON) -m pyfsr.connector_live --instance $(INSTANCE)

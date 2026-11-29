@@ -60,6 +60,22 @@ OPS = {
     'execute_an_api_request': ('Execute API Request', 'generic', 'Calls any Azure DevOps REST endpoint of the organization with the connector credentials.'),
 }
 
+# Dropdown option operations (apiOperation targets): hidden from the playbook palette (visible false) and called
+# by the UI to fill a select. They are listed here so the generator knows their titles.
+OPTION_OPS = {
+    'list_project_options': ('Get Project Options (dropdown)', 'Lists the projects of the organization for the Project dropdown.'),
+    'list_user_options': ('Get User Options (dropdown)', 'Lists organization users (principal names) for the reviewer and user dropdowns.'),
+    'list_repository_options': ('Get Repository Options (dropdown)', 'Lists the repositories of the project (the Project sibling) for the Repository dropdown.'),
+    'list_branch_options': ('Get Branch Options (dropdown)', 'Lists the branches of the repository (or of a pipeline repository) for the Branch dropdown.'),
+    'list_pipeline_options': ('Get Pipeline Options (dropdown)', 'Lists the pipelines of the project for the Pipeline dropdown.'),
+    'list_pipeline_run_options': ('Get Pipeline Run Options (dropdown)', 'Lists the runs of the pipeline (the Pipeline sibling) for the Pipeline Run dropdown.'),
+    'list_pull_request_options': ('Get Pull Request Options (dropdown)', 'Lists the pull requests of the repository, or of the project, for the Pull Request dropdown.'),
+    'list_work_item_type_options': ('Get Work Item Type Options (dropdown)', 'Lists the work item types of the project for the Work Item Type dropdown.'),
+    'list_work_item_options': ('Get Work Item Options (dropdown)', 'Lists open work items of the project for the Work Item dropdown.'),
+    'list_service_connection_options': ('Get Service Connection Options (dropdown)', 'Lists the service connections of the project for the Service Connection dropdown.'),
+    'list_wiki_options': ('Get Wiki Options (dropdown)', 'Lists the wikis of the project for the Wiki dropdown.'),
+}
+
 JSON_TYPES = {dict, list, typing.Any}
 
 
@@ -81,7 +97,11 @@ def _ptype(annotation):
 
 def _param(name, field, annotation):
     ptype, options = _ptype(annotation)
+    picker = (field.json_schema_extra or {}) if isinstance(field.json_schema_extra, dict) else {}
     description = field.description or name.replace('_', ' ').capitalize()
+    if picker.get('apiOperation'):
+        # a dropdown: the options come from the hidden option operation (see OPTION_OPS)
+        ptype, options = picker.get('picker', 'select'), None
     entry = {
         'title': name.replace('_', ' ').title(),
         'name': name,
@@ -94,6 +114,10 @@ def _param(name, field, annotation):
     }
     if options is not None:
         entry['options'] = options
+    if picker.get('apiOperation'):
+        entry['apiOperation'] = picker['apiOperation']
+        if picker.get('apiOnchange'):
+            entry['apiOnchange'] = True
     if not field.is_required() and field.default not in (None, ...):
         entry['value'] = field.default
     return entry
@@ -102,7 +126,12 @@ def _param(name, field, annotation):
 def build() -> dict:
     operations = []
     for name, (model_in, _model_out) in OPERATION_MODELS.items():
-        title, category, description = OPS[name]
+        if name in OPTION_OPS:
+            title, description = OPTION_OPS[name]
+            category, visible = 'investigation', False
+        else:
+            title, category, description = OPS[name]
+            visible = True
         params = []
         for field_name, field in model_in.model_fields.items():
             params.append(_param(field_name, field, field.annotation))
@@ -116,6 +145,8 @@ def build() -> dict:
             'enabled': True,
             'parameters': params,
         })
+        if not visible:
+            operations[-1]['visible'] = False
     operations.sort(key=lambda o: o['operation'])
     return {'operations': operations}
 

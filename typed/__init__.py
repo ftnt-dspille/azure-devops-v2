@@ -46,4 +46,16 @@ OPERATION_MODELS = {
     'list_audit_log': (m.ListAuditLogIn, m.ListAuditLogOut),
     'update_user_access': (m.UpdateUserAccessIn, m.UpdateUserAccessOut),
     'execute_an_api_request': (m.ExecuteApiRequestIn, m.ExecuteApiRequestOut),
+    # dropdown options (hidden in info.json, returned as plain lists of strings)
+    'list_project_options': (m.ListProjectOptionsIn, m.PickerOptions),
+    'list_user_options': (m.ListUserOptionsIn, m.PickerOptions),
+    'list_repository_options': (m.ListRepositoryOptionsIn, m.PickerOptions),
+    'list_branch_options': (m.ListBranchOptionsIn, m.PickerOptions),
+    'list_pipeline_options': (m.ListPipelineOptionsIn, m.PickerOptions),
+    'list_pipeline_run_options': (m.ListPipelineRunOptionsIn, m.PickerOptions),
+    'list_pull_request_options': (m.ListPullRequestOptionsIn, m.PickerOptions),
+    'list_work_item_type_options': (m.ListWorkItemTypeOptionsIn, m.PickerOptions),
+    'list_work_item_options': (m.ListWorkItemOptionsIn, m.PickerOptions),
+    'list_service_connection_options': (m.ListServiceConnectionOptionsIn, m.PickerOptions),
+    'list_wiki_options': (m.ListWikiOptionsIn, m.PickerOptions),
 }

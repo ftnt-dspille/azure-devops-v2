@@ -2,7 +2,7 @@
   "calls": [
     {
       "body": {
-        "count": 3,
+        "count": 6,
         "value": [
           {
             "id": "9612a7ab-5d59-59bf-8a19-1d0cdf95782c",
@@ -45,6 +45,66 @@
             "webUrl": "https://dev.azure.com/<organization>/<project>/_git/<project>"
           },
           {
+            "id": "84e67f05-e51e-5b83-b022-891698f4d4c2",
+            "isDisabled": false,
+            "isInMaintenance": false,
+            "name": "example-live-r130123",
+            "project": {
+              "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+              "lastUpdateTime": "2000-01-01T18:39:07.76Z",
+              "name": "<project>",
+              "revision": 12,
+              "state": "wellFormed",
+              "url": "https://dev.azure.com/<organization>/_apis/projects/ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+              "visibility": "private"
+            },
+            "remoteUrl": "https://user@example.com/<organization>/<project>/_git/example-live-r130123",
+            "size": 0,
+            "sshUrl": "user@example.com:v3/<organization>/<project>/example-live-r130123",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/84e67f05-e51e-5b83-b022-891698f4d4c2",
+            "webUrl": "https://dev.azure.com/<organization>/<project>/_git/example-live-r130123"
+          },
+          {
+            "id": "e9bfc18c-6272-55ce-a096-6112672230f0",
+            "isDisabled": false,
+            "isInMaintenance": false,
+            "name": "example-live-r130920",
+            "project": {
+              "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+              "lastUpdateTime": "2000-01-01T18:39:07.76Z",
+              "name": "<project>",
+              "revision": 12,
+              "state": "wellFormed",
+              "url": "https://dev.azure.com/<organization>/_apis/projects/ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+              "visibility": "private"
+            },
+            "remoteUrl": "https://user@example.com/<organization>/<project>/_git/example-live-r130920",
+            "size": 0,
+            "sshUrl": "user@example.com:v3/<organization>/<project>/example-live-r130920",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/e9bfc18c-6272-55ce-a096-6112672230f0",
+            "webUrl": "https://dev.azure.com/<organization>/<project>/_git/example-live-r130920"
+          },
+          {
+            "id": "9b1fa0a7-5eb0-5406-b34f-e9e4c4683f10",
+            "isDisabled": false,
+            "isInMaintenance": false,
+            "name": "example-live-r131133",
+            "project": {
+              "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+              "lastUpdateTime": "2000-01-01T18:39:07.76Z",
+              "name": "<project>",
+              "revision": 12,
+              "state": "wellFormed",
+              "url": "https://dev.azure.com/<organization>/_apis/projects/ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+              "visibility": "private"
+            },
+            "remoteUrl": "https://user@example.com/<organization>/<project>/_git/example-live-r131133",
+            "size": 0,
+            "sshUrl": "user@example.com:v3/<organization>/<project>/example-live-r131133",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/9b1fa0a7-5eb0-5406-b34f-e9e4c4683f10",
+            "webUrl": "https://dev.azure.com/<organization>/<project>/_git/example-live-r131133"
+          },
+          {
             "defaultBranch": "refs/heads/main",
             "id": "dd02dd5d-fc84-556a-8f0f-4887d427e09b",
             "isDisabled": false,
@@ -75,7 +135,7 @@
   "op": "list_repositories",
   "params": {},
   "result": {
-    "count": 3,
+    "count": 6,
     "value": [
       {
         "id": "9612a7ab-5d59-59bf-8a19-1d0cdf95782c",
@@ -116,6 +176,66 @@
         "sshUrl": "user@example.com:v3/<organization>/<project>/<project>",
         "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/fd116e72-2477-5cf4-b429-54f3bfcbeeb2",
         "webUrl": "https://dev.azure.com/<organization>/<project>/_git/<project>"
+      },
+      {
+        "id": "84e67f05-e51e-5b83-b022-891698f4d4c2",
+        "isDisabled": false,
+        "isInMaintenance": false,
+        "name": "example-live-r130123",
+        "project": {
+          "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+          "lastUpdateTime": "2000-01-01T18:39:07.76Z",
+          "name": "<project>",
+          "revision": 12,
+          "state": "wellFormed",
+          "url": "https://dev.azure.com/<organization>/_apis/projects/ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+          "visibility": "private"
+        },
+        "remoteUrl": "https://user@example.com/<organization>/<project>/_git/example-live-r130123",
+        "size": 0,
+        "sshUrl": "user@example.com:v3/<organization>/<project>/example-live-r130123",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/84e67f05-e51e-5b83-b022-891698f4d4c2",
+        "webUrl": "https://dev.azure.com/<organization>/<project>/_git/example-live-r130123"
+      },
+      {
+        "id": "e9bfc18c-6272-55ce-a096-6112672230f0",
+        "isDisabled": false,
+        "isInMaintenance": false,
+        "name": "example-live-r130920",
+        "project": {
+          "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+          "lastUpdateTime": "2000-01-01T18:39:07.76Z",
+          "name": "<project>",
+          "revision": 12,
+          "state": "wellFormed",
+          "url": "https://dev.azure.com/<organization>/_apis/projects/ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+          "visibility": "private"
+        },
+        "remoteUrl": "https://user@example.com/<organization>/<project>/_git/example-live-r130920",
+        "size": 0,
+        "sshUrl": "user@example.com:v3/<organization>/<project>/example-live-r130920",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/e9bfc18c-6272-55ce-a096-6112672230f0",
+        "webUrl": "https://dev.azure.com/<organization>/<project>/_git/example-live-r130920"
+      },
+      {
+        "id": "9b1fa0a7-5eb0-5406-b34f-e9e4c4683f10",
+        "isDisabled": false,
+        "isInMaintenance": false,
+        "name": "example-live-r131133",
+        "project": {
+          "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+          "lastUpdateTime": "2000-01-01T18:39:07.76Z",
+          "name": "<project>",
+          "revision": 12,
+          "state": "wellFormed",
+          "url": "https://dev.azure.com/<organization>/_apis/projects/ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+          "visibility": "private"
+        },
+        "remoteUrl": "https://user@example.com/<organization>/<project>/_git/example-live-r131133",
+        "size": 0,
+        "sshUrl": "user@example.com:v3/<organization>/<project>/example-live-r131133",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/9b1fa0a7-5eb0-5406-b34f-e9e4c4683f10",
+        "webUrl": "https://dev.azure.com/<organization>/<project>/_git/example-live-r131133"
       },
       {
         "defaultBranch": "refs/heads/main",

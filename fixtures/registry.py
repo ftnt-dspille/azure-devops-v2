@@ -29,4 +29,8 @@ NO_404_PROBE: tuple = (
     "update_user_access",
     # a pipeline id that does not exist lists as an empty run list (HTTP 200), so no 404 mode exists live
     "list_pipeline_runs",
+    # dropdown options: a missing or unknown parent lists as an empty list, never a 404 (see pickers.py)
+    "list_branch_options", "list_pipeline_options", "list_pipeline_run_options", "list_project_options",
+    "list_pull_request_options", "list_repository_options", "list_service_connection_options",
+    "list_user_options", "list_wiki_options", "list_work_item_options", "list_work_item_type_options",
 )

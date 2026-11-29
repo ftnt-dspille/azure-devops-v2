@@ -2,8 +2,176 @@
   "calls": [
     {
       "body": {
-        "count": 4,
+        "count": 7,
         "value": [
+          {
+            "codeReviewId": 8,
+            "createdBy": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "creationDate": "2000-01-01T19:12:00.9929175Z",
+            "description": "Placeholder (example.com).",
+            "isDraft": false,
+            "lastMergeCommit": {
+              "commitId": "fc78cfbfaa205e439982a061eefee56bf2c298e7",
+              "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/fc78cfbfaa205e439982a061eefee56bf2c298e7"
+            },
+            "lastMergeSourceCommit": {
+              "commitId": "6fc8e9722a365fb7b959b3c19bc3cb35169d7ee0",
+              "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/6fc8e9722a365fb7b959b3c19bc3cb35169d7ee0"
+            },
+            "lastMergeTargetCommit": {
+              "commitId": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
+              "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/c3dc05bdf27c5d33a093b33bd8d785cbc6539407"
+            },
+            "mergeId": "47ed09a4-45d7-5117-9834-c887d59d5940",
+            "mergeStatus": "succeeded",
+            "pullRequestId": 8,
+            "repository": {
+              "id": "dd02dd5d-fc84-556a-8f0f-4887d427e09b",
+              "name": "sample-app",
+              "project": {
+                "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+                "lastUpdateTime": "0001-01-01T00:00:00",
+                "name": "<project>",
+                "state": "unchanged",
+                "visibility": "unchanged"
+              },
+              "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+            },
+            "reviewers": [],
+            "sourceRefName": "refs/heads/feature/second",
+            "status": "active",
+            "supportsIterations": true,
+            "targetRefName": "refs/heads/live-target-r131133",
+            "title": "Example live pull request r131133",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/8"
+          },
+          {
+            "codeReviewId": 6,
+            "createdBy": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "creationDate": "2000-01-01T19:01:48.4571361Z",
+            "description": "Placeholder (example.com).",
+            "isDraft": false,
+            "lastMergeSourceCommit": {
+              "commitId": "c17230d75a3d55b08e860d03115537f8655d527c",
+              "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/c17230d75a3d55b08e860d03115537f8655d527c"
+            },
+            "lastMergeTargetCommit": {
+              "commitId": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
+              "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/c3dc05bdf27c5d33a093b33bd8d785cbc6539407"
+            },
+            "mergeId": "fdf50c29-13da-521e-93bd-1ac31245ee44",
+            "mergeStatus": "queued",
+            "pullRequestId": 6,
+            "repository": {
+              "id": "dd02dd5d-fc84-556a-8f0f-4887d427e09b",
+              "name": "sample-app",
+              "project": {
+                "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+                "lastUpdateTime": "0001-01-01T00:00:00",
+                "name": "<project>",
+                "state": "unchanged",
+                "visibility": "unchanged"
+              },
+              "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+            },
+            "reviewers": [],
+            "sourceRefName": "refs/heads/feature/second",
+            "status": "active",
+            "supportsIterations": true,
+            "targetRefName": "refs/heads/main",
+            "title": "Example live pull request r130123",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/6"
+          },
+          {
+            "closedDate": "2000-01-01T18:53:49.4900058Z",
+            "codeReviewId": 5,
+            "createdBy": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "creationDate": "2000-01-01T18:52:22.4843389Z",
+            "description": "Updated placeholder (example.com).",
+            "isDraft": false,
+            "lastMergeSourceCommit": {
+              "commitId": "7b4eeaa8a0755fd4a792186d090cb8964d71a503",
+              "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/7b4eeaa8a0755fd4a792186d090cb8964d71a503"
+            },
+            "lastMergeTargetCommit": {
+              "commitId": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
+              "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/c3dc05bdf27c5d33a093b33bd8d785cbc6539407"
+            },
+            "mergeId": "6c9d3547-3de7-564b-bc2f-de467110d57f",
+            "pullRequestId": 5,
+            "repository": {
+              "id": "dd02dd5d-fc84-556a-8f0f-4887d427e09b",
+              "name": "sample-app",
+              "project": {
+                "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+                "lastUpdateTime": "0001-01-01T00:00:00",
+                "name": "<project>",
+                "state": "unchanged",
+                "visibility": "unchanged"
+              },
+              "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+            },
+            "reviewers": [
+              {
+                "_links": {
+                  "avatar": {
+                    "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+                  }
+                },
+                "displayName": "Dylan Spille",
+                "hasDeclined": false,
+                "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+                "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
+                "isFlagged": false,
+                "reviewerUrl": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/5/reviewers/90155a2e-9212-5b2a-94b2-d02956bafb62",
+                "uniqueName": "user@example.com",
+                "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62",
+                "vote": 0
+              }
+            ],
+            "sourceRefName": "refs/heads/feature/second",
+            "status": "abandoned",
+            "supportsIterations": true,
+            "targetRefName": "refs/heads/main",
+            "title": "Example capture pull request",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/5"
+          },
           {
             "closedDate": "2000-01-01T18:52:12.9032834Z",
             "codeReviewId": 4,
@@ -52,7 +220,7 @@
                     "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
                   }
                 },
-                "displayName": "Example User",
+                "displayName": "Dylan Spille",
                 "hasDeclined": false,
                 "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
                 "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
@@ -118,7 +286,7 @@
                     "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
                   }
                 },
-                "displayName": "Example User",
+                "displayName": "Dylan Spille",
                 "hasDeclined": false,
                 "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
                 "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
@@ -184,7 +352,7 @@
                     "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
                   }
                 },
-                "displayName": "Example User",
+                "displayName": "Dylan Spille",
                 "hasDeclined": false,
                 "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
                 "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
@@ -211,14 +379,14 @@
                 }
               },
               "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-              "displayName": "Example User",
+              "displayName": "Dylan Spille",
               "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
               "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
               "uniqueName": "user@example.com",
               "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62"
             },
             "creationDate": "2000-01-01T18:38:51.9455168Z",
-            "description": "Placeholder pull request (example.com).",
+            "description": "Updated placeholder (example.com).",
             "isDraft": false,
             "lastMergeCommit": {
               "commitId": "dc1b2552098e5602991c1d04916c0904ca861850",
@@ -254,7 +422,7 @@
                     "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
                   }
                 },
-                "displayName": "Example User",
+                "displayName": "Dylan Spille",
                 "hasDeclined": false,
                 "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
                 "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
@@ -286,8 +454,176 @@
     "top": 10
   },
   "result": {
-    "count": 4,
+    "count": 7,
     "value": [
+      {
+        "codeReviewId": 8,
+        "createdBy": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "displayName": "example-service-principal",
+          "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+          "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+        },
+        "creationDate": "2000-01-01T19:12:00.9929175Z",
+        "description": "Placeholder (example.com).",
+        "isDraft": false,
+        "lastMergeCommit": {
+          "commitId": "fc78cfbfaa205e439982a061eefee56bf2c298e7",
+          "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/fc78cfbfaa205e439982a061eefee56bf2c298e7"
+        },
+        "lastMergeSourceCommit": {
+          "commitId": "6fc8e9722a365fb7b959b3c19bc3cb35169d7ee0",
+          "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/6fc8e9722a365fb7b959b3c19bc3cb35169d7ee0"
+        },
+        "lastMergeTargetCommit": {
+          "commitId": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
+          "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/c3dc05bdf27c5d33a093b33bd8d785cbc6539407"
+        },
+        "mergeId": "47ed09a4-45d7-5117-9834-c887d59d5940",
+        "mergeStatus": "succeeded",
+        "pullRequestId": 8,
+        "repository": {
+          "id": "dd02dd5d-fc84-556a-8f0f-4887d427e09b",
+          "name": "sample-app",
+          "project": {
+            "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+            "lastUpdateTime": "0001-01-01T00:00:00",
+            "name": "<project>",
+            "state": "unchanged",
+            "visibility": "unchanged"
+          },
+          "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+        },
+        "reviewers": [],
+        "sourceRefName": "refs/heads/feature/second",
+        "status": "active",
+        "supportsIterations": true,
+        "targetRefName": "refs/heads/live-target-r131133",
+        "title": "Example live pull request r131133",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/8"
+      },
+      {
+        "codeReviewId": 6,
+        "createdBy": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "displayName": "example-service-principal",
+          "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+          "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+        },
+        "creationDate": "2000-01-01T19:01:48.4571361Z",
+        "description": "Placeholder (example.com).",
+        "isDraft": false,
+        "lastMergeSourceCommit": {
+          "commitId": "c17230d75a3d55b08e860d03115537f8655d527c",
+          "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/c17230d75a3d55b08e860d03115537f8655d527c"
+        },
+        "lastMergeTargetCommit": {
+          "commitId": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
+          "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/c3dc05bdf27c5d33a093b33bd8d785cbc6539407"
+        },
+        "mergeId": "fdf50c29-13da-521e-93bd-1ac31245ee44",
+        "mergeStatus": "queued",
+        "pullRequestId": 6,
+        "repository": {
+          "id": "dd02dd5d-fc84-556a-8f0f-4887d427e09b",
+          "name": "sample-app",
+          "project": {
+            "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+            "lastUpdateTime": "0001-01-01T00:00:00",
+            "name": "<project>",
+            "state": "unchanged",
+            "visibility": "unchanged"
+          },
+          "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+        },
+        "reviewers": [],
+        "sourceRefName": "refs/heads/feature/second",
+        "status": "active",
+        "supportsIterations": true,
+        "targetRefName": "refs/heads/main",
+        "title": "Example live pull request r130123",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/6"
+      },
+      {
+        "closedDate": "2000-01-01T18:53:49.4900058Z",
+        "codeReviewId": 5,
+        "createdBy": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "displayName": "example-service-principal",
+          "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+          "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+        },
+        "creationDate": "2000-01-01T18:52:22.4843389Z",
+        "description": "Updated placeholder (example.com).",
+        "isDraft": false,
+        "lastMergeSourceCommit": {
+          "commitId": "7b4eeaa8a0755fd4a792186d090cb8964d71a503",
+          "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/7b4eeaa8a0755fd4a792186d090cb8964d71a503"
+        },
+        "lastMergeTargetCommit": {
+          "commitId": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
+          "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/c3dc05bdf27c5d33a093b33bd8d785cbc6539407"
+        },
+        "mergeId": "6c9d3547-3de7-564b-bc2f-de467110d57f",
+        "pullRequestId": 5,
+        "repository": {
+          "id": "dd02dd5d-fc84-556a-8f0f-4887d427e09b",
+          "name": "sample-app",
+          "project": {
+            "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+            "lastUpdateTime": "0001-01-01T00:00:00",
+            "name": "<project>",
+            "state": "unchanged",
+            "visibility": "unchanged"
+          },
+          "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+        },
+        "reviewers": [
+          {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+              }
+            },
+            "displayName": "Dylan Spille",
+            "hasDeclined": false,
+            "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+            "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
+            "isFlagged": false,
+            "reviewerUrl": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/5/reviewers/90155a2e-9212-5b2a-94b2-d02956bafb62",
+            "uniqueName": "user@example.com",
+            "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62",
+            "vote": 0
+          }
+        ],
+        "sourceRefName": "refs/heads/feature/second",
+        "status": "abandoned",
+        "supportsIterations": true,
+        "targetRefName": "refs/heads/main",
+        "title": "Example capture pull request",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/5"
+      },
       {
         "closedDate": "2000-01-01T18:52:12.9032834Z",
         "codeReviewId": 4,
@@ -336,7 +672,7 @@
                 "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
               }
             },
-            "displayName": "Example User",
+            "displayName": "Dylan Spille",
             "hasDeclined": false,
             "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
             "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
@@ -402,7 +738,7 @@
                 "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
               }
             },
-            "displayName": "Example User",
+            "displayName": "Dylan Spille",
             "hasDeclined": false,
             "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
             "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
@@ -468,7 +804,7 @@
                 "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
               }
             },
-            "displayName": "Example User",
+            "displayName": "Dylan Spille",
             "hasDeclined": false,
             "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
             "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
@@ -495,14 +831,14 @@
             }
           },
           "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-          "displayName": "Example User",
+          "displayName": "Dylan Spille",
           "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
           "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
           "uniqueName": "user@example.com",
           "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62"
         },
         "creationDate": "2000-01-01T18:38:51.9455168Z",
-        "description": "Placeholder pull request (example.com).",
+        "description": "Updated placeholder (example.com).",
         "isDraft": false,
         "lastMergeCommit": {
           "commitId": "dc1b2552098e5602991c1d04916c0904ca861850",
@@ -538,7 +874,7 @@
                 "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
               }
             },
-            "displayName": "Example User",
+            "displayName": "Dylan Spille",
             "hasDeclined": false,
             "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
             "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",

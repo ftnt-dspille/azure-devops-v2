@@ -13,6 +13,7 @@ from typing import Any
 from connectors.core.connector import ConnectorError, get_logger
 
 from .connections import ZERO_OBJECT_ID, AzureDevOpsClient, check_guid, seg
+from .pickers import PICKER_OPERATIONS
 
 logger = get_logger('azure-devops-v2')
 
@@ -310,9 +311,12 @@ def create_pull_request(config, params):
         'targetRefName': 'refs/heads/' + _branch(params.get('target_branch') or 'main'),
         'isDraft': bool(params.get('is_draft')),
     }
-    if params.get('reviewers'):
-        names = [r.strip() for r in str(params['reviewers']).split(',') if r.strip()]
-        body['reviewers'] = [{'id': _identity_id(client, name), 'isRequired': False} for name in names]
+    reviewers = params.get('reviewers')
+    if reviewers:
+        # a multiselect arrives as a list; a text value is a comma-separated list
+        names = reviewers if isinstance(reviewers, list) else str(reviewers).split(',')
+        body['reviewers'] = [{'id': _identity_id(client, str(name).strip()), 'isRequired': False}
+                             for name in names if str(name).strip()]
     return client.request('POST', '/%s/_apis/git/repositories/%s/pullrequests' % (project, seg(repo, 'Repository')),
                           body=json.dumps(body))
 
@@ -571,6 +575,7 @@ OPERATIONS = {
     'revoke_service_connection_pipeline_access': revoke_service_connection_pipeline_access,
     'list_audit_log': list_audit_log, 'update_user_access': update_user_access,
     'execute_an_api_request': execute_an_api_request,
+    **PICKER_OPERATIONS,
 }
 
 

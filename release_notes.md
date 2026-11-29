@@ -1,5 +1,28 @@
 # Release notes
 
+## 3.1.0
+
+Dropdowns for existing objects. Every parameter that names an existing object the connector can look up is a
+dropdown (a FortiSOAR select, or a multiselect for reviewers), filled by a hidden option operation, so a user picks
+a project, repository, branch, pipeline, pipeline run, pull request, work item, work item type, service connection,
+wiki or user instead of typing an ID. Typed text and Jinja expressions still work (the parameters stay editable).
+
+- Eleven option operations (`list_project_options`, `list_user_options`, `list_repository_options`,
+  `list_branch_options`, `list_pipeline_options`, `list_pipeline_run_options`, `list_pull_request_options`,
+  `list_work_item_type_options`, `list_work_item_options`, `list_service_connection_options`, `list_wiki_options`).
+  They return plain lists of `Display [value]` strings, hidden from the playbook palette.
+- Cascading: repository follows project; branch follows repository (run pipeline follows the pipeline's YAML
+  repository); pipeline run follows pipeline; pull request follows repository (or the project); the others follow
+  project. A parent that is not set returns an empty list, not an error.
+- Picker values are stripped to the value before an operation runs (`connector.execute`), so `Display [value]`,
+  a bare value and a Jinja expression all work.
+- `create_pull_request.reviewers` is a multiselect; a comma-separated text value still works.
+- info.json is generated from the models; picker fields carry `apiOperation` (and `apiOnchange` where they
+  cascade) and the option operations carry `visible: false`.
+
+Live status: the option operations' recordings (success and 401 mocks) are pending a lab capture, so this release
+has not yet passed the coverage gate or a box run.
+
 ## 3.0.0
 
 Next major version of the Azure DevOps connector (stock 2.0.0), built to the v2 quality bar: pydantic input and

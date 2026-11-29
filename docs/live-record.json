@@ -1,46 +1,46 @@
 {
   "connector": "azure-devops-v2",
-  "version": "3.0.0",
-  "ops_total": 48,
+  "version": "3.1.0",
+  "ops_total": 59,
   "ops": [
     {
       "op": "list_projects",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:1"
     },
     {
       "op": "list_repositories",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:2"
     },
     {
       "op": "list_pipelines",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:3"
     },
     {
       "op": "list_pipeline_runs",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:4"
     },
     {
       "op": "get_pipeline_run",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:5"
     },
     {
       "op": "get_pipeline_run",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "expected-error",
       "note": null,
       "ref": "op:6",
@@ -48,63 +48,63 @@
     },
     {
       "op": "run_pipeline",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": "hosted agent job; ran on the lab org",
       "ref": "op:7"
     },
     {
       "op": "create_repository",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:8"
     },
     {
       "op": "update_repository",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:9"
     },
     {
       "op": "list_branches",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:10"
     },
     {
       "op": "create_branch",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:11"
     },
     {
       "op": "delete_branch",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:12"
     },
     {
       "op": "list_commits",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:13"
     },
     {
       "op": "get_commit",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:14"
     },
     {
       "op": "get_commit",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "expected-error",
       "note": null,
       "ref": "op:15",
@@ -112,14 +112,14 @@
     },
     {
       "op": "get_file_from_repository",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:16"
     },
     {
       "op": "get_file_from_repository",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "expected-error",
       "note": null,
       "ref": "op:17",
@@ -127,49 +127,49 @@
     },
     {
       "op": "create_new_file_in_repository",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:18"
     },
     {
       "op": "update_file_in_repository",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:19"
     },
     {
       "op": "push_repository",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:20"
     },
     {
       "op": "delete_existing_file_in_repository",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:21"
     },
     {
       "op": "list_pull_requests",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:22"
     },
     {
       "op": "get_pull_requests_by_id",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:23"
     },
     {
       "op": "get_pull_requests_by_id",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "expected-error",
       "note": null,
       "ref": "op:24",
@@ -177,49 +177,50 @@
     },
     {
       "op": "update_pull_request",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:25"
     },
     {
       "op": "list_pull_request_reviewers",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:26"
     },
     {
       "op": "add_pull_request_reviewer",
-      "version": "3.0.0",
-      "status": "ok",
+      "version": "3.1.0",
+      "status": "needs-provisioning",
       "note": null,
-      "ref": "op:27"
+      "ref": "op:27",
+      "reason": "missing: ADO_OWNER_UPN"
     },
     {
       "op": "list_pull_request_commits",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:28"
     },
     {
       "op": "create_pull_request_comment",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:29"
     },
     {
       "op": "list_pull_request_comment",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:30"
     },
     {
       "op": "create_branch",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:31",
@@ -227,42 +228,42 @@
     },
     {
       "op": "create_pull_request",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": "one open pull request per source and target, so each run opens it against its own target branch",
       "ref": "op:32"
     },
     {
       "op": "create_merge_request",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:33"
     },
     {
       "op": "list_users",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:34"
     },
     {
       "op": "create_work_item",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:35"
     },
     {
       "op": "get_work_item",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:36"
     },
     {
       "op": "get_work_item",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "expected-error",
       "note": null,
       "ref": "op:37",
@@ -270,86 +271,164 @@
     },
     {
       "op": "update_work_item",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:38"
     },
     {
       "op": "query_work_items",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:39"
     },
     {
       "op": "add_work_item_comment",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:40"
     },
     {
       "op": "list_work_item_comments",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:41"
     },
     {
       "op": "get_wiki_page",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:42"
     },
     {
       "op": "create_or_update_wiki_page",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:43"
     },
     {
       "op": "list_service_connections",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:44"
     },
     {
       "op": "revoke_service_connection_pipeline_access",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:45"
     },
     {
       "op": "list_audit_log",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "expected-error",
       "note": null,
       "ref": "op:46"
     },
     {
       "op": "update_user_access",
-      "version": "3.0.0",
-      "status": "expected-error",
+      "version": "3.1.0",
+      "status": "needs-provisioning",
       "note": null,
-      "ref": "op:47"
+      "ref": "op:47",
+      "reason": "missing: ADO_OWNER_UPN"
     },
     {
       "op": "execute_an_api_request",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "ok",
       "note": null,
       "ref": "op:48"
+    },
+    {
+      "op": "list_project_options",
+      "version": "3.1.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:49"
+    },
+    {
+      "op": "list_user_options",
+      "version": "3.1.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:50"
+    },
+    {
+      "op": "list_repository_options",
+      "version": "3.1.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:51"
+    },
+    {
+      "op": "list_branch_options",
+      "version": "3.1.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:52"
+    },
+    {
+      "op": "list_pipeline_options",
+      "version": "3.1.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:53"
+    },
+    {
+      "op": "list_pipeline_run_options",
+      "version": "3.1.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:54"
+    },
+    {
+      "op": "list_pull_request_options",
+      "version": "3.1.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:55"
+    },
+    {
+      "op": "list_work_item_type_options",
+      "version": "3.1.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:56"
+    },
+    {
+      "op": "list_work_item_options",
+      "version": "3.1.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:57"
+    },
+    {
+      "op": "list_service_connection_options",
+      "version": "3.1.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:58"
+    },
+    {
+      "op": "list_wiki_options",
+      "version": "3.1.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:59"
     }
   ],
   "branches": [
     {
       "branch": "incident_creates_work_item",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "finished",
       "expected_outcome": "created",
       "result": "live",
@@ -357,7 +436,7 @@
     },
     {
       "branch": "incident_work_item_refused",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "finished with error",
       "expected_outcome": "not_created",
       "result": "live",
@@ -365,7 +444,7 @@
     },
     {
       "branch": "pr_gate_awaiting_review",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "finished",
       "expected_outcome": "awaiting_review",
       "result": "live",
@@ -373,7 +452,7 @@
     },
     {
       "branch": "revoke_known_connection",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "finished",
       "expected_outcome": "revoked",
       "result": "live",
@@ -381,7 +460,7 @@
     },
     {
       "branch": "revoke_unknown_connection",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "status": "finished",
       "expected_outcome": "not_found",
       "result": "live",

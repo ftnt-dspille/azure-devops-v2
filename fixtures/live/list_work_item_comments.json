@@ -17,6 +17,158 @@
               "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
               "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
             },
+            "createdDate": "2000-01-01T19:41:33.743Z",
+            "format": "html",
+            "id": 8191717,
+            "mentions": [],
+            "modifiedBy": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "modifiedDate": "2000-01-01T19:41:33.743Z",
+            "renderedText": "",
+            "text": "Placeholder comment (example.com).",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1/comments/8191717",
+            "version": 1,
+            "workItemId": 1
+          },
+          {
+            "createdBy": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "createdDate": "2000-01-01T19:12:05.773Z",
+            "format": "html",
+            "id": 8191698,
+            "mentions": [],
+            "modifiedBy": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "modifiedDate": "2000-01-01T19:12:05.773Z",
+            "renderedText": "",
+            "text": "Placeholder comment (example.com).",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1/comments/8191698",
+            "version": 1,
+            "workItemId": 1
+          },
+          {
+            "createdBy": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "createdDate": "2000-01-01T19:09:54.14Z",
+            "format": "html",
+            "id": 8191691,
+            "mentions": [],
+            "modifiedBy": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "modifiedDate": "2000-01-01T19:09:54.14Z",
+            "renderedText": "",
+            "text": "Placeholder comment (example.com).",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1/comments/8191691",
+            "version": 1,
+            "workItemId": 1
+          },
+          {
+            "createdBy": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "createdDate": "2000-01-01T19:01:53.187Z",
+            "format": "html",
+            "id": 8191682,
+            "mentions": [],
+            "modifiedBy": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "modifiedDate": "2000-01-01T19:01:53.187Z",
+            "renderedText": "",
+            "text": "Placeholder comment (example.com).",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1/comments/8191682",
+            "version": 1,
+            "workItemId": 1
+          },
+          {
+            "createdBy": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
             "createdDate": "2000-01-01T18:52:25.977Z",
             "format": "html",
             "id": 8191675,
@@ -163,7 +315,7 @@
                 }
               },
               "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-              "displayName": "Example User",
+              "displayName": "Dylan Spille",
               "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
               "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
               "uniqueName": "user@example.com",
@@ -180,7 +332,7 @@
                 }
               },
               "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-              "displayName": "Example User",
+              "displayName": "Dylan Spille",
               "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
               "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
               "uniqueName": "user@example.com",
@@ -194,8 +346,8 @@
             "workItemId": 1
           }
         ],
-        "count": 5,
-        "totalCount": 5
+        "count": 9,
+        "totalCount": 9
       },
       "method": "GET",
       "path": "/<organization>/<project>/_apis/wit/workItems/1/comments",
@@ -209,6 +361,158 @@
   },
   "result": {
     "comments": [
+      {
+        "createdBy": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "displayName": "example-service-principal",
+          "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+          "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+        },
+        "createdDate": "2000-01-01T19:41:33.743Z",
+        "format": "html",
+        "id": 8191717,
+        "mentions": [],
+        "modifiedBy": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "displayName": "example-service-principal",
+          "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+          "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+        },
+        "modifiedDate": "2000-01-01T19:41:33.743Z",
+        "renderedText": "",
+        "text": "Placeholder comment (example.com).",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1/comments/8191717",
+        "version": 1,
+        "workItemId": 1
+      },
+      {
+        "createdBy": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "displayName": "example-service-principal",
+          "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+          "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+        },
+        "createdDate": "2000-01-01T19:12:05.773Z",
+        "format": "html",
+        "id": 8191698,
+        "mentions": [],
+        "modifiedBy": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "displayName": "example-service-principal",
+          "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+          "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+        },
+        "modifiedDate": "2000-01-01T19:12:05.773Z",
+        "renderedText": "",
+        "text": "Placeholder comment (example.com).",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1/comments/8191698",
+        "version": 1,
+        "workItemId": 1
+      },
+      {
+        "createdBy": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "displayName": "example-service-principal",
+          "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+          "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+        },
+        "createdDate": "2000-01-01T19:09:54.14Z",
+        "format": "html",
+        "id": 8191691,
+        "mentions": [],
+        "modifiedBy": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "displayName": "example-service-principal",
+          "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+          "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+        },
+        "modifiedDate": "2000-01-01T19:09:54.14Z",
+        "renderedText": "",
+        "text": "Placeholder comment (example.com).",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1/comments/8191691",
+        "version": 1,
+        "workItemId": 1
+      },
+      {
+        "createdBy": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "displayName": "example-service-principal",
+          "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+          "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+        },
+        "createdDate": "2000-01-01T19:01:53.187Z",
+        "format": "html",
+        "id": 8191682,
+        "mentions": [],
+        "modifiedBy": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "displayName": "example-service-principal",
+          "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+          "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+        },
+        "modifiedDate": "2000-01-01T19:01:53.187Z",
+        "renderedText": "",
+        "text": "Placeholder comment (example.com).",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1/comments/8191682",
+        "version": 1,
+        "workItemId": 1
+      },
       {
         "createdBy": {
           "_links": {
@@ -369,7 +673,7 @@
             }
           },
           "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-          "displayName": "Example User",
+          "displayName": "Dylan Spille",
           "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
           "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
           "uniqueName": "user@example.com",
@@ -386,7 +690,7 @@
             }
           },
           "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-          "displayName": "Example User",
+          "displayName": "Dylan Spille",
           "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
           "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
           "uniqueName": "user@example.com",
@@ -400,6 +704,6 @@
         "workItemId": 1
       }
     ],
-    "count": 5
+    "count": 9
   }
 }

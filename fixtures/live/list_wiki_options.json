@@ -1,0 +1,34 @@
+{
+  "calls": [
+    {
+      "body": {
+        "count": 1,
+        "value": [
+          {
+            "id": "0de244be-5325-5d1b-a51d-1cbb9cbca782",
+            "mappedPath": "/",
+            "name": "sample-wiki",
+            "projectId": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+            "remoteUrl": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_wiki/wikis/0de244be-5325-5d1b-a51d-1cbb9cbca782",
+            "repositoryId": "0de244be-5325-5d1b-a51d-1cbb9cbca782",
+            "type": "projectWiki",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wiki/wikis/0de244be-5325-5d1b-a51d-1cbb9cbca782",
+            "versions": [
+              {
+                "version": "wikiMaster"
+              }
+            ]
+          }
+        ]
+      },
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/wiki/wikis",
+      "status": 200
+    }
+  ],
+  "op": "list_wiki_options",
+  "params": {},
+  "result": [
+    "sample-wiki [0de244be-5325-5d1b-a51d-1cbb9cbca782]"
+  ]
+}

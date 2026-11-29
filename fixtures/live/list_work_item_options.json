@@ -1,0 +1,268 @@
+{
+  "calls": [
+    {
+      "body": {
+        "asOf": "2000-01-01T19:42:51.023Z",
+        "columns": [
+          {
+            "name": "ID",
+            "referenceName": "System.Id",
+            "url": "https://dev.azure.com/<organization>/_apis/wit/fields/System.Id"
+          }
+        ],
+        "queryResultType": "workItem",
+        "queryType": "flat",
+        "sortColumns": [
+          {
+            "descending": true,
+            "field": {
+              "name": "Changed Date",
+              "referenceName": "System.ChangedDate",
+              "url": "https://dev.azure.com/<organization>/_apis/wit/fields/System.ChangedDate"
+            }
+          }
+        ],
+        "workItems": [
+          {
+            "id": 1,
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1"
+          },
+          {
+            "id": 14,
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/14"
+          },
+          {
+            "id": 13,
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/13"
+          },
+          {
+            "id": 12,
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/12"
+          },
+          {
+            "id": 11,
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/11"
+          },
+          {
+            "id": 10,
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/10"
+          },
+          {
+            "id": 9,
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/9"
+          },
+          {
+            "id": 8,
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/8"
+          },
+          {
+            "id": 7,
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/7"
+          },
+          {
+            "id": 6,
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/6"
+          },
+          {
+            "id": 5,
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/5"
+          },
+          {
+            "id": 4,
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/4"
+          },
+          {
+            "id": 2,
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/2"
+          },
+          {
+            "id": 3,
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/3"
+          }
+        ]
+      },
+      "method": "POST",
+      "path": "/<organization>/<project>/_apis/wit/wiql",
+      "status": 200
+    },
+    {
+      "body": {
+        "count": 14,
+        "value": [
+          {
+            "commentVersionRef": {
+              "commentId": 8191717,
+              "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1/comments/8191717/versions/1",
+              "version": 1
+            },
+            "fields": {
+              "System.Title": "Example incident follow-up"
+            },
+            "id": 1,
+            "multilineFieldsFormat": {},
+            "rev": 10,
+            "url": "https://dev.azure.com/<organization>/_apis/wit/workItems/1"
+          },
+          {
+            "fields": {
+              "System.Title": "Example task"
+            },
+            "id": 2,
+            "multilineFieldsFormat": {},
+            "rev": 3,
+            "url": "https://dev.azure.com/<organization>/_apis/wit/workItems/2"
+          },
+          {
+            "fields": {
+              "System.Title": "Example captured task"
+            },
+            "id": 3,
+            "multilineFieldsFormat": {},
+            "rev": 1,
+            "url": "https://dev.azure.com/<organization>/_apis/wit/workItems/3"
+          },
+          {
+            "fields": {
+              "System.Title": "Example captured task"
+            },
+            "id": 4,
+            "multilineFieldsFormat": {},
+            "rev": 1,
+            "url": "https://dev.azure.com/<organization>/_apis/wit/workItems/4"
+          },
+          {
+            "fields": {
+              "System.Title": "Example captured task"
+            },
+            "id": 5,
+            "multilineFieldsFormat": {},
+            "rev": 1,
+            "url": "https://dev.azure.com/<organization>/_apis/wit/workItems/5"
+          },
+          {
+            "fields": {
+              "System.Title": "Example captured task"
+            },
+            "id": 6,
+            "multilineFieldsFormat": {},
+            "rev": 1,
+            "url": "https://dev.azure.com/<organization>/_apis/wit/workItems/6"
+          },
+          {
+            "fields": {
+              "System.Title": "Example live task r130123"
+            },
+            "id": 7,
+            "multilineFieldsFormat": {},
+            "rev": 1,
+            "url": "https://dev.azure.com/<organization>/_apis/wit/workItems/7"
+          },
+          {
+            "commentVersionRef": {
+              "commentId": 8191683,
+              "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/8/comments/8191683/versions/1",
+              "version": 1
+            },
+            "fields": {
+              "System.Title": "Example incident r130404"
+            },
+            "id": 8,
+            "multilineFieldsFormat": {},
+            "rev": 2,
+            "url": "https://dev.azure.com/<organization>/_apis/wit/workItems/8"
+          },
+          {
+            "commentVersionRef": {
+              "commentId": 8191689,
+              "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/9/comments/8191689/versions/1",
+              "version": 1
+            },
+            "fields": {
+              "System.Title": "Example incident r130542"
+            },
+            "id": 9,
+            "multilineFieldsFormat": {},
+            "rev": 2,
+            "url": "https://dev.azure.com/<organization>/_apis/wit/workItems/9"
+          },
+          {
+            "fields": {
+              "System.Title": "Example live task r130920"
+            },
+            "id": 10,
+            "multilineFieldsFormat": {},
+            "rev": 1,
+            "url": "https://dev.azure.com/<organization>/_apis/wit/workItems/10"
+          },
+          {
+            "commentVersionRef": {
+              "commentId": 8191696,
+              "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/11/comments/8191696/versions/1",
+              "version": 1
+            },
+            "fields": {
+              "System.Title": "Example incident r130920"
+            },
+            "id": 11,
+            "multilineFieldsFormat": {},
+            "rev": 2,
+            "url": "https://dev.azure.com/<organization>/_apis/wit/workItems/11"
+          },
+          {
+            "fields": {
+              "System.Title": "Example live task r131133"
+            },
+            "id": 12,
+            "multilineFieldsFormat": {},
+            "rev": 1,
+            "url": "https://dev.azure.com/<organization>/_apis/wit/workItems/12"
+          },
+          {
+            "commentVersionRef": {
+              "commentId": 8191699,
+              "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/13/comments/8191699/versions/1",
+              "version": 1
+            },
+            "fields": {
+              "System.Title": "Example incident r131133"
+            },
+            "id": 13,
+            "multilineFieldsFormat": {},
+            "rev": 2,
+            "url": "https://dev.azure.com/<organization>/_apis/wit/workItems/13"
+          },
+          {
+            "fields": {
+              "System.Title": "Example captured task"
+            },
+            "id": 14,
+            "multilineFieldsFormat": {},
+            "rev": 1,
+            "url": "https://dev.azure.com/<organization>/_apis/wit/workItems/14"
+          }
+        ]
+      },
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/wit/workitems",
+      "status": 200
+    }
+  ],
+  "op": "list_work_item_options",
+  "params": {},
+  "result": [
+    "Example incident follow-up [1]",
+    "Example task [2]",
+    "Example captured task [3]",
+    "Example captured task [4]",
+    "Example captured task [5]",
+    "Example captured task [6]",
+    "Example live task r130123 [7]",
+    "Example incident r130404 [8]",
+    "Example incident r130542 [9]",
+    "Example live task r130920 [10]",
+    "Example incident r130920 [11]",
+    "Example live task r131133 [12]",
+    "Example incident r131133 [13]",
+    "Example captured task [14]"
+  ]
+}

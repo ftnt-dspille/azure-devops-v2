@@ -2,7 +2,7 @@
   "calls": [
     {
       "body": {
-        "count": 3,
+        "count": 4,
         "value": [
           {
             "creator": {
@@ -12,7 +12,7 @@
                 }
               },
               "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-              "displayName": "Example User",
+              "displayName": "Dylan Spille",
               "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
               "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
               "uniqueName": "user@example.com",
@@ -30,15 +30,33 @@
                 }
               },
               "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-              "displayName": "Example User",
+              "displayName": "Dylan Spille",
               "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
               "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
               "uniqueName": "user@example.com",
               "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62"
             },
             "name": "refs/heads/feature/second",
-            "objectId": "ff60a99ea06d52baaf555380e14897f6221555b6",
+            "objectId": "adbdff4d11e35ba7a7c071203c11958cc02384dc",
             "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/refs?filter=heads%2Ffeature%2Fsecond"
+          },
+          {
+            "creator": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "name": "refs/heads/live-target-r131133",
+            "objectId": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/refs?filter=heads%2Flive-target-r131133"
           },
           {
             "creator": {
@@ -48,7 +66,7 @@
                 }
               },
               "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-              "displayName": "Example User",
+              "displayName": "Dylan Spille",
               "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
               "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
               "uniqueName": "user@example.com",
@@ -71,7 +89,7 @@
     "top": 20
   },
   "result": {
-    "count": 3,
+    "count": 4,
     "value": [
       {
         "creator": {
@@ -81,7 +99,7 @@
             }
           },
           "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-          "displayName": "Example User",
+          "displayName": "Dylan Spille",
           "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
           "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
           "uniqueName": "user@example.com",
@@ -99,15 +117,33 @@
             }
           },
           "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-          "displayName": "Example User",
+          "displayName": "Dylan Spille",
           "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
           "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
           "uniqueName": "user@example.com",
           "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62"
         },
         "name": "refs/heads/feature/second",
-        "objectId": "ff60a99ea06d52baaf555380e14897f6221555b6",
+        "objectId": "adbdff4d11e35ba7a7c071203c11958cc02384dc",
         "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/refs?filter=heads%2Ffeature%2Fsecond"
+      },
+      {
+        "creator": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "displayName": "example-service-principal",
+          "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+          "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+        },
+        "name": "refs/heads/live-target-r131133",
+        "objectId": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/refs?filter=heads%2Flive-target-r131133"
       },
       {
         "creator": {
@@ -117,7 +153,7 @@
             }
           },
           "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-          "displayName": "Example User",
+          "displayName": "Dylan Spille",
           "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
           "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
           "uniqueName": "user@example.com",

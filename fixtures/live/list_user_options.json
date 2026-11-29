@@ -1,0 +1,136 @@
+{
+  "calls": [
+    {
+      "body": {
+        "count": 4,
+        "value": [
+          {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOmY0M2QxNmMxLTViOTMtNDBjZS04ZWY3LWUxYjg4NzNmZTJkMQ"
+              },
+              "membershipState": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/MembershipStates/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOmY0M2QxNmMxLTViOTMtNDBjZS04ZWY3LWUxYjg4NzNmZTJkMQ"
+              },
+              "memberships": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Memberships/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOmY0M2QxNmMxLTViOTMtNDBjZS04ZWY3LWUxYjg4NzNmZTJkMQ"
+              },
+              "self": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Users/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOmY0M2QxNmMxLTViOTMtNDBjZS04ZWY3LWUxYjg4NzNmZTJkMQ"
+              },
+              "storageKey": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/StorageKeys/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOmY0M2QxNmMxLTViOTMtNDBjZS04ZWY3LWUxYjg4NzNmZTJkMQ"
+              }
+            },
+            "descriptor": "svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOmY0M2QxNmMxLTViOTMtNDBjZS04ZWY3LWUxYjg4NzNmZTJkMQ",
+            "displayName": "<project> Build Service (<organization>)",
+            "domain": "Build",
+            "mailAddress": "",
+            "origin": "vsts",
+            "originId": "72d2e321-3132-567d-bfc8-e9813079efd6",
+            "principalName": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+            "subjectKind": "user",
+            "url": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Users/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOmY0M2QxNmMxLTViOTMtNDBjZS04ZWY3LWUxYjg4NzNmZTJkMQ"
+          },
+          {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOjE1MzUyZjIzLWI0YzktNDJjOC1iZjIxLTE4YjA0ODVjN2FiMw"
+              },
+              "membershipState": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/MembershipStates/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOjE1MzUyZjIzLWI0YzktNDJjOC1iZjIxLTE4YjA0ODVjN2FiMw"
+              },
+              "memberships": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Memberships/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOjE1MzUyZjIzLWI0YzktNDJjOC1iZjIxLTE4YjA0ODVjN2FiMw"
+              },
+              "self": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Users/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOjE1MzUyZjIzLWI0YzktNDJjOC1iZjIxLTE4YjA0ODVjN2FiMw"
+              },
+              "storageKey": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/StorageKeys/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOjE1MzUyZjIzLWI0YzktNDJjOC1iZjIxLTE4YjA0ODVjN2FiMw"
+              }
+            },
+            "descriptor": "svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOjE1MzUyZjIzLWI0YzktNDJjOC1iZjIxLTE4YjA0ODVjN2FiMw",
+            "displayName": "Project Collection Build Service (P51729ede-02e6-5feb-922d-a2f82100b79e)",
+            "domain": "Build",
+            "mailAddress": "",
+            "origin": "vsts",
+            "originId": "33004fe8-25b7-5557-a176-84270aef039a",
+            "principalName": "51729ede-02e6-5feb-922d-a2f82100b79e",
+            "subjectKind": "user",
+            "url": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Users/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOjE1MzUyZjIzLWI0YzktNDJjOC1iZjIxLTE4YjA0ODVjN2FiMw"
+          },
+          {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/svc.MTUzNTJmMjMtYjRjOS00MmM4LWJmMjEtMThiMDQ4NWM3YWIzOkFnZW50UG9vbDo5NWYyMDVjMi1lNWMwLTRjMGItODFiNy0xOTE2ZTQzZDE2M2E"
+              },
+              "membershipState": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/MembershipStates/svc.MTUzNTJmMjMtYjRjOS00MmM4LWJmMjEtMThiMDQ4NWM3YWIzOkFnZW50UG9vbDo5NWYyMDVjMi1lNWMwLTRjMGItODFiNy0xOTE2ZTQzZDE2M2E"
+              },
+              "memberships": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Memberships/svc.MTUzNTJmMjMtYjRjOS00MmM4LWJmMjEtMThiMDQ4NWM3YWIzOkFnZW50UG9vbDo5NWYyMDVjMi1lNWMwLTRjMGItODFiNy0xOTE2ZTQzZDE2M2E"
+              },
+              "self": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Users/svc.MTUzNTJmMjMtYjRjOS00MmM4LWJmMjEtMThiMDQ4NWM3YWIzOkFnZW50UG9vbDo5NWYyMDVjMi1lNWMwLTRjMGItODFiNy0xOTE2ZTQzZDE2M2E"
+              },
+              "storageKey": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/StorageKeys/svc.MTUzNTJmMjMtYjRjOS00MmM4LWJmMjEtMThiMDQ4NWM3YWIzOkFnZW50UG9vbDo5NWYyMDVjMi1lNWMwLTRjMGItODFiNy0xOTE2ZTQzZDE2M2E"
+              }
+            },
+            "descriptor": "svc.MTUzNTJmMjMtYjRjOS00MmM4LWJmMjEtMThiMDQ4NWM3YWIzOkFnZW50UG9vbDo5NWYyMDVjMi1lNWMwLTRjMGItODFiNy0xOTE2ZTQzZDE2M2E",
+            "displayName": "Agent Pool Service (9)",
+            "domain": "AgentPool",
+            "mailAddress": "",
+            "origin": "vsts",
+            "originId": "bf332152-307f-5f86-a006-e137a79cb51d",
+            "principalName": "c3d53a0b-f977-5e43-b302-9827829229c3",
+            "subjectKind": "user",
+            "url": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Users/svc.MTUzNTJmMjMtYjRjOS00MmM4LWJmMjEtMThiMDQ4NWM3YWIzOkFnZW50UG9vbDo5NWYyMDVjMi1lNWMwLTRjMGItODFiNy0xOTE2ZTQzZDE2M2E"
+          },
+          {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+              },
+              "membershipState": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/MembershipStates/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+              },
+              "memberships": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Memberships/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+              },
+              "self": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Users/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+              },
+              "storageKey": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/StorageKeys/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+              }
+            },
+            "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+            "directoryAlias": "<organization>",
+            "displayName": "Dylan Spille",
+            "domain": "99489d42-f0f6-5385-ac01-2ce096dde3ef",
+            "mailAddress": "user@example.com",
+            "metaType": "member",
+            "origin": "aad",
+            "originId": "d44cd84b-be78-5671-b92f-6bd6083b2ca0",
+            "principalName": "user@example.com",
+            "subjectKind": "user",
+            "url": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Users/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+          }
+        ]
+      },
+      "method": "GET",
+      "path": "@vssps.dev.azure.com/<organization>/_apis/graph/users",
+      "status": 200
+    }
+  ],
+  "op": "list_user_options",
+  "params": {},
+  "result": [
+    "<project> Build Service (<organization>) [ab84a180-abd8-5445-bc1e-5b5d2f118e46]",
+    "Project Collection Build Service (P51729ede-02e6-5feb-922d-a2f82100b79e) [51729ede-02e6-5feb-922d-a2f82100b79e]",
+    "Agent Pool Service (9) [c3d53a0b-f977-5e43-b302-9827829229c3]",
+    "Dylan Spille [user@example.com]"
+  ]
+}

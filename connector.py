@@ -10,6 +10,7 @@ import json
 from connectors.core.connector import Connector, ConnectorError, get_logger
 
 from .operations import OPERATIONS, check_health as _check_health
+from .pickers import unpick_params
 from .typed import OPERATION_MODELS
 
 logger = get_logger('azure-devops-v2')
@@ -38,7 +39,7 @@ class AzureDevOpsV2(Connector):
         handler = OPERATIONS.get(operation)
         if handler is None:
             raise ConnectorError('Unsupported operation: %s' % operation)
-        cleaned = _clean(params)
+        cleaned = _clean(unpick_params(params))
         model_in, _ = OPERATION_MODELS[operation]
         try:
             validated = model_in.model_validate(cleaned)

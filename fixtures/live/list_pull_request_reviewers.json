@@ -10,7 +10,7 @@
                 "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
               }
             },
-            "displayName": "Example User",
+            "displayName": "Dylan Spille",
             "hasDeclined": false,
             "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
             "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
@@ -41,7 +41,7 @@
             "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
           }
         },
-        "displayName": "Example User",
+        "displayName": "Dylan Spille",
         "hasDeclined": false,
         "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
         "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",

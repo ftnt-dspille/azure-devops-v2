@@ -8,14 +8,14 @@
             "author": {
               "date": "2000-01-01T18:38:50Z",
               "email": "user@example.com",
-              "name": "Example User"
+              "name": "Dylan Spille"
             },
             "comment": "Example change to greet",
             "commitId": "a79e7f0e94855ee4882794a37dab07afaca9b6de",
             "committer": {
               "date": "2000-01-01T18:38:50Z",
               "email": "user@example.com",
-              "name": "Example User"
+              "name": "Dylan Spille"
             },
             "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/a79e7f0e94855ee4882794a37dab07afaca9b6de"
           }
@@ -38,14 +38,14 @@
         "author": {
           "date": "2000-01-01T18:38:50Z",
           "email": "user@example.com",
-          "name": "Example User"
+          "name": "Dylan Spille"
         },
         "comment": "Example change to greet",
         "commitId": "a79e7f0e94855ee4882794a37dab07afaca9b6de",
         "committer": {
           "date": "2000-01-01T18:38:50Z",
           "email": "user@example.com",
-          "name": "Example User"
+          "name": "Dylan Spille"
         },
         "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/a79e7f0e94855ee4882794a37dab07afaca9b6de"
       }

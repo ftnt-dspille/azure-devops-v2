@@ -18,7 +18,7 @@
                 }
               },
               "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-              "displayName": "Example User",
+              "displayName": "Dylan Spille",
               "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
               "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
               "uniqueName": "user@example.com",
@@ -75,7 +75,7 @@
             }
           },
           "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-          "displayName": "Example User",
+          "displayName": "Dylan Spille",
           "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
           "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
           "uniqueName": "user@example.com",

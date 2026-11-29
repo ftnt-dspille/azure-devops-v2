@@ -8,9 +8,9 @@ they drift.
 """
 from __future__ import annotations
 
-from typing import Any, Literal, Optional
+from typing import Any, Literal, Optional, Union
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, RootModel
 
 Out = ConfigDict(extra='allow')
 
@@ -23,12 +23,31 @@ class _Out(BaseModel):
     model_config = ConfigDict(extra='allow')
 
 
+class _Picker(BaseModel):
+    """Input of a dropdown option operation: the sibling values the UI passes are ignored when not used."""
+    model_config = ConfigDict(extra='ignore')
+
+
+def Pick(option_op: str, description: str, default=..., *, cascade: bool = True, multi: bool = False):
+    """A parameter that names an existing object: info.json gets a select (or multiselect) whose options come from
+    the hidden option operation. cascade=True re-calls the option operation when a sibling changes (apiOnchange).
+    The connector still accepts a typed value or a Jinja expression (editable stays true)."""
+    extra = {'apiOperation': option_op, 'picker': 'multiselect' if multi else 'select'}
+    if cascade:
+        extra['apiOnchange'] = True
+    return Field(default, description=description, json_schema_extra=extra)
+
+
+class PickerOptions(RootModel[list[str]]):
+    """What an option operation returns: a plain list of 'Display [value]' strings (or bare values)."""
+
+
 # ---------------------------------------------------------------- shared
-Project = Field(None, description='Project name or ID. Leave empty to use the Default Project configured on the connector.')
-RepositoryId = Field(..., description='Repository name or ID.')
-Branch = Field(..., description='Branch name, for example main or feature/example. The refs/heads/ prefix is optional.')
-PullRequestId = Field(..., description='Pull request ID.')
-WorkItemId = Field(..., description='Work item ID.')
+Project = Pick('list_project_options', 'Project name or ID. Leave empty to use the Default Project configured on the connector.', None, cascade=False)
+RepositoryId = Pick('list_repository_options', 'Repository of the project, by name or ID.')
+Branch = Pick('list_branch_options', 'Branch name, for example main or feature/example. The refs/heads/ prefix is optional.')
+PullRequestId = Pick('list_pull_request_options', 'Pull request ID.')
+WorkItemId = Pick('list_work_item_options', 'Work item ID.')
 Top = Field(100, description='Maximum number of items to return (1 to 1000).', ge=1, le=1000)
 
 
@@ -45,7 +64,7 @@ class ListPipelinesOut(_Out):
 
 class ListPipelineRunsIn(_In):
     project: Optional[str] = Project
-    pipeline_id: int = Field(..., description='Pipeline ID.')
+    pipeline_id: int = Pick('list_pipeline_options', 'Pipeline ID.')
     top: int = Top
 
 
@@ -56,8 +75,8 @@ class ListPipelineRunsOut(_Out):
 
 class GetPipelineRunIn(_In):
     project: Optional[str] = Project
-    pipeline_id: int = Field(..., description='Pipeline ID.')
-    run_id: int = Field(..., description='Run ID.')
+    pipeline_id: int = Pick('list_pipeline_options', 'Pipeline ID.')
+    run_id: int = Pick('list_pipeline_run_options', 'Pipeline run ID.')
 
 
 class GetPipelineRunOut(_Out):
@@ -68,8 +87,8 @@ class GetPipelineRunOut(_Out):
 
 class RunPipelineIn(_In):
     project: Optional[str] = Project
-    pipeline_id: int = Field(..., description='Pipeline ID.')
-    branch: Optional[str] = Field(None, description='Branch to run, for example main. Leave empty for the default branch.')
+    pipeline_id: int = Pick('list_pipeline_options', 'Pipeline ID.')
+    branch: Optional[str] = Pick('list_branch_options', 'Branch to run, for example main. Leave empty for the default branch.', None)
     variables: Optional[dict[str, Any]] = Field(None, description='Pipeline variables as a JSON object (name to value).')
 
 
@@ -139,7 +158,7 @@ class CreateBranchIn(_In):
     project: Optional[str] = Project
     repository_id: str = RepositoryId
     branch: str = Field(..., description='New branch name.')
-    source_branch: str = Field('main', description='Existing branch to start from.')
+    source_branch: str = Pick('list_branch_options', 'Existing branch to start from.', 'main')
 
 
 class RefUpdateOut(_Out):
@@ -150,13 +169,13 @@ class RefUpdateOut(_Out):
 class DeleteBranchIn(_In):
     project: Optional[str] = Project
     repository_id: str = RepositoryId
-    branch: str = Field(..., description='Branch to delete.')
+    branch: str = Pick('list_branch_options', 'Branch to delete.')
 
 
 class ListCommitsIn(_In):
     project: Optional[str] = Project
     repository_id: str = RepositoryId
-    branch: Optional[str] = Field(None, description='Branch to list commits from. Leave empty for the default branch.')
+    branch: Optional[str] = Pick('list_branch_options', 'Branch to list commits from. Leave empty for the default branch.', None)
     top: int = Top
 
 
@@ -180,7 +199,7 @@ class GetCommitOut(_Out):
 class GetFileIn(_In):
     project: Optional[str] = Project
     repository_id: str = RepositoryId
-    branch: str = Field('main', description='Branch to read from.')
+    branch: str = Pick('list_branch_options', 'Branch to read from.', 'main')
     path: str = Field(..., description='File path in the repository, for example /README.md.')
 
 
@@ -248,11 +267,11 @@ class PullRequestOut(_Out):
 class CreatePullRequestIn(_In):
     project: Optional[str] = Project
     repository_id: str = RepositoryId
-    source_branch: str = Field(..., description='Source branch.')
-    target_branch: str = Field('main', description='Target branch.')
+    source_branch: str = Pick('list_branch_options', 'Source branch.')
+    target_branch: str = Pick('list_branch_options', 'Target branch.', 'main')
     title: str = Field(..., description='Pull request title.')
     description: Optional[str] = Field(None, description='Pull request description.')
-    reviewers: Optional[str] = Field(None, description='Comma-separated reviewers (display name, UPN or ID).')
+    reviewers: Optional[Union[list[str], str]] = Pick('list_user_options', 'Reviewers (multiselect); a comma-separated text list is also accepted.', None, cascade=False, multi=True)
     is_draft: bool = Field(False, description='Create as a draft.')
 
 
@@ -281,7 +300,7 @@ class AddReviewerIn(_In):
     project: Optional[str] = Project
     repository_id: str = RepositoryId
     pull_request_id: int = PullRequestId
-    reviewer: str = Field(..., description='Reviewer display name, UPN or identity ID.')
+    reviewer: str = Pick('list_user_options', 'Reviewer (user principal name or identity ID).', cascade=False)
     is_required: bool = Field(False, description='Required reviewer.')
 
 
@@ -346,7 +365,7 @@ class ListUsersOut(_Out):
 # ---------------------------------------------------------------- work items
 class CreateWorkItemIn(_In):
     project: Optional[str] = Project
-    work_item_type: str = Field(..., description='Work item type, for example Issue, Task or Epic (as the process allows).')
+    work_item_type: str = Pick('list_work_item_type_options', 'Work item type, for example Issue, Task or Epic (as the process allows).')
     title: str = Field(..., description='Title.')
     description: Optional[str] = Field(None, description='Description (HTML or text).')
     fields: Optional[dict[str, Any]] = Field(None, description='Other fields as a JSON object, for example '
@@ -407,7 +426,7 @@ class ListWorkItemCommentsOut(_Out):
 # ---------------------------------------------------------------- wiki
 class GetWikiPageIn(_In):
     project: Optional[str] = Project
-    wiki_id: str = Field(..., description='Wiki ID or name.')
+    wiki_id: str = Pick('list_wiki_options', 'Wiki.')
     path: str = Field('/Home', description='Page path, for example /Home.')
 
 
@@ -418,7 +437,7 @@ class WikiPageOut(_Out):
 
 class CreateOrUpdateWikiPageIn(_In):
     project: Optional[str] = Project
-    wiki_id: str = Field(..., description='Wiki ID or name.')
+    wiki_id: str = Pick('list_wiki_options', 'Wiki.')
     path: str = Field(..., description='Page path, for example /Runbooks/Triage.')
     content: str = Field(..., description='Page content (Markdown).')
 
@@ -436,7 +455,7 @@ class ListServiceConnectionsOut(_Out):
 
 class RevokePipelineAccessIn(_In):
     project: Optional[str] = Project
-    service_connection_id: str = Field(..., description='Service connection ID (GUID).')
+    service_connection_id: str = Pick('list_service_connection_options', 'Service connection.')
     authorized: bool = Field(False, description='False removes access for all pipelines; true grants it to all.')
 
 
@@ -459,7 +478,7 @@ class ListAuditLogOut(_Out):
 
 
 class UpdateUserAccessIn(_In):
-    user: str = Field(..., description='User principal name, display name or identity GUID.')
+    user: str = Pick('list_user_options', 'User (principal name or identity GUID).', cascade=False)
     access_level: Literal['express', 'stakeholder', 'none'] = Field(
         'express', description='Basic (express), Stakeholder, or none (remove all access).')
 
@@ -467,6 +486,55 @@ class UpdateUserAccessIn(_In):
 class UpdateUserAccessOut(_Out):
     isSuccess: Optional[bool] = None
     userEntitlement: Optional[dict[str, Any]] = None
+
+
+# ---------------------------------------------------------------- dropdown options (hidden operations)
+class ListProjectOptionsIn(_Picker):
+    pass
+
+
+class ListUserOptionsIn(_Picker):
+    pass
+
+
+class ListRepositoryOptionsIn(_Picker):
+    project: Optional[str] = Field(None, description='Project (sibling value, or the Default Project).')
+
+
+class ListBranchOptionsIn(_Picker):
+    project: Optional[str] = Field(None, description='Project (sibling value, or the Default Project).')
+    repository_id: Optional[str] = Field(None, description='Repository (sibling value).')
+    pipeline_id: Optional[Union[int, str]] = Field(None, description='Pipeline whose YAML repository is listed, when no repository is set.')
+
+
+class ListPipelineOptionsIn(_Picker):
+    project: Optional[str] = Field(None, description='Project (sibling value, or the Default Project).')
+
+
+class ListPipelineRunOptionsIn(_Picker):
+    project: Optional[str] = Field(None, description='Project (sibling value, or the Default Project).')
+    pipeline_id: Optional[Union[int, str]] = Field(None, description='Pipeline (sibling value).')
+
+
+class ListPullRequestOptionsIn(_Picker):
+    project: Optional[str] = Field(None, description='Project (sibling value, or the Default Project).')
+    repository_id: Optional[str] = Field(None, description='Repository (sibling value); empty lists the project.')
+
+
+class ListWorkItemTypeOptionsIn(_Picker):
+    project: Optional[str] = Field(None, description='Project (sibling value, or the Default Project).')
+
+
+class ListWorkItemOptionsIn(_Picker):
+    project: Optional[str] = Field(None, description='Project (sibling value, or the Default Project).')
+
+
+class ListServiceConnectionOptionsIn(_Picker):
+    project: Optional[str] = Field(None, description='Project (sibling value, or the Default Project).')
+
+
+class ListWikiOptionsIn(_Picker):
+    project: Optional[str] = Field(None, description='Project (sibling value, or the Default Project).')
 
 
 # ---------------------------------------------------------------- generic

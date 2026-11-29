@@ -1,6 +1,6 @@
 # Azure DevOps v2 (FortiSOAR connector)
 
-Azure DevOps connector for FortiSOAR, version 3.0.0. It manages repositories, branches, files, pull requests,
+Azure DevOps connector for FortiSOAR, version 3.1.0. It manages repositories, branches, files, pull requests,
 merges, pipelines and runs, work items, wiki pages, service connection pipeline access and user access in an Azure
 DevOps organization, and reads the organization audit log. It also offers a generic `execute_an_api_request`
 operation for any Azure DevOps REST endpoint of the organization. See `release_notes.md` for what changed from the
@@ -11,9 +11,19 @@ token (a customer option).
 
 ## Operations
 
-42 operations, each with input and output models in `typed/models.py`. Parameters are generated into `info.json`
-from those models (`make build-info`). Operations that need an org-level permission (audit log, user access)
-are documented in the live test notes below.
+42 operations, each with input and output models in `typed/models.py`, and 11 hidden dropdown option operations
+(`list_*_options`, in `pickers.py`). Parameters are generated into `info.json` from those models (`make build-info`).
+
+Dropdowns: every parameter that names an existing object (project, repository, branch, pipeline, pipeline run, pull
+request, work item, work item type, service connection, wiki, user, reviewers) is a select (reviewers a multiselect)
+whose options come from an option operation. Cascading pickers re-read their parents: repository by project, branch
+by repository (or by a pipeline's YAML repository for run pipeline), pipeline run by pipeline, pull request by
+repository (or the whole project). A parent that is not set gives an empty list, not an error. The dropdown still
+accepts typed text and a Jinja expression. Option values are `Display [value]` strings; `connector.execute` strips
+the `[value]` before an operation runs, so a playbook may pass the label or the bare value. Free text (titles,
+descriptions, WIQL, file content, commit IDs, the comma-separated parents of a merge) stays text.
+
+Operations that need an org-level permission (audit log, user access) are documented in the live test notes below.
 
 ## Playbooks
 
@@ -95,6 +105,8 @@ Not live-tested, with reasons (also in `live.yaml`):
 - HTTP 401 on every operation: a 401 needs a second configuration with a wrong secret. The live 401 recordings cover
   each operation offline.
 - HTTP 429: throttling cannot be provoked on demand (synthetic body).
+- Dropdown options: the success and 401 mocks for each `list_*_options` operation need a live capture
+  (`make capture`, lab credentials in the environment), and are not in `fixtures/live` yet for 3.1.0.
 - Disabling a repository through the API: Azure DevOps refuses it for this repository type. The live run enables.
 - PR review gate, approved branch: the lab identity cannot cast an approving vote on a pull request it did not
   author.

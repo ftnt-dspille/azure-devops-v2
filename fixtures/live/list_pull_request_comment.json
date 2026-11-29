@@ -2,7 +2,7 @@
   "calls": [
     {
       "body": {
-        "count": 5,
+        "count": 13,
         "value": [
           {
             "_links": {
@@ -43,7 +43,7 @@
                   "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/9414fc31-3a9b-5fef-bfb8-758a03d1d7a2"
                 },
                 "commentType": "system",
-                "content": "example-service-principal added Example User as a reviewer",
+                "content": "example-service-principal added Dylan Spille as a reviewer",
                 "id": 1,
                 "lastContentUpdatedDate": "2000-01-01T18:46:51.067Z",
                 "lastUpdatedDate": "2000-01-01T18:46:51.067Z",
@@ -61,7 +61,7 @@
                   }
                 },
                 "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-                "displayName": "Example User",
+                "displayName": "Dylan Spille",
                 "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
                 "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
                 "uniqueName": "user@example.com",
@@ -348,6 +348,470 @@
             "pullRequestThreadContext": null,
             "status": "active",
             "threadContext": null
+          },
+          {
+            "_links": {
+              "repository": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+              },
+              "self": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/10"
+              }
+            },
+            "comments": [
+              {
+                "_links": {
+                  "pullRequests": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/pullRequests/1"
+                  },
+                  "repository": {
+                    "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+                  },
+                  "self": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/10/comments/1"
+                  },
+                  "threads": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/10"
+                  }
+                },
+                "author": {
+                  "_links": {
+                    "avatar": {
+                      "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                    }
+                  },
+                  "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+                  "displayName": "example-service-principal",
+                  "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+                  "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+                  "uniqueName": "",
+                  "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+                },
+                "commentType": "text",
+                "content": "Placeholder review comment (example.com).",
+                "id": 1,
+                "lastContentUpdatedDate": "2000-01-01T19:01:47.277Z",
+                "lastUpdatedDate": "2000-01-01T19:01:47.277Z",
+                "parentCommentId": 0,
+                "publishedDate": "2000-01-01T19:01:47.277Z",
+                "usersLiked": []
+              }
+            ],
+            "id": 10,
+            "identities": null,
+            "isDeleted": false,
+            "lastUpdatedDate": "2000-01-01T19:01:47.277Z",
+            "properties": null,
+            "publishedDate": "2000-01-01T19:01:47.277Z",
+            "pullRequestThreadContext": null,
+            "status": "active",
+            "threadContext": null
+          },
+          {
+            "_links": {
+              "repository": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+              },
+              "self": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/11"
+              }
+            },
+            "comments": [
+              {
+                "_links": {
+                  "pullRequests": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/pullRequests/1"
+                  },
+                  "repository": {
+                    "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+                  },
+                  "self": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/11/comments/1"
+                  },
+                  "threads": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/11"
+                  }
+                },
+                "author": {
+                  "_links": {
+                    "avatar": {
+                      "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                    }
+                  },
+                  "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+                  "displayName": "example-service-principal",
+                  "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+                  "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+                  "uniqueName": "",
+                  "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+                },
+                "commentType": "text",
+                "content": "FortiSOAR review gate: this pull request needs an approving review before it merges.",
+                "id": 1,
+                "lastContentUpdatedDate": "2000-01-01T19:05:15.27Z",
+                "lastUpdatedDate": "2000-01-01T19:05:15.27Z",
+                "parentCommentId": 0,
+                "publishedDate": "2000-01-01T19:05:15.27Z",
+                "usersLiked": []
+              }
+            ],
+            "id": 11,
+            "identities": null,
+            "isDeleted": false,
+            "lastUpdatedDate": "2000-01-01T19:05:15.27Z",
+            "properties": null,
+            "publishedDate": "2000-01-01T19:05:15.27Z",
+            "pullRequestThreadContext": null,
+            "status": "active",
+            "threadContext": null
+          },
+          {
+            "_links": {
+              "repository": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+              },
+              "self": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/12"
+              }
+            },
+            "comments": [
+              {
+                "_links": {
+                  "pullRequests": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/pullRequests/1"
+                  },
+                  "repository": {
+                    "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+                  },
+                  "self": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/12/comments/1"
+                  },
+                  "threads": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/12"
+                  }
+                },
+                "author": {
+                  "_links": {
+                    "avatar": {
+                      "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                    }
+                  },
+                  "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+                  "displayName": "example-service-principal",
+                  "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+                  "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+                  "uniqueName": "",
+                  "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+                },
+                "commentType": "text",
+                "content": "FortiSOAR review gate: this pull request needs an approving review before it merges.",
+                "id": 1,
+                "lastContentUpdatedDate": "2000-01-01T19:06:51.843Z",
+                "lastUpdatedDate": "2000-01-01T19:06:51.843Z",
+                "parentCommentId": 0,
+                "publishedDate": "2000-01-01T19:06:51.843Z",
+                "usersLiked": []
+              }
+            ],
+            "id": 12,
+            "identities": null,
+            "isDeleted": false,
+            "lastUpdatedDate": "2000-01-01T19:06:51.843Z",
+            "properties": null,
+            "publishedDate": "2000-01-01T19:06:51.843Z",
+            "pullRequestThreadContext": null,
+            "status": "active",
+            "threadContext": null
+          },
+          {
+            "_links": {
+              "repository": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+              },
+              "self": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/17"
+              }
+            },
+            "comments": [
+              {
+                "_links": {
+                  "pullRequests": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/pullRequests/1"
+                  },
+                  "repository": {
+                    "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+                  },
+                  "self": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/17/comments/1"
+                  },
+                  "threads": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/17"
+                  }
+                },
+                "author": {
+                  "_links": {
+                    "avatar": {
+                      "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                    }
+                  },
+                  "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+                  "displayName": "example-service-principal",
+                  "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+                  "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+                  "uniqueName": "",
+                  "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+                },
+                "commentType": "text",
+                "content": "Placeholder review comment (example.com).",
+                "id": 1,
+                "lastContentUpdatedDate": "2000-01-01T19:09:48.053Z",
+                "lastUpdatedDate": "2000-01-01T19:09:48.053Z",
+                "parentCommentId": 0,
+                "publishedDate": "2000-01-01T19:09:48.053Z",
+                "usersLiked": []
+              }
+            ],
+            "id": 17,
+            "identities": null,
+            "isDeleted": false,
+            "lastUpdatedDate": "2000-01-01T19:09:48.053Z",
+            "properties": null,
+            "publishedDate": "2000-01-01T19:09:48.053Z",
+            "pullRequestThreadContext": null,
+            "status": "active",
+            "threadContext": null
+          },
+          {
+            "_links": {
+              "repository": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+              },
+              "self": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/18"
+              }
+            },
+            "comments": [
+              {
+                "_links": {
+                  "pullRequests": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/pullRequests/1"
+                  },
+                  "repository": {
+                    "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+                  },
+                  "self": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/18/comments/1"
+                  },
+                  "threads": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/18"
+                  }
+                },
+                "author": {
+                  "_links": {
+                    "avatar": {
+                      "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                    }
+                  },
+                  "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+                  "displayName": "example-service-principal",
+                  "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+                  "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+                  "uniqueName": "",
+                  "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+                },
+                "commentType": "text",
+                "content": "FortiSOAR review gate: this pull request needs an approving review before it merges.",
+                "id": 1,
+                "lastContentUpdatedDate": "2000-01-01T19:10:57.803Z",
+                "lastUpdatedDate": "2000-01-01T19:10:57.803Z",
+                "parentCommentId": 0,
+                "publishedDate": "2000-01-01T19:10:57.803Z",
+                "usersLiked": []
+              }
+            ],
+            "id": 18,
+            "identities": null,
+            "isDeleted": false,
+            "lastUpdatedDate": "2000-01-01T19:10:57.803Z",
+            "properties": null,
+            "publishedDate": "2000-01-01T19:10:57.803Z",
+            "pullRequestThreadContext": null,
+            "status": "active",
+            "threadContext": null
+          },
+          {
+            "_links": {
+              "repository": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+              },
+              "self": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/23"
+              }
+            },
+            "comments": [
+              {
+                "_links": {
+                  "pullRequests": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/pullRequests/1"
+                  },
+                  "repository": {
+                    "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+                  },
+                  "self": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/23/comments/1"
+                  },
+                  "threads": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/23"
+                  }
+                },
+                "author": {
+                  "_links": {
+                    "avatar": {
+                      "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                    }
+                  },
+                  "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+                  "displayName": "example-service-principal",
+                  "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+                  "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+                  "uniqueName": "",
+                  "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+                },
+                "commentType": "text",
+                "content": "Placeholder review comment (example.com).",
+                "id": 1,
+                "lastContentUpdatedDate": "2000-01-01T19:11:58.86Z",
+                "lastUpdatedDate": "2000-01-01T19:11:58.86Z",
+                "parentCommentId": 0,
+                "publishedDate": "2000-01-01T19:11:58.86Z",
+                "usersLiked": []
+              }
+            ],
+            "id": 23,
+            "identities": null,
+            "isDeleted": false,
+            "lastUpdatedDate": "2000-01-01T19:11:58.86Z",
+            "properties": null,
+            "publishedDate": "2000-01-01T19:11:58.86Z",
+            "pullRequestThreadContext": null,
+            "status": "active",
+            "threadContext": null
+          },
+          {
+            "_links": {
+              "repository": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+              },
+              "self": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/24"
+              }
+            },
+            "comments": [
+              {
+                "_links": {
+                  "pullRequests": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/pullRequests/1"
+                  },
+                  "repository": {
+                    "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+                  },
+                  "self": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/24/comments/1"
+                  },
+                  "threads": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/24"
+                  }
+                },
+                "author": {
+                  "_links": {
+                    "avatar": {
+                      "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                    }
+                  },
+                  "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+                  "displayName": "example-service-principal",
+                  "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+                  "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+                  "uniqueName": "",
+                  "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+                },
+                "commentType": "text",
+                "content": "FortiSOAR review gate: this pull request needs an approving review before it merges.",
+                "id": 1,
+                "lastContentUpdatedDate": "2000-01-01T19:14:19.3Z",
+                "lastUpdatedDate": "2000-01-01T19:14:19.3Z",
+                "parentCommentId": 0,
+                "publishedDate": "2000-01-01T19:14:19.3Z",
+                "usersLiked": []
+              }
+            ],
+            "id": 24,
+            "identities": null,
+            "isDeleted": false,
+            "lastUpdatedDate": "2000-01-01T19:14:19.3Z",
+            "properties": null,
+            "publishedDate": "2000-01-01T19:14:19.3Z",
+            "pullRequestThreadContext": null,
+            "status": "active",
+            "threadContext": null
+          },
+          {
+            "_links": {
+              "repository": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+              },
+              "self": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/33"
+              }
+            },
+            "comments": [
+              {
+                "_links": {
+                  "pullRequests": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/pullRequests/1"
+                  },
+                  "repository": {
+                    "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+                  },
+                  "self": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/33/comments/1"
+                  },
+                  "threads": {
+                    "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/33"
+                  }
+                },
+                "author": {
+                  "_links": {
+                    "avatar": {
+                      "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                    }
+                  },
+                  "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+                  "displayName": "example-service-principal",
+                  "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+                  "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+                  "uniqueName": "",
+                  "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+                },
+                "commentType": "text",
+                "content": "Placeholder review comment (example.com).",
+                "id": 1,
+                "lastContentUpdatedDate": "2000-01-01T19:41:31.33Z",
+                "lastUpdatedDate": "2000-01-01T19:41:31.33Z",
+                "parentCommentId": 0,
+                "publishedDate": "2000-01-01T19:41:31.33Z",
+                "usersLiked": []
+              }
+            ],
+            "id": 33,
+            "identities": null,
+            "isDeleted": false,
+            "lastUpdatedDate": "2000-01-01T19:41:31.33Z",
+            "properties": null,
+            "publishedDate": "2000-01-01T19:41:31.33Z",
+            "pullRequestThreadContext": null,
+            "status": "active",
+            "threadContext": null
           }
         ]
       },
@@ -362,7 +826,7 @@
     "repository_id": "sample-app"
   },
   "result": {
-    "count": 5,
+    "count": 13,
     "value": [
       {
         "_links": {
@@ -403,7 +867,7 @@
               "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/9414fc31-3a9b-5fef-bfb8-758a03d1d7a2"
             },
             "commentType": "system",
-            "content": "example-service-principal added Example User as a reviewer",
+            "content": "example-service-principal added Dylan Spille as a reviewer",
             "id": 1,
             "lastContentUpdatedDate": "2000-01-01T18:46:51.067Z",
             "lastUpdatedDate": "2000-01-01T18:46:51.067Z",
@@ -421,7 +885,7 @@
               }
             },
             "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-            "displayName": "Example User",
+            "displayName": "Dylan Spille",
             "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
             "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
             "uniqueName": "user@example.com",
@@ -705,6 +1169,470 @@
         "lastUpdatedDate": "2000-01-01T18:52:23.793Z",
         "properties": null,
         "publishedDate": "2000-01-01T18:52:23.793Z",
+        "pullRequestThreadContext": null,
+        "status": "active",
+        "threadContext": null
+      },
+      {
+        "_links": {
+          "repository": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+          },
+          "self": {
+            "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/10"
+          }
+        },
+        "comments": [
+          {
+            "_links": {
+              "pullRequests": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/pullRequests/1"
+              },
+              "repository": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+              },
+              "self": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/10/comments/1"
+              },
+              "threads": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/10"
+              }
+            },
+            "author": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "uniqueName": "",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "commentType": "text",
+            "content": "Placeholder review comment (example.com).",
+            "id": 1,
+            "lastContentUpdatedDate": "2000-01-01T19:01:47.277Z",
+            "lastUpdatedDate": "2000-01-01T19:01:47.277Z",
+            "parentCommentId": 0,
+            "publishedDate": "2000-01-01T19:01:47.277Z",
+            "usersLiked": []
+          }
+        ],
+        "id": 10,
+        "identities": null,
+        "isDeleted": false,
+        "lastUpdatedDate": "2000-01-01T19:01:47.277Z",
+        "properties": null,
+        "publishedDate": "2000-01-01T19:01:47.277Z",
+        "pullRequestThreadContext": null,
+        "status": "active",
+        "threadContext": null
+      },
+      {
+        "_links": {
+          "repository": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+          },
+          "self": {
+            "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/11"
+          }
+        },
+        "comments": [
+          {
+            "_links": {
+              "pullRequests": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/pullRequests/1"
+              },
+              "repository": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+              },
+              "self": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/11/comments/1"
+              },
+              "threads": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/11"
+              }
+            },
+            "author": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "uniqueName": "",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "commentType": "text",
+            "content": "FortiSOAR review gate: this pull request needs an approving review before it merges.",
+            "id": 1,
+            "lastContentUpdatedDate": "2000-01-01T19:05:15.27Z",
+            "lastUpdatedDate": "2000-01-01T19:05:15.27Z",
+            "parentCommentId": 0,
+            "publishedDate": "2000-01-01T19:05:15.27Z",
+            "usersLiked": []
+          }
+        ],
+        "id": 11,
+        "identities": null,
+        "isDeleted": false,
+        "lastUpdatedDate": "2000-01-01T19:05:15.27Z",
+        "properties": null,
+        "publishedDate": "2000-01-01T19:05:15.27Z",
+        "pullRequestThreadContext": null,
+        "status": "active",
+        "threadContext": null
+      },
+      {
+        "_links": {
+          "repository": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+          },
+          "self": {
+            "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/12"
+          }
+        },
+        "comments": [
+          {
+            "_links": {
+              "pullRequests": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/pullRequests/1"
+              },
+              "repository": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+              },
+              "self": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/12/comments/1"
+              },
+              "threads": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/12"
+              }
+            },
+            "author": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "uniqueName": "",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "commentType": "text",
+            "content": "FortiSOAR review gate: this pull request needs an approving review before it merges.",
+            "id": 1,
+            "lastContentUpdatedDate": "2000-01-01T19:06:51.843Z",
+            "lastUpdatedDate": "2000-01-01T19:06:51.843Z",
+            "parentCommentId": 0,
+            "publishedDate": "2000-01-01T19:06:51.843Z",
+            "usersLiked": []
+          }
+        ],
+        "id": 12,
+        "identities": null,
+        "isDeleted": false,
+        "lastUpdatedDate": "2000-01-01T19:06:51.843Z",
+        "properties": null,
+        "publishedDate": "2000-01-01T19:06:51.843Z",
+        "pullRequestThreadContext": null,
+        "status": "active",
+        "threadContext": null
+      },
+      {
+        "_links": {
+          "repository": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+          },
+          "self": {
+            "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/17"
+          }
+        },
+        "comments": [
+          {
+            "_links": {
+              "pullRequests": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/pullRequests/1"
+              },
+              "repository": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+              },
+              "self": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/17/comments/1"
+              },
+              "threads": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/17"
+              }
+            },
+            "author": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "uniqueName": "",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "commentType": "text",
+            "content": "Placeholder review comment (example.com).",
+            "id": 1,
+            "lastContentUpdatedDate": "2000-01-01T19:09:48.053Z",
+            "lastUpdatedDate": "2000-01-01T19:09:48.053Z",
+            "parentCommentId": 0,
+            "publishedDate": "2000-01-01T19:09:48.053Z",
+            "usersLiked": []
+          }
+        ],
+        "id": 17,
+        "identities": null,
+        "isDeleted": false,
+        "lastUpdatedDate": "2000-01-01T19:09:48.053Z",
+        "properties": null,
+        "publishedDate": "2000-01-01T19:09:48.053Z",
+        "pullRequestThreadContext": null,
+        "status": "active",
+        "threadContext": null
+      },
+      {
+        "_links": {
+          "repository": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+          },
+          "self": {
+            "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/18"
+          }
+        },
+        "comments": [
+          {
+            "_links": {
+              "pullRequests": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/pullRequests/1"
+              },
+              "repository": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+              },
+              "self": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/18/comments/1"
+              },
+              "threads": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/18"
+              }
+            },
+            "author": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "uniqueName": "",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "commentType": "text",
+            "content": "FortiSOAR review gate: this pull request needs an approving review before it merges.",
+            "id": 1,
+            "lastContentUpdatedDate": "2000-01-01T19:10:57.803Z",
+            "lastUpdatedDate": "2000-01-01T19:10:57.803Z",
+            "parentCommentId": 0,
+            "publishedDate": "2000-01-01T19:10:57.803Z",
+            "usersLiked": []
+          }
+        ],
+        "id": 18,
+        "identities": null,
+        "isDeleted": false,
+        "lastUpdatedDate": "2000-01-01T19:10:57.803Z",
+        "properties": null,
+        "publishedDate": "2000-01-01T19:10:57.803Z",
+        "pullRequestThreadContext": null,
+        "status": "active",
+        "threadContext": null
+      },
+      {
+        "_links": {
+          "repository": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+          },
+          "self": {
+            "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/23"
+          }
+        },
+        "comments": [
+          {
+            "_links": {
+              "pullRequests": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/pullRequests/1"
+              },
+              "repository": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+              },
+              "self": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/23/comments/1"
+              },
+              "threads": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/23"
+              }
+            },
+            "author": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "uniqueName": "",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "commentType": "text",
+            "content": "Placeholder review comment (example.com).",
+            "id": 1,
+            "lastContentUpdatedDate": "2000-01-01T19:11:58.86Z",
+            "lastUpdatedDate": "2000-01-01T19:11:58.86Z",
+            "parentCommentId": 0,
+            "publishedDate": "2000-01-01T19:11:58.86Z",
+            "usersLiked": []
+          }
+        ],
+        "id": 23,
+        "identities": null,
+        "isDeleted": false,
+        "lastUpdatedDate": "2000-01-01T19:11:58.86Z",
+        "properties": null,
+        "publishedDate": "2000-01-01T19:11:58.86Z",
+        "pullRequestThreadContext": null,
+        "status": "active",
+        "threadContext": null
+      },
+      {
+        "_links": {
+          "repository": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+          },
+          "self": {
+            "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/24"
+          }
+        },
+        "comments": [
+          {
+            "_links": {
+              "pullRequests": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/pullRequests/1"
+              },
+              "repository": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+              },
+              "self": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/24/comments/1"
+              },
+              "threads": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/24"
+              }
+            },
+            "author": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "uniqueName": "",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "commentType": "text",
+            "content": "FortiSOAR review gate: this pull request needs an approving review before it merges.",
+            "id": 1,
+            "lastContentUpdatedDate": "2000-01-01T19:14:19.3Z",
+            "lastUpdatedDate": "2000-01-01T19:14:19.3Z",
+            "parentCommentId": 0,
+            "publishedDate": "2000-01-01T19:14:19.3Z",
+            "usersLiked": []
+          }
+        ],
+        "id": 24,
+        "identities": null,
+        "isDeleted": false,
+        "lastUpdatedDate": "2000-01-01T19:14:19.3Z",
+        "properties": null,
+        "publishedDate": "2000-01-01T19:14:19.3Z",
+        "pullRequestThreadContext": null,
+        "status": "active",
+        "threadContext": null
+      },
+      {
+        "_links": {
+          "repository": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+          },
+          "self": {
+            "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/33"
+          }
+        },
+        "comments": [
+          {
+            "_links": {
+              "pullRequests": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/pullRequests/1"
+              },
+              "repository": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+              },
+              "self": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/33/comments/1"
+              },
+              "threads": {
+                "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/threads/33"
+              }
+            },
+            "author": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "uniqueName": "",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "commentType": "text",
+            "content": "Placeholder review comment (example.com).",
+            "id": 1,
+            "lastContentUpdatedDate": "2000-01-01T19:41:31.33Z",
+            "lastUpdatedDate": "2000-01-01T19:41:31.33Z",
+            "parentCommentId": 0,
+            "publishedDate": "2000-01-01T19:41:31.33Z",
+            "usersLiked": []
+          }
+        ],
+        "id": 33,
+        "identities": null,
+        "isDeleted": false,
+        "lastUpdatedDate": "2000-01-01T19:41:31.33Z",
+        "properties": null,
+        "publishedDate": "2000-01-01T19:41:31.33Z",
         "pullRequestThreadContext": null,
         "status": "active",
         "threadContext": null

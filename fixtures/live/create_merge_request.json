@@ -4,7 +4,7 @@
       "body": {
         "comment": "Placeholder merge (example.com).",
         "detailedStatus": {},
-        "mergeOperationId": 4,
+        "mergeOperationId": 8,
         "parents": [
           "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
           "a79e7f0e94855ee4882794a37dab07afaca9b6de"
@@ -25,7 +25,7 @@
   "result": {
     "comment": "Placeholder merge (example.com).",
     "detailedStatus": {},
-    "mergeOperationId": 4,
+    "mergeOperationId": 8,
     "parents": [
       "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
       "a79e7f0e94855ee4882794a37dab07afaca9b6de"

@@ -242,6 +242,18 @@ def capture_success(connector, cfg, seed, only):
         ("list_audit_log", {"start_time": since, "end_time": until, "top": 50}),
         ("update_user_access", {"user": owner, "access_level": "express"}),
         ("execute_an_api_request", {"method": "GET", "endpoint": "/_apis/projects", "query_params": {"$top": 1}}),
+        # dropdown options (pickers.py): the Default Project fills a missing project sibling
+        ("list_project_options", {}),
+        ("list_user_options", {}),
+        ("list_repository_options", {}),
+        ("list_branch_options", {"repository_id": repo}),
+        ("list_pipeline_options", {}),
+        ("list_pipeline_run_options", {"pipeline_id": pipe}),
+        ("list_pull_request_options", {"repository_id": repo}),
+        ("list_work_item_type_options", {}),
+        ("list_work_item_options", {}),
+        ("list_service_connection_options", {}),
+        ("list_wiki_options", {}),
     ]
     results = {}
     for op, params in plan:

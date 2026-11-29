@@ -128,6 +128,29 @@ ops:
     expect_error: "403"
   - op: execute_an_api_request
     params: {method: GET, endpoint: "/_apis/projects", query_params: {"$top": 1}}
+  # dropdown options (hidden operations, called by the UI): the cascade parent is passed as a sibling value
+  - op: list_project_options
+    params: {}
+  - op: list_user_options
+    params: {}
+  - op: list_repository_options
+    params: {project: "${seed:project}"}
+  - op: list_branch_options
+    params: {project: "${seed:project}", repository_id: "${seed:repository_name}"}
+  - op: list_pipeline_options
+    params: {project: "${seed:project}"}
+  - op: list_pipeline_run_options
+    params: {project: "${seed:project}", pipeline_id: "${seed:pipeline_id}"}
+  - op: list_pull_request_options
+    params: {project: "${seed:project}", repository_id: "${seed:repository_name}"}
+  - op: list_work_item_type_options
+    params: {project: "${seed:project}"}
+  - op: list_work_item_options
+    params: {project: "${seed:project}"}
+  - op: list_service_connection_options
+    params: {project: "${seed:project}"}
+  - op: list_wiki_options
+    params: {project: "${seed:project}"}
 branches:
   - name: incident_creates_work_item
     playbook: "ADO Incident To Work Item"

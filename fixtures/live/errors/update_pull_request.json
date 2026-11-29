@@ -2,15 +2,15 @@
   "calls": [
     {
       "body": {
-        "correlation_id": "cb3854fb-d85a-5000-bbe2-1b5a9e5a1fd3",
+        "correlation_id": "fa076fb7-2ec5-56a6-93ac-ea8ebe9450c0",
         "error": "invalid_client",
         "error_codes": [
           7000215
         ],
-        "error_description": "AADSTS7000215: Invalid client secret provided. Ensure the secret being sent in the request is the client secret value, not the client secret ID, for a secret added to app 'cdade13f-a302-5d14-a8a1-d0c275eade3c'. Trace ID: a6d34694-184e-5d84-bfe7-ebe5c65919fd Correlation ID: cb3854fb-d85a-5000-bbe2-1b5a9e5a1fd3 Timestamp: 2000-01-01 18:57:35Z",
+        "error_description": "AADSTS7000215: Invalid client secret provided. Ensure the secret being sent in the request is the client secret value, not the client secret ID, for a secret added to app 'cdade13f-a302-5d14-a8a1-d0c275eade3c'. Trace ID: cdb16c37-8dc6-58fe-8d51-0fe464e2c550 Correlation ID: fa076fb7-2ec5-56a6-93ac-ea8ebe9450c0 Timestamp: 2000-01-01 19:42:02Z",
         "error_uri": "https://login.microsoftonline.com/error?code=7000215",
-        "timestamp": "2000-01-01 18:57:35Z",
-        "trace_id": "a6d34694-184e-5d84-bfe7-ebe5c65919fd"
+        "timestamp": "2000-01-01 19:42:02Z",
+        "trace_id": "cdb16c37-8dc6-58fe-8d51-0fe464e2c550"
       },
       "method": "POST",
       "path": "@login.microsoftonline.com/99489d42-f0f6-5385-ac01-2ce096dde3ef/oauth2/v2.0/token",

@@ -20,7 +20,7 @@
           "date": "2000-01-01T18:38:49Z",
           "email": "user@example.com",
           "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-          "name": "Example User"
+          "name": "Dylan Spille"
         },
         "comment": "Initial placeholder commit",
         "commitId": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
@@ -28,7 +28,7 @@
           "date": "2000-01-01T18:38:49Z",
           "email": "user@example.com",
           "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-          "name": "Example User"
+          "name": "Dylan Spille"
         },
         "parents": [],
         "push": {
@@ -41,7 +41,7 @@
               }
             },
             "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-            "displayName": "Example User",
+            "displayName": "Dylan Spille",
             "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
             "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
             "uniqueName": "user@example.com",
@@ -81,7 +81,7 @@
       "date": "2000-01-01T18:38:49Z",
       "email": "user@example.com",
       "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-      "name": "Example User"
+      "name": "Dylan Spille"
     },
     "comment": "Initial placeholder commit",
     "commitId": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
@@ -89,7 +89,7 @@
       "date": "2000-01-01T18:38:49Z",
       "email": "user@example.com",
       "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-      "name": "Example User"
+      "name": "Dylan Spille"
     },
     "parents": [],
     "push": {
@@ -102,7 +102,7 @@
           }
         },
         "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
-        "displayName": "Example User",
+        "displayName": "Dylan Spille",
         "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
         "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
         "uniqueName": "user@example.com",

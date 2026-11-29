@@ -1,7 +1,7 @@
 {
   "name": "azure-devops-v2",
   "label": "Azure DevOps v2",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "publisher": "Fortinet",
   "description": "Azure DevOps connector. Manages repositories, branches, files, pull requests and merges, pipelines and runs, work items and wiki pages, service connection pipeline access and user access in an Azure DevOps organization, and reads the organization audit log. Authenticates with a Microsoft Entra ID app registration (client credentials, recommended) or a personal access token. Includes an execute API request operation that calls any Azure DevOps REST endpoint of the organization with the connector credentials.",
   "cs_approved": false,
@@ -160,42 +160,48 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Pull Request Id",
           "name": "pull_request_id",
-          "type": "integer",
+          "type": "select",
           "description": "Pull request ID.",
           "tooltip": "Pull request ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_pull_request_options",
+          "apiOnchange": true
         },
         {
           "title": "Reviewer",
           "name": "reviewer",
-          "type": "text",
-          "description": "Reviewer display name, UPN or identity ID.",
-          "tooltip": "Reviewer display name, UPN or identity ID.",
+          "type": "select",
+          "description": "Reviewer (user principal name or identity ID).",
+          "tooltip": "Reviewer (user principal name or identity ID).",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_user_options"
         },
         {
           "title": "Is Required",
@@ -222,22 +228,25 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Work Item Id",
           "name": "work_item_id",
-          "type": "integer",
+          "type": "select",
           "description": "Work item ID.",
           "tooltip": "Work item ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_work_item_options",
+          "apiOnchange": true
         },
         {
           "title": "Text",
@@ -263,22 +272,25 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Branch",
@@ -293,12 +305,14 @@
         {
           "title": "Source Branch",
           "name": "source_branch",
-          "type": "text",
+          "type": "select",
           "description": "Existing branch to start from.",
           "tooltip": "Existing branch to start from.",
           "required": false,
           "editable": true,
           "visible": true,
+          "apiOperation": "list_branch_options",
+          "apiOnchange": true,
           "value": "main"
         }
       ]
@@ -315,22 +329,25 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Parents",
@@ -367,32 +384,37 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Branch",
           "name": "branch",
-          "type": "text",
+          "type": "select",
           "description": "Branch name, for example main or feature/example. The refs/heads/ prefix is optional.",
           "tooltip": "Branch name, for example main or feature/example. The refs/heads/ prefix is optional.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_branch_options",
+          "apiOnchange": true
         },
         {
           "title": "Commit Message",
@@ -439,22 +461,25 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Wiki Id",
           "name": "wiki_id",
-          "type": "text",
-          "description": "Wiki ID or name.",
-          "tooltip": "Wiki ID or name.",
+          "type": "select",
+          "description": "Wiki.",
+          "tooltip": "Wiki.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_wiki_options",
+          "apiOnchange": true
         },
         {
           "title": "Path",
@@ -490,42 +515,49 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Source Branch",
           "name": "source_branch",
-          "type": "text",
+          "type": "select",
           "description": "Source branch.",
           "tooltip": "Source branch.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_branch_options",
+          "apiOnchange": true
         },
         {
           "title": "Target Branch",
           "name": "target_branch",
-          "type": "text",
+          "type": "select",
           "description": "Target branch.",
           "tooltip": "Target branch.",
           "required": false,
           "editable": true,
           "visible": true,
+          "apiOperation": "list_branch_options",
+          "apiOnchange": true,
           "value": "main"
         },
         {
@@ -551,12 +583,13 @@
         {
           "title": "Reviewers",
           "name": "reviewers",
-          "type": "text",
-          "description": "Comma-separated reviewers (display name, UPN or ID).",
-          "tooltip": "Comma-separated reviewers (display name, UPN or ID).",
+          "type": "multiselect",
+          "description": "Reviewers (multiselect); a comma-separated text list is also accepted.",
+          "tooltip": "Reviewers (multiselect); a comma-separated text list is also accepted.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_user_options"
         },
         {
           "title": "Is Draft",
@@ -583,32 +616,37 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Pull Request Id",
           "name": "pull_request_id",
-          "type": "integer",
+          "type": "select",
           "description": "Pull request ID.",
           "tooltip": "Pull request ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_pull_request_options",
+          "apiOnchange": true
         },
         {
           "title": "Content",
@@ -654,12 +692,13 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Name",
@@ -685,22 +724,25 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Work Item Type",
           "name": "work_item_type",
-          "type": "text",
+          "type": "select",
           "description": "Work item type, for example Issue, Task or Epic (as the process allows).",
           "tooltip": "Work item type, for example Issue, Task or Epic (as the process allows).",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_work_item_type_options",
+          "apiOnchange": true
         },
         {
           "title": "Title",
@@ -746,32 +788,37 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Branch",
           "name": "branch",
-          "type": "text",
+          "type": "select",
           "description": "Branch to delete.",
           "tooltip": "Branch to delete.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_branch_options",
+          "apiOnchange": true
         }
       ]
     },
@@ -787,32 +834,37 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Branch",
           "name": "branch",
-          "type": "text",
+          "type": "select",
           "description": "Branch name, for example main or feature/example. The refs/heads/ prefix is optional.",
           "tooltip": "Branch name, for example main or feature/example. The refs/heads/ prefix is optional.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_branch_options",
+          "apiOnchange": true
         },
         {
           "title": "Commit Message",
@@ -916,22 +968,25 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Commit Id",
@@ -957,32 +1012,37 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Branch",
           "name": "branch",
-          "type": "text",
+          "type": "select",
           "description": "Branch to read from.",
           "tooltip": "Branch to read from.",
           "required": false,
           "editable": true,
           "visible": true,
+          "apiOperation": "list_branch_options",
+          "apiOnchange": true,
           "value": "main"
         },
         {
@@ -1009,32 +1069,37 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Pipeline Id",
           "name": "pipeline_id",
-          "type": "integer",
+          "type": "select",
           "description": "Pipeline ID.",
           "tooltip": "Pipeline ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_pipeline_options",
+          "apiOnchange": true
         },
         {
           "title": "Run Id",
           "name": "run_id",
-          "type": "integer",
-          "description": "Run ID.",
-          "tooltip": "Run ID.",
+          "type": "select",
+          "description": "Pipeline run ID.",
+          "tooltip": "Pipeline run ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_pipeline_run_options",
+          "apiOnchange": true
         }
       ]
     },
@@ -1050,22 +1115,25 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Pull Request Id",
           "name": "pull_request_id",
-          "type": "integer",
+          "type": "select",
           "description": "Pull request ID.",
           "tooltip": "Pull request ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_pull_request_options",
+          "apiOnchange": true
         }
       ]
     },
@@ -1081,22 +1149,25 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Wiki Id",
           "name": "wiki_id",
-          "type": "text",
-          "description": "Wiki ID or name.",
-          "tooltip": "Wiki ID or name.",
+          "type": "select",
+          "description": "Wiki.",
+          "tooltip": "Wiki.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_wiki_options",
+          "apiOnchange": true
         },
         {
           "title": "Path",
@@ -1123,22 +1194,25 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Work Item Id",
           "name": "work_item_id",
-          "type": "integer",
+          "type": "select",
           "description": "Work item ID.",
           "tooltip": "Work item ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_work_item_options",
+          "apiOnchange": true
         }
       ]
     },
@@ -1195,6 +1269,48 @@
       ]
     },
     {
+      "operation": "list_branch_options",
+      "title": "Get Branch Options (dropdown)",
+      "description": "Lists the branches of the repository (or of a pipeline repository) for the Branch dropdown.",
+      "category": "investigation",
+      "annotation": "list_branch_options",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project (sibling value, or the Default Project).",
+          "tooltip": "Project (sibling value, or the Default Project).",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository (sibling value).",
+          "tooltip": "Repository (sibling value).",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Pipeline Id",
+          "name": "pipeline_id",
+          "type": "integer",
+          "description": "Pipeline whose YAML repository is listed, when no repository is set.",
+          "tooltip": "Pipeline whose YAML repository is listed, when no repository is set.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ],
+      "visible": false
+    },
+    {
       "operation": "list_branches",
       "title": "List Branches",
       "description": "Lists the branches of a repository.",
@@ -1206,22 +1322,25 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Filter Contains",
@@ -1258,32 +1377,37 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Branch",
           "name": "branch",
-          "type": "text",
+          "type": "select",
           "description": "Branch to list commits from. Leave empty for the default branch.",
           "tooltip": "Branch to list commits from. Leave empty for the default branch.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_branch_options",
+          "apiOnchange": true
         },
         {
           "title": "Top",
@@ -1299,6 +1423,60 @@
       ]
     },
     {
+      "operation": "list_pipeline_options",
+      "title": "Get Pipeline Options (dropdown)",
+      "description": "Lists the pipelines of the project for the Pipeline dropdown.",
+      "category": "investigation",
+      "annotation": "list_pipeline_options",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project (sibling value, or the Default Project).",
+          "tooltip": "Project (sibling value, or the Default Project).",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ],
+      "visible": false
+    },
+    {
+      "operation": "list_pipeline_run_options",
+      "title": "Get Pipeline Run Options (dropdown)",
+      "description": "Lists the runs of the pipeline (the Pipeline sibling) for the Pipeline Run dropdown.",
+      "category": "investigation",
+      "annotation": "list_pipeline_run_options",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project (sibling value, or the Default Project).",
+          "tooltip": "Project (sibling value, or the Default Project).",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Pipeline Id",
+          "name": "pipeline_id",
+          "type": "integer",
+          "description": "Pipeline (sibling value).",
+          "tooltip": "Pipeline (sibling value).",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ],
+      "visible": false
+    },
+    {
       "operation": "list_pipeline_runs",
       "title": "List Pipeline Runs",
       "description": "Lists the recent runs of a pipeline.",
@@ -1310,22 +1488,25 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Pipeline Id",
           "name": "pipeline_id",
-          "type": "integer",
+          "type": "select",
           "description": "Pipeline ID.",
           "tooltip": "Pipeline ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_pipeline_options",
+          "apiOnchange": true
         },
         {
           "title": "Top",
@@ -1352,12 +1533,13 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Top",
@@ -1371,6 +1553,17 @@
           "value": 100
         }
       ]
+    },
+    {
+      "operation": "list_project_options",
+      "title": "Get Project Options (dropdown)",
+      "description": "Lists the projects of the organization for the Project dropdown.",
+      "category": "investigation",
+      "annotation": "list_project_options",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [],
+      "visible": false
     },
     {
       "operation": "list_projects",
@@ -1426,32 +1619,37 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Pull Request Id",
           "name": "pull_request_id",
-          "type": "integer",
+          "type": "select",
           "description": "Pull request ID.",
           "tooltip": "Pull request ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_pull_request_options",
+          "apiOnchange": true
         },
         {
           "title": "Thread Id",
@@ -1477,9 +1675,55 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "apiOperation": "list_project_options"
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
+        },
+        {
+          "title": "Pull Request Id",
+          "name": "pull_request_id",
+          "type": "select",
+          "description": "Pull request ID.",
+          "tooltip": "Pull request ID.",
+          "required": true,
+          "editable": true,
+          "visible": true,
+          "apiOperation": "list_pull_request_options",
+          "apiOnchange": true
+        }
+      ]
+    },
+    {
+      "operation": "list_pull_request_options",
+      "title": "Get Pull Request Options (dropdown)",
+      "description": "Lists the pull requests of the repository, or of the project, for the Pull Request dropdown.",
+      "category": "investigation",
+      "annotation": "list_pull_request_options",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project (sibling value, or the Default Project).",
+          "tooltip": "Project (sibling value, or the Default Project).",
           "required": false,
           "editable": true,
           "visible": true
@@ -1488,23 +1732,14 @@
           "title": "Repository Id",
           "name": "repository_id",
           "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
-          "required": true,
-          "editable": true,
-          "visible": true
-        },
-        {
-          "title": "Pull Request Id",
-          "name": "pull_request_id",
-          "type": "integer",
-          "description": "Pull request ID.",
-          "tooltip": "Pull request ID.",
-          "required": true,
+          "description": "Repository (sibling value); empty lists the project.",
+          "tooltip": "Repository (sibling value); empty lists the project.",
+          "required": false,
           "editable": true,
           "visible": true
         }
-      ]
+      ],
+      "visible": false
     },
     {
       "operation": "list_pull_request_reviewers",
@@ -1518,32 +1753,37 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Pull Request Id",
           "name": "pull_request_id",
-          "type": "integer",
+          "type": "select",
           "description": "Pull request ID.",
           "tooltip": "Pull request ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_pull_request_options",
+          "apiOnchange": true
         }
       ]
     },
@@ -1559,22 +1799,25 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Status",
@@ -1619,14 +1862,59 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         }
       ]
+    },
+    {
+      "operation": "list_repository_options",
+      "title": "Get Repository Options (dropdown)",
+      "description": "Lists the repositories of the project (the Project sibling) for the Repository dropdown.",
+      "category": "investigation",
+      "annotation": "list_repository_options",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project (sibling value, or the Default Project).",
+          "tooltip": "Project (sibling value, or the Default Project).",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ],
+      "visible": false
+    },
+    {
+      "operation": "list_service_connection_options",
+      "title": "Get Service Connection Options (dropdown)",
+      "description": "Lists the service connections of the project for the Service Connection dropdown.",
+      "category": "investigation",
+      "annotation": "list_service_connection_options",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project (sibling value, or the Default Project).",
+          "tooltip": "Project (sibling value, or the Default Project).",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ],
+      "visible": false
     },
     {
       "operation": "list_service_connections",
@@ -1640,12 +1928,13 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Type",
@@ -1658,6 +1947,17 @@
           "visible": true
         }
       ]
+    },
+    {
+      "operation": "list_user_options",
+      "title": "Get User Options (dropdown)",
+      "description": "Lists organization users (principal names) for the reviewer and user dropdowns.",
+      "category": "investigation",
+      "annotation": "list_user_options",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [],
+      "visible": false
     },
     {
       "operation": "list_users",
@@ -1682,6 +1982,28 @@
       ]
     },
     {
+      "operation": "list_wiki_options",
+      "title": "Get Wiki Options (dropdown)",
+      "description": "Lists the wikis of the project for the Wiki dropdown.",
+      "category": "investigation",
+      "annotation": "list_wiki_options",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project (sibling value, or the Default Project).",
+          "tooltip": "Project (sibling value, or the Default Project).",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ],
+      "visible": false
+    },
+    {
       "operation": "list_work_item_comments",
       "title": "List Work Item Comments",
       "description": "Lists the comments of a work item.",
@@ -1693,22 +2015,25 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Work Item Id",
           "name": "work_item_id",
-          "type": "integer",
+          "type": "select",
           "description": "Work item ID.",
           "tooltip": "Work item ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_work_item_options",
+          "apiOnchange": true
         },
         {
           "title": "Top",
@@ -1724,6 +2049,50 @@
       ]
     },
     {
+      "operation": "list_work_item_options",
+      "title": "Get Work Item Options (dropdown)",
+      "description": "Lists open work items of the project for the Work Item dropdown.",
+      "category": "investigation",
+      "annotation": "list_work_item_options",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project (sibling value, or the Default Project).",
+          "tooltip": "Project (sibling value, or the Default Project).",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ],
+      "visible": false
+    },
+    {
+      "operation": "list_work_item_type_options",
+      "title": "Get Work Item Type Options (dropdown)",
+      "description": "Lists the work item types of the project for the Work Item Type dropdown.",
+      "category": "investigation",
+      "annotation": "list_work_item_type_options",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project (sibling value, or the Default Project).",
+          "tooltip": "Project (sibling value, or the Default Project).",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ],
+      "visible": false
+    },
+    {
       "operation": "push_repository",
       "title": "Push Files To Repository",
       "description": "Commits several text files to a branch in one push. Never deletes.",
@@ -1735,32 +2104,37 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Branch",
           "name": "branch",
-          "type": "text",
+          "type": "select",
           "description": "Branch name, for example main or feature/example. The refs/heads/ prefix is optional.",
           "tooltip": "Branch name, for example main or feature/example. The refs/heads/ prefix is optional.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_branch_options",
+          "apiOnchange": true
         },
         {
           "title": "Commit Message",
@@ -1796,12 +2170,13 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Wiql",
@@ -1838,22 +2213,25 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Service Connection Id",
           "name": "service_connection_id",
-          "type": "text",
-          "description": "Service connection ID (GUID).",
-          "tooltip": "Service connection ID (GUID).",
+          "type": "select",
+          "description": "Service connection.",
+          "tooltip": "Service connection.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_service_connection_options",
+          "apiOnchange": true
         },
         {
           "title": "Authorized",
@@ -1880,32 +2258,37 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Pipeline Id",
           "name": "pipeline_id",
-          "type": "integer",
+          "type": "select",
           "description": "Pipeline ID.",
           "tooltip": "Pipeline ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_pipeline_options",
+          "apiOnchange": true
         },
         {
           "title": "Branch",
           "name": "branch",
-          "type": "text",
+          "type": "select",
           "description": "Branch to run, for example main. Leave empty for the default branch.",
           "tooltip": "Branch to run, for example main. Leave empty for the default branch.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_branch_options",
+          "apiOnchange": true
         },
         {
           "title": "Variables",
@@ -1931,32 +2314,37 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Branch",
           "name": "branch",
-          "type": "text",
+          "type": "select",
           "description": "Branch name, for example main or feature/example. The refs/heads/ prefix is optional.",
           "tooltip": "Branch name, for example main or feature/example. The refs/heads/ prefix is optional.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_branch_options",
+          "apiOnchange": true
         },
         {
           "title": "Commit Message",
@@ -2018,32 +2406,37 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Pull Request Id",
           "name": "pull_request_id",
-          "type": "integer",
+          "type": "select",
           "description": "Pull request ID.",
           "tooltip": "Pull request ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_pull_request_options",
+          "apiOnchange": true
         },
         {
           "title": "Title",
@@ -2103,22 +2496,25 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Repository Id",
           "name": "repository_id",
-          "type": "text",
-          "description": "Repository name or ID.",
-          "tooltip": "Repository name or ID.",
+          "type": "select",
+          "description": "Repository of the project, by name or ID.",
+          "tooltip": "Repository of the project, by name or ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_repository_options",
+          "apiOnchange": true
         },
         {
           "title": "Name",
@@ -2154,12 +2550,13 @@
         {
           "title": "User",
           "name": "user",
-          "type": "text",
-          "description": "User principal name, display name or identity GUID.",
-          "tooltip": "User principal name, display name or identity GUID.",
+          "type": "select",
+          "description": "User (principal name or identity GUID).",
+          "tooltip": "User (principal name or identity GUID).",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_user_options"
         },
         {
           "title": "Access Level",
@@ -2191,22 +2588,25 @@
         {
           "title": "Project",
           "name": "project",
-          "type": "text",
+          "type": "select",
           "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
           "required": false,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_project_options"
         },
         {
           "title": "Work Item Id",
           "name": "work_item_id",
-          "type": "integer",
+          "type": "select",
           "description": "Work item ID.",
           "tooltip": "Work item ID.",
           "required": true,
           "editable": true,
-          "visible": true
+          "visible": true,
+          "apiOperation": "list_work_item_options",
+          "apiOnchange": true
         },
         {
           "title": "Fields",

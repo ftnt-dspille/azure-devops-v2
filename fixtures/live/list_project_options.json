@@ -1,0 +1,28 @@
+{
+  "calls": [
+    {
+      "body": {
+        "count": 1,
+        "value": [
+          {
+            "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+            "lastUpdateTime": "2000-01-01T18:39:07.76Z",
+            "name": "<project>",
+            "revision": 12,
+            "state": "wellFormed",
+            "url": "https://dev.azure.com/<organization>/_apis/projects/ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+            "visibility": "private"
+          }
+        ]
+      },
+      "method": "GET",
+      "path": "/<organization>/_apis/projects",
+      "status": 200
+    }
+  ],
+  "op": "list_project_options",
+  "params": {},
+  "result": [
+    "<project>"
+  ]
+}
