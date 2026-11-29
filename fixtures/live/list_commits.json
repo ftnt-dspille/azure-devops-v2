@@ -1,0 +1,67 @@
+{
+  "calls": [
+    {
+      "body": {
+        "count": 1,
+        "value": [
+          {
+            "author": {
+              "date": "2000-01-01T18:38:49Z",
+              "email": "user@example.com",
+              "name": "Example User"
+            },
+            "changeCounts": {
+              "Add": 3,
+              "Delete": 0,
+              "Edit": 0
+            },
+            "comment": "Initial placeholder commit",
+            "commitId": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
+            "committer": {
+              "date": "2000-01-01T18:38:49Z",
+              "email": "user@example.com",
+              "name": "Example User"
+            },
+            "remoteUrl": "https://dev.azure.com/<organization>/<project>/_git/sample-app/commit/c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/c3dc05bdf27c5d33a093b33bd8d785cbc6539407"
+          }
+        ]
+      },
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/git/repositories/sample-app/commits",
+      "status": 200
+    }
+  ],
+  "op": "list_commits",
+  "params": {
+    "branch": "main",
+    "repository_id": "sample-app",
+    "top": 5
+  },
+  "result": {
+    "count": 1,
+    "value": [
+      {
+        "author": {
+          "date": "2000-01-01T18:38:49Z",
+          "email": "user@example.com",
+          "name": "Example User"
+        },
+        "changeCounts": {
+          "Add": 3,
+          "Delete": 0,
+          "Edit": 0
+        },
+        "comment": "Initial placeholder commit",
+        "commitId": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
+        "committer": {
+          "date": "2000-01-01T18:38:49Z",
+          "email": "user@example.com",
+          "name": "Example User"
+        },
+        "remoteUrl": "https://dev.azure.com/<organization>/<project>/_git/sample-app/commit/c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/c3dc05bdf27c5d33a093b33bd8d785cbc6539407"
+      }
+    ]
+  }
+}

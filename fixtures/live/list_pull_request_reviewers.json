@@ -1,0 +1,56 @@
+{
+  "calls": [
+    {
+      "body": {
+        "count": 1,
+        "value": [
+          {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+              }
+            },
+            "displayName": "Example User",
+            "hasDeclined": false,
+            "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+            "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
+            "isFlagged": false,
+            "reviewerUrl": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/reviewers/90155a2e-9212-5b2a-94b2-d02956bafb62",
+            "uniqueName": "user@example.com",
+            "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62",
+            "vote": 0
+          }
+        ]
+      },
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/git/repositories/sample-app/pullRequests/1/reviewers",
+      "status": 200
+    }
+  ],
+  "op": "list_pull_request_reviewers",
+  "params": {
+    "pull_request_id": 1,
+    "repository_id": "sample-app"
+  },
+  "result": {
+    "count": 1,
+    "value": [
+      {
+        "_links": {
+          "avatar": {
+            "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+          }
+        },
+        "displayName": "Example User",
+        "hasDeclined": false,
+        "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+        "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
+        "isFlagged": false,
+        "reviewerUrl": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pullRequests/1/reviewers/90155a2e-9212-5b2a-94b2-d02956bafb62",
+        "uniqueName": "user@example.com",
+        "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62",
+        "vote": 0
+      }
+    ]
+  }
+}

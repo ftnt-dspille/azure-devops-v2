@@ -1,0 +1,24 @@
+{
+  "calls": [
+    {
+      "body": {
+        "$id": "1",
+        "errorCode": 0,
+        "eventId": 3000,
+        "innerException": null,
+        "message": "TF401180: The requested pull request was not found.",
+        "typeKey": "GitPullRequestNotFoundException",
+        "typeName": "Microsoft.TeamFoundation.Git.Server.GitPullRequestNotFoundException, Microsoft.TeamFoundation.Git.Server"
+      },
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/git/pullrequests/999999",
+      "status": 404
+    }
+  ],
+  "error": "GET /<project>/_apis/git/pullrequests/999999 returned HTTP 404: TF401180: The requested pull request was not found.",
+  "params": {
+    "pull_request_id": 999999
+  },
+  "source": "live",
+  "status": 404
+}

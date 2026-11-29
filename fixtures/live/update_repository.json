@@ -1,0 +1,108 @@
+{
+  "calls": [
+    {
+      "body": {
+        "_links": {
+          "commits": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/9612a7ab-5d59-59bf-8a19-1d0cdf95782c/commits"
+          },
+          "items": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/9612a7ab-5d59-59bf-8a19-1d0cdf95782c/items"
+          },
+          "project": {
+            "href": "vstfs:///Classification/TeamProject/ab84a180-abd8-5445-bc1e-5b5d2f118e46"
+          },
+          "pullRequests": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/9612a7ab-5d59-59bf-8a19-1d0cdf95782c/pullRequests"
+          },
+          "pushes": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/9612a7ab-5d59-59bf-8a19-1d0cdf95782c/pushes"
+          },
+          "refs": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/9612a7ab-5d59-59bf-8a19-1d0cdf95782c/refs"
+          },
+          "self": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/9612a7ab-5d59-59bf-8a19-1d0cdf95782c"
+          },
+          "ssh": {
+            "href": "user@example.com:v3/<organization>/<project>/example-created-repo"
+          },
+          "web": {
+            "href": "https://dev.azure.com/<organization>/<project>/_git/example-created-repo"
+          }
+        },
+        "id": "9612a7ab-5d59-59bf-8a19-1d0cdf95782c",
+        "isDisabled": false,
+        "isInMaintenance": false,
+        "name": "example-created-repo",
+        "project": {
+          "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+          "lastUpdateTime": "2000-01-01T18:39:07.76Z",
+          "name": "<project>",
+          "revision": 12,
+          "state": "wellFormed",
+          "url": "https://dev.azure.com/<organization>/_apis/projects/ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+          "visibility": "private"
+        },
+        "remoteUrl": "https://user@example.com/<organization>/<project>/_git/example-created-repo",
+        "size": 0,
+        "sshUrl": "user@example.com:v3/<organization>/<project>/example-created-repo",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/9612a7ab-5d59-59bf-8a19-1d0cdf95782c",
+        "webUrl": "https://dev.azure.com/<organization>/<project>/_git/example-created-repo"
+      },
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/git/repositories/example-created-repo",
+      "status": 200
+    },
+    {
+      "body": {
+        "id": "9612a7ab-5d59-59bf-8a19-1d0cdf95782c",
+        "isDisabled": false,
+        "isInMaintenance": false,
+        "name": "example-created-repo",
+        "project": {
+          "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+          "lastUpdateTime": "2000-01-01T18:39:07.76Z",
+          "name": "<project>",
+          "revision": 12,
+          "state": "wellFormed",
+          "url": "https://dev.azure.com/<organization>/_apis/projects/ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+          "visibility": "private"
+        },
+        "remoteUrl": "https://user@example.com/<organization>/<project>/_git/example-created-repo",
+        "size": 0,
+        "sshUrl": "user@example.com:v3/<organization>/<project>/example-created-repo",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/9612a7ab-5d59-59bf-8a19-1d0cdf95782c",
+        "webUrl": "https://dev.azure.com/<organization>/<project>/_git/example-created-repo"
+      },
+      "method": "PATCH",
+      "path": "/<organization>/<project>/_apis/git/repositories/9612a7ab-5d59-59bf-8a19-1d0cdf95782c",
+      "status": 200
+    }
+  ],
+  "op": "update_repository",
+  "params": {
+    "is_disabled": false,
+    "repository_id": "example-created-repo"
+  },
+  "result": {
+    "id": "9612a7ab-5d59-59bf-8a19-1d0cdf95782c",
+    "isDisabled": false,
+    "isInMaintenance": false,
+    "name": "example-created-repo",
+    "project": {
+      "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+      "lastUpdateTime": "2000-01-01T18:39:07.76Z",
+      "name": "<project>",
+      "revision": 12,
+      "state": "wellFormed",
+      "url": "https://dev.azure.com/<organization>/_apis/projects/ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+      "visibility": "private"
+    },
+    "remoteUrl": "https://user@example.com/<organization>/<project>/_git/example-created-repo",
+    "size": 0,
+    "sshUrl": "user@example.com:v3/<organization>/<project>/example-created-repo",
+    "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/9612a7ab-5d59-59bf-8a19-1d0cdf95782c",
+    "webUrl": "https://dev.azure.com/<organization>/<project>/_git/example-created-repo"
+  }
+}

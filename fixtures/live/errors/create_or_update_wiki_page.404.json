@@ -1,0 +1,40 @@
+{
+  "calls": [
+    {
+      "body": {
+        "$id": "1",
+        "errorCode": 0,
+        "eventId": 3000,
+        "innerException": null,
+        "message": "Could not find a Wiki with the provided Wiki Id.",
+        "typeKey": "WikiNotFoundException",
+        "typeName": "Microsoft.TeamFoundation.Wiki.Server.WikiNotFoundException, Microsoft.TeamFoundation.Wiki.Server"
+      },
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/wiki/wikis/example-missing-wiki/pages",
+      "status": 404
+    },
+    {
+      "body": {
+        "$id": "1",
+        "errorCode": 0,
+        "eventId": 3000,
+        "innerException": null,
+        "message": "Could not find a Wiki with the provided Wiki Id.",
+        "typeKey": "WikiNotFoundException",
+        "typeName": "Microsoft.TeamFoundation.Wiki.Server.WikiNotFoundException, Microsoft.TeamFoundation.Wiki.Server"
+      },
+      "method": "PUT",
+      "path": "/<organization>/<project>/_apis/wiki/wikis/example-missing-wiki/pages",
+      "status": 404
+    }
+  ],
+  "error": "PUT /<project>/_apis/wiki/wikis/example-missing-wiki/pages returned HTTP 404: Could not find a Wiki with the provided Wiki Id.",
+  "params": {
+    "content": "example-value",
+    "path": "/README.md",
+    "wiki_id": "example-missing-wiki"
+  },
+  "source": "live",
+  "status": 404
+}

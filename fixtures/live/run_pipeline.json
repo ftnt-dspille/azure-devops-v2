@@ -1,0 +1,96 @@
+{
+  "calls": [
+    {
+      "body": {
+        "_links": {
+          "pipeline": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/pipelines/1?revision=1"
+          },
+          "pipeline.web": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_build/definition?definitionId=1"
+          },
+          "self": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/pipelines/1/runs/5"
+          },
+          "web": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_build/results?buildId=5"
+          }
+        },
+        "createdDate": "2000-01-01T18:52:14.156356Z",
+        "id": 5,
+        "name": "20261129.5",
+        "pipeline": {
+          "folder": "\\",
+          "id": 1,
+          "name": "sample-app-ci",
+          "revision": 1,
+          "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/pipelines/1?revision=1"
+        },
+        "resources": {
+          "repositories": {
+            "self": {
+              "refName": "refs/heads/main",
+              "repository": {
+                "id": "dd02dd5d-fc84-556a-8f0f-4887d427e09b",
+                "type": "azureReposGit"
+              },
+              "version": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407"
+            }
+          }
+        },
+        "state": "inProgress",
+        "templateParameters": {},
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/pipelines/1/runs/5"
+      },
+      "method": "POST",
+      "path": "/<organization>/<project>/_apis/pipelines/1/runs",
+      "status": 200
+    }
+  ],
+  "op": "run_pipeline",
+  "params": {
+    "branch": "main",
+    "pipeline_id": 1
+  },
+  "result": {
+    "_links": {
+      "pipeline": {
+        "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/pipelines/1?revision=1"
+      },
+      "pipeline.web": {
+        "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_build/definition?definitionId=1"
+      },
+      "self": {
+        "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/pipelines/1/runs/5"
+      },
+      "web": {
+        "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_build/results?buildId=5"
+      }
+    },
+    "createdDate": "2000-01-01T18:52:14.156356Z",
+    "id": 5,
+    "name": "20261129.5",
+    "pipeline": {
+      "folder": "\\",
+      "id": 1,
+      "name": "sample-app-ci",
+      "revision": 1,
+      "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/pipelines/1?revision=1"
+    },
+    "resources": {
+      "repositories": {
+        "self": {
+          "refName": "refs/heads/main",
+          "repository": {
+            "id": "dd02dd5d-fc84-556a-8f0f-4887d427e09b",
+            "type": "azureReposGit"
+          },
+          "version": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407"
+        }
+      }
+    },
+    "state": "inProgress",
+    "templateParameters": {},
+    "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/pipelines/1/runs/5"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "calls": [
+    {
+      "body": {
+        "count": 1,
+        "value": [
+          {
+            "_links": {
+              "self": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/pipelines/1?revision=1"
+              },
+              "web": {
+                "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_build/definition?definitionId=1"
+              }
+            },
+            "folder": "\\",
+            "id": 1,
+            "name": "sample-app-ci",
+            "revision": 1,
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/pipelines/1?revision=1"
+          }
+        ]
+      },
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/pipelines",
+      "status": 200
+    }
+  ],
+  "op": "list_pipelines",
+  "params": {
+    "top": 5
+  },
+  "result": {
+    "count": 1,
+    "value": [
+      {
+        "_links": {
+          "self": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/pipelines/1?revision=1"
+          },
+          "web": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_build/definition?definitionId=1"
+          }
+        },
+        "folder": "\\",
+        "id": 1,
+        "name": "sample-app-ci",
+        "revision": 1,
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/pipelines/1?revision=1"
+      }
+    ]
+  }
+}

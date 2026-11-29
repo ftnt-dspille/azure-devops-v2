@@ -1,0 +1,24 @@
+{
+  "calls": [
+    {
+      "body": {
+        "$id": "1",
+        "errorCode": 0,
+        "eventId": 3000,
+        "innerException": null,
+        "message": "The resource doesn't exist or the user doesn't have admin permission.",
+        "typeKey": "AccessDeniedException",
+        "typeName": "Microsoft.Azure.Pipelines.Checks.WebApi.AccessDeniedException, Microsoft.Azure.Pipelines.Checks.WebApi"
+      },
+      "method": "PATCH",
+      "path": "/<organization>/<project>/_apis/pipelines/pipelinePermissions/endpoint/c2eecfdc-8e41-55b6-929a-9a1616b6e7ec",
+      "status": 401
+    }
+  ],
+  "error": "PATCH /<project>/_apis/pipelines/pipelinePermissions/endpoint/c2eecfdc-8e41-55b6-929a-9a1616b6e7ec returned HTTP 401: The resource doesn't exist or the user doesn't have admin permission.",
+  "params": {
+    "service_connection_id": "c2eecfdc-8e41-55b6-929a-9a1616b6e7ec"
+  },
+  "source": "live",
+  "status": null
+}

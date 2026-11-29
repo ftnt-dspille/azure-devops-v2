@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "body": {
+        "$id": "1",
+        "errorCode": 0,
+        "eventId": 3000,
+        "innerException": null,
+        "message": "The pipeline '999999' does not exist",
+        "typeKey": "PipelineNotFoundException",
+        "typeName": "Microsoft.Azure.Pipelines.WebApi.PipelineNotFoundException, Microsoft.Azure.Pipelines.WebApi"
+      },
+      "method": "POST",
+      "path": "/<organization>/<project>/_apis/pipelines/999999/runs",
+      "status": 404
+    }
+  ],
+  "error": "POST /<project>/_apis/pipelines/999999/runs returned HTTP 404: The pipeline '999999' does not exist",
+  "params": {
+    "branch": "main",
+    "pipeline_id": 999999
+  },
+  "source": "live",
+  "status": 404
+}

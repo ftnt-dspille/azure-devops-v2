@@ -1,0 +1,417 @@
+{
+  "connector": "azure-devops-v2",
+  "version": "3.0.0",
+  "ops_total": 48,
+  "ops": [
+    {
+      "op": "list_projects",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:1"
+    },
+    {
+      "op": "list_repositories",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:2"
+    },
+    {
+      "op": "list_pipelines",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:3"
+    },
+    {
+      "op": "list_pipeline_runs",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:4"
+    },
+    {
+      "op": "get_pipeline_run",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:5"
+    },
+    {
+      "op": "get_pipeline_run",
+      "version": "3.0.0",
+      "status": "expected-error",
+      "note": null,
+      "ref": "op:6",
+      "id": "get_pipeline_run_missing"
+    },
+    {
+      "op": "run_pipeline",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": "hosted agent job; ran on the lab org",
+      "ref": "op:7"
+    },
+    {
+      "op": "create_repository",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:8"
+    },
+    {
+      "op": "update_repository",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:9"
+    },
+    {
+      "op": "list_branches",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:10"
+    },
+    {
+      "op": "create_branch",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:11"
+    },
+    {
+      "op": "delete_branch",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:12"
+    },
+    {
+      "op": "list_commits",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:13"
+    },
+    {
+      "op": "get_commit",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:14"
+    },
+    {
+      "op": "get_commit",
+      "version": "3.0.0",
+      "status": "expected-error",
+      "note": null,
+      "ref": "op:15",
+      "id": "get_commit_missing"
+    },
+    {
+      "op": "get_file_from_repository",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:16"
+    },
+    {
+      "op": "get_file_from_repository",
+      "version": "3.0.0",
+      "status": "expected-error",
+      "note": null,
+      "ref": "op:17",
+      "id": "get_file_missing_repo"
+    },
+    {
+      "op": "create_new_file_in_repository",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:18"
+    },
+    {
+      "op": "update_file_in_repository",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:19"
+    },
+    {
+      "op": "push_repository",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:20"
+    },
+    {
+      "op": "delete_existing_file_in_repository",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:21"
+    },
+    {
+      "op": "list_pull_requests",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:22"
+    },
+    {
+      "op": "get_pull_requests_by_id",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:23"
+    },
+    {
+      "op": "get_pull_requests_by_id",
+      "version": "3.0.0",
+      "status": "expected-error",
+      "note": null,
+      "ref": "op:24",
+      "id": "get_pull_request_missing"
+    },
+    {
+      "op": "update_pull_request",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:25"
+    },
+    {
+      "op": "list_pull_request_reviewers",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:26"
+    },
+    {
+      "op": "add_pull_request_reviewer",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:27"
+    },
+    {
+      "op": "list_pull_request_commits",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:28"
+    },
+    {
+      "op": "create_pull_request_comment",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:29"
+    },
+    {
+      "op": "list_pull_request_comment",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:30"
+    },
+    {
+      "op": "create_branch",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:31",
+      "id": "create_target_branch"
+    },
+    {
+      "op": "create_pull_request",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": "one open pull request per source and target, so each run opens it against its own target branch",
+      "ref": "op:32"
+    },
+    {
+      "op": "create_merge_request",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:33"
+    },
+    {
+      "op": "list_users",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:34"
+    },
+    {
+      "op": "create_work_item",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:35"
+    },
+    {
+      "op": "get_work_item",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:36"
+    },
+    {
+      "op": "get_work_item",
+      "version": "3.0.0",
+      "status": "expected-error",
+      "note": null,
+      "ref": "op:37",
+      "id": "get_work_item_missing"
+    },
+    {
+      "op": "update_work_item",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:38"
+    },
+    {
+      "op": "query_work_items",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:39"
+    },
+    {
+      "op": "add_work_item_comment",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:40"
+    },
+    {
+      "op": "list_work_item_comments",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:41"
+    },
+    {
+      "op": "get_wiki_page",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:42"
+    },
+    {
+      "op": "create_or_update_wiki_page",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:43"
+    },
+    {
+      "op": "list_service_connections",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:44"
+    },
+    {
+      "op": "revoke_service_connection_pipeline_access",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:45"
+    },
+    {
+      "op": "list_audit_log",
+      "version": "3.0.0",
+      "status": "expected-error",
+      "note": null,
+      "ref": "op:46"
+    },
+    {
+      "op": "update_user_access",
+      "version": "3.0.0",
+      "status": "expected-error",
+      "note": null,
+      "ref": "op:47"
+    },
+    {
+      "op": "execute_an_api_request",
+      "version": "3.0.0",
+      "status": "ok",
+      "note": null,
+      "ref": "op:48"
+    }
+  ],
+  "branches": [
+    {
+      "branch": "incident_creates_work_item",
+      "version": "3.0.0",
+      "status": "finished",
+      "expected_outcome": "created",
+      "result": "live",
+      "ref": "run:1"
+    },
+    {
+      "branch": "incident_work_item_refused",
+      "version": "3.0.0",
+      "status": "finished with error",
+      "expected_outcome": "not_created",
+      "result": "live",
+      "ref": "run:2"
+    },
+    {
+      "branch": "pr_gate_awaiting_review",
+      "version": "3.0.0",
+      "status": "finished",
+      "expected_outcome": "awaiting_review",
+      "result": "live",
+      "ref": "run:3"
+    },
+    {
+      "branch": "revoke_known_connection",
+      "version": "3.0.0",
+      "status": "finished",
+      "expected_outcome": "revoked",
+      "result": "live",
+      "ref": "run:4"
+    },
+    {
+      "branch": "revoke_unknown_connection",
+      "version": "3.0.0",
+      "status": "finished",
+      "expected_outcome": "not_found",
+      "result": "live",
+      "ref": "run:5"
+    }
+  ],
+  "not_live_testable": [
+    {
+      "item": "PR review gate: approved branch",
+      "reason": "the lab identity cannot cast an approving vote on a pull request it did not author (a human reviewer must vote); the awaiting_review branch is live."
+    },
+    {
+      "item": "list_audit_log success",
+      "reason": "the lab identity has no org-level 'View audit log' permission (live 403); granting it is outside the least-project-permission grant. The live run checks the 403."
+    },
+    {
+      "item": "update_user_access success",
+      "reason": "the lab identity has no org-level 'Users' permission (live 403). The live run checks the 403; the success shape is synthetic (fixtures/synthetic)."
+    },
+    {
+      "item": "HTTP 401 for every operation",
+      "reason": "a 401 needs a second configuration with a wrong secret; the live 401 recordings (fixtures/live/errors) cover each operation and the offline replay checks them."
+    },
+    {
+      "item": "HTTP 429",
+      "reason": "throttling cannot be provoked on demand on a lab project; the body is synthetic (fixtures/live/status/429.json)."
+    },
+    {
+      "item": "disable a repository (is_disabled true)",
+      "reason": "Azure DevOps refuses the change through the API for this repository type ('The repository change is not supported'). The live run only enables."
+    }
+  ]
+}

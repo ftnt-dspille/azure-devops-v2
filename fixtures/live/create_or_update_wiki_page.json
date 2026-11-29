@@ -1,0 +1,52 @@
+{
+  "calls": [
+    {
+      "body": {
+        "content": "",
+        "gitItemPath": "/Example%2DRunbook.md",
+        "id": 3,
+        "order": 1,
+        "path": "/Example-Runbook",
+        "remoteUrl": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_wiki/wikis/0de244be-5325-5d1b-a51d-1cbb9cbca782?pagePath=%2FExample-Runbook",
+        "subPages": [],
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wiki/wikis/0de244be-5325-5d1b-a51d-1cbb9cbca782/pages/%2FExample-Runbook"
+      },
+      "etag": "\"b8e4815f9efa5be9b8cf8b673977c937a1b549e2\"",
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/wiki/wikis/0de244be-5325-5d1b-a51d-1cbb9cbca782/pages",
+      "status": 200
+    },
+    {
+      "body": {
+        "content": "# Runbook\n\nPlaceholder (example.com).",
+        "gitItemPath": "/Example%2DRunbook.md",
+        "id": 3,
+        "order": 1,
+        "path": "/Example-Runbook",
+        "remoteUrl": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_wiki/wikis/0de244be-5325-5d1b-a51d-1cbb9cbca782?pagePath=%2FExample-Runbook",
+        "subPages": [],
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wiki/wikis/0de244be-5325-5d1b-a51d-1cbb9cbca782/pages/%2FExample-Runbook"
+      },
+      "etag": "\"b8e4815f9efa5be9b8cf8b673977c937a1b549e2\"",
+      "method": "PUT",
+      "path": "/<organization>/<project>/_apis/wiki/wikis/0de244be-5325-5d1b-a51d-1cbb9cbca782/pages",
+      "status": 200
+    }
+  ],
+  "op": "create_or_update_wiki_page",
+  "params": {
+    "content": "# Runbook\n\nPlaceholder (example.com).",
+    "path": "/Example-Runbook",
+    "wiki_id": "0de244be-5325-5d1b-a51d-1cbb9cbca782"
+  },
+  "result": {
+    "content": "# Runbook\n\nPlaceholder (example.com).",
+    "gitItemPath": "/Example%2DRunbook.md",
+    "id": 3,
+    "order": 1,
+    "path": "/Example-Runbook",
+    "remoteUrl": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_wiki/wikis/0de244be-5325-5d1b-a51d-1cbb9cbca782?pagePath=%2FExample-Runbook",
+    "subPages": [],
+    "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wiki/wikis/0de244be-5325-5d1b-a51d-1cbb9cbca782/pages/%2FExample-Runbook"
+  }
+}

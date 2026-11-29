@@ -1,0 +1,24 @@
+{
+  "calls": [
+    {
+      "body": {
+        "$id": "1",
+        "errorCode": 0,
+        "eventId": 3200,
+        "innerException": null,
+        "message": "TF401232: Work item 999999 does not exist, or you do not have permissions to read it.",
+        "typeKey": "WorkItemUnauthorizedAccessException",
+        "typeName": "Microsoft.TeamFoundation.WorkItemTracking.Server.WorkItemUnauthorizedAccessException, Microsoft.TeamFoundation.WorkItemTracking.Server"
+      },
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/wit/workitems/999999",
+      "status": 404
+    }
+  ],
+  "error": "GET /<project>/_apis/wit/workitems/999999 returned HTTP 404: TF401232: Work item 999999 does not exist, or you do not have permissions to read it.",
+  "params": {
+    "work_item_id": 999999
+  },
+  "source": "live",
+  "status": 404
+}

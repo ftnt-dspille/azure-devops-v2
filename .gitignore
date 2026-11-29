@@ -1,0 +1,9 @@
+.cache/
+scratch/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+.pytest_cache/
+.coverage

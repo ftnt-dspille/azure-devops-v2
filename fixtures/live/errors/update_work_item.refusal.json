@@ -1,0 +1,27 @@
+{
+  "calls": [
+    {
+      "body": {
+        "$id": "1",
+        "errorCode": 0,
+        "eventId": 3000,
+        "innerException": null,
+        "message": "Unable to evaluate path /fields/docs/example.md.",
+        "typeKey": "VssPropertyValidationException",
+        "typeName": "Microsoft.VisualStudio.Services.Common.VssPropertyValidationException, Microsoft.VisualStudio.Services.Common"
+      },
+      "method": "PATCH",
+      "path": "/<organization>/<project>/_apis/wit/workitems/999999",
+      "status": 400
+    }
+  ],
+  "error": "PATCH /<project>/_apis/wit/workitems/999999 returned HTTP 400: Unable to evaluate path /fields/docs/example.md.",
+  "params": {
+    "fields": {
+      "docs/example.md": "placeholder"
+    },
+    "work_item_id": 999999
+  },
+  "source": "live",
+  "status": null
+}

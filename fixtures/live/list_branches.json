@@ -1,0 +1,132 @@
+{
+  "calls": [
+    {
+      "body": {
+        "count": 3,
+        "value": [
+          {
+            "creator": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+                }
+              },
+              "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+              "displayName": "Example User",
+              "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+              "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
+              "uniqueName": "user@example.com",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62"
+            },
+            "name": "refs/heads/feature/example-change",
+            "objectId": "a79e7f0e94855ee4882794a37dab07afaca9b6de",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/refs?filter=heads%2Ffeature%2Fexample-change"
+          },
+          {
+            "creator": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+                }
+              },
+              "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+              "displayName": "Example User",
+              "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+              "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
+              "uniqueName": "user@example.com",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62"
+            },
+            "name": "refs/heads/feature/second",
+            "objectId": "ff60a99ea06d52baaf555380e14897f6221555b6",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/refs?filter=heads%2Ffeature%2Fsecond"
+          },
+          {
+            "creator": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+                }
+              },
+              "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+              "displayName": "Example User",
+              "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+              "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
+              "uniqueName": "user@example.com",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62"
+            },
+            "name": "refs/heads/main",
+            "objectId": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/refs?filter=heads%2Fmain"
+          }
+        ]
+      },
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/git/repositories/sample-app/refs",
+      "status": 200
+    }
+  ],
+  "op": "list_branches",
+  "params": {
+    "repository_id": "sample-app",
+    "top": 20
+  },
+  "result": {
+    "count": 3,
+    "value": [
+      {
+        "creator": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+            }
+          },
+          "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+          "displayName": "Example User",
+          "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+          "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
+          "uniqueName": "user@example.com",
+          "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62"
+        },
+        "name": "refs/heads/feature/example-change",
+        "objectId": "a79e7f0e94855ee4882794a37dab07afaca9b6de",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/refs?filter=heads%2Ffeature%2Fexample-change"
+      },
+      {
+        "creator": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+            }
+          },
+          "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+          "displayName": "Example User",
+          "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+          "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
+          "uniqueName": "user@example.com",
+          "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62"
+        },
+        "name": "refs/heads/feature/second",
+        "objectId": "ff60a99ea06d52baaf555380e14897f6221555b6",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/refs?filter=heads%2Ffeature%2Fsecond"
+      },
+      {
+        "creator": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+            }
+          },
+          "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+          "displayName": "Example User",
+          "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+          "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
+          "uniqueName": "user@example.com",
+          "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62"
+        },
+        "name": "refs/heads/main",
+        "objectId": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/refs?filter=heads%2Fmain"
+      }
+    ]
+  }
+}

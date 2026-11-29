@@ -1,0 +1,2224 @@
+{
+  "name": "azure-devops-v2",
+  "label": "Azure DevOps v2",
+  "version": "3.0.0",
+  "publisher": "Fortinet",
+  "description": "Azure DevOps connector. Manages repositories, branches, files, pull requests and merges, pipelines and runs, work items and wiki pages, service connection pipeline access and user access in an Azure DevOps organization, and reads the organization audit log. Authenticates with a Microsoft Entra ID app registration (client credentials, recommended) or a personal access token. Includes an execute API request operation that calls any Azure DevOps REST endpoint of the organization with the connector credentials.",
+  "cs_approved": false,
+  "cs_compatible": true,
+  "category": "Source Code Management",
+  "tags": [
+    "Azure DevOps",
+    "Git",
+    "Pipelines",
+    "Work items",
+    "Pull requests",
+    "DevSecOps"
+  ],
+  "icon_small_name": "small.png",
+  "icon_large_name": "large.png",
+  "help_online": "",
+  "configuration": {
+    "fields": [
+      {
+        "title": "Server URL",
+        "name": "server_url",
+        "type": "text",
+        "required": true,
+        "editable": true,
+        "visible": true,
+        "value": "https://dev.azure.com",
+        "description": "Azure DevOps base URL. Use https://dev.azure.com for Azure DevOps Services.",
+        "tooltip": "Azure DevOps base URL. Use https://dev.azure.com for Azure DevOps Services."
+      },
+      {
+        "title": "Organization Name",
+        "name": "organization",
+        "type": "text",
+        "required": true,
+        "editable": true,
+        "visible": true,
+        "value": "",
+        "description": "Name of the Azure DevOps organization (the dev.azure.com/<organization> segment).",
+        "tooltip": "Name of the Azure DevOps organization (the dev.azure.com/<organization> segment)."
+      },
+      {
+        "title": "Default Project",
+        "name": "project",
+        "type": "text",
+        "required": false,
+        "editable": true,
+        "visible": true,
+        "value": "",
+        "description": "Project used when an operation leaves Project empty.",
+        "tooltip": "Project used when an operation leaves Project empty."
+      },
+      {
+        "title": "Authentication Type",
+        "name": "auth_type",
+        "type": "select",
+        "required": true,
+        "editable": true,
+        "visible": true,
+        "options": [
+          "Entra ID Service Principal",
+          "Personal Access Token"
+        ],
+        "value": "Entra ID Service Principal",
+        "description": "Entra ID service principal (client credentials) is recommended. A personal access token is supported for customers that use one.",
+        "tooltip": "Entra ID service principal (client credentials) is recommended. A personal access token is supported for customers that use one."
+      },
+      {
+        "title": "Directory (Tenant) ID",
+        "name": "tenant_id",
+        "type": "text",
+        "required": false,
+        "editable": true,
+        "visible": true,
+        "value": "",
+        "description": "Entra ID tenant of the app registration (service principal auth).",
+        "tooltip": "Entra ID tenant of the app registration (service principal auth)."
+      },
+      {
+        "title": "Application (Client) ID",
+        "name": "client_id",
+        "type": "text",
+        "required": false,
+        "editable": true,
+        "visible": true,
+        "value": "",
+        "description": "Client ID of the app registration (service principal auth). The app must be a user in the organization.",
+        "tooltip": "Client ID of the app registration (service principal auth). The app must be a user in the organization."
+      },
+      {
+        "title": "Client Secret",
+        "name": "client_secret",
+        "type": "password",
+        "required": false,
+        "editable": true,
+        "visible": true,
+        "value": "",
+        "description": "Client secret value (not the secret ID) of the app registration.",
+        "tooltip": "Client secret value (not the secret ID) of the app registration."
+      },
+      {
+        "title": "Personal Access Token",
+        "name": "api_key",
+        "type": "password",
+        "required": false,
+        "editable": true,
+        "visible": true,
+        "value": "",
+        "description": "Personal access token, used only when the authentication type is Personal Access Token.",
+        "tooltip": "Personal access token, used only when the authentication type is Personal Access Token."
+      },
+      {
+        "title": "Principal Name",
+        "name": "principalName",
+        "type": "text",
+        "required": false,
+        "editable": true,
+        "visible": true,
+        "value": "",
+        "description": "Optional. When set, the health check requires this user or principal to be a member of the organization.",
+        "tooltip": "Optional. When set, the health check requires this user or principal to be a member of the organization."
+      },
+      {
+        "title": "API Version",
+        "name": "api_version",
+        "type": "text",
+        "required": false,
+        "editable": true,
+        "visible": true,
+        "value": "7.1",
+        "description": "Azure DevOps REST API version.",
+        "tooltip": "Azure DevOps REST API version."
+      },
+      {
+        "title": "Verify SSL",
+        "name": "verify_ssl",
+        "type": "checkbox",
+        "required": false,
+        "editable": true,
+        "visible": true,
+        "value": true,
+        "description": "Verify the TLS certificate of the Azure DevOps host.",
+        "tooltip": "Verify the TLS certificate of the Azure DevOps host."
+      }
+    ]
+  },
+  "operations": [
+    {
+      "operation": "add_pull_request_reviewer",
+      "title": "Add Pull Request Reviewer",
+      "description": "Adds a reviewer to a pull request.",
+      "category": "remediation",
+      "annotation": "add_pull_request_reviewer",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Pull Request Id",
+          "name": "pull_request_id",
+          "type": "integer",
+          "description": "Pull request ID.",
+          "tooltip": "Pull request ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Reviewer",
+          "name": "reviewer",
+          "type": "text",
+          "description": "Reviewer display name, UPN or identity ID.",
+          "tooltip": "Reviewer display name, UPN or identity ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Is Required",
+          "name": "is_required",
+          "type": "checkbox",
+          "description": "Required reviewer.",
+          "tooltip": "Required reviewer.",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": false
+        }
+      ]
+    },
+    {
+      "operation": "add_work_item_comment",
+      "title": "Add Work Item Comment",
+      "description": "Adds a comment to a work item.",
+      "category": "ticketing",
+      "annotation": "add_work_item_comment",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Work Item Id",
+          "name": "work_item_id",
+          "type": "integer",
+          "description": "Work item ID.",
+          "tooltip": "Work item ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Text",
+          "name": "text",
+          "type": "text",
+          "description": "Comment text.",
+          "tooltip": "Comment text.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "create_branch",
+      "title": "Create Branch",
+      "description": "Creates a branch from an existing branch.",
+      "category": "remediation",
+      "annotation": "create_branch",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Branch",
+          "name": "branch",
+          "type": "text",
+          "description": "New branch name.",
+          "tooltip": "New branch name.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Source Branch",
+          "name": "source_branch",
+          "type": "text",
+          "description": "Existing branch to start from.",
+          "tooltip": "Existing branch to start from.",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": "main"
+        }
+      ]
+    },
+    {
+      "operation": "create_merge_request",
+      "title": "Create Merge Commit",
+      "description": "Creates a merge commit of two or more parent commits.",
+      "category": "remediation",
+      "annotation": "create_merge_request",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Parents",
+          "name": "parents",
+          "type": "text",
+          "description": "Comma-separated parent commit IDs (two or more).",
+          "tooltip": "Comma-separated parent commit IDs (two or more).",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Comment",
+          "name": "comment",
+          "type": "text",
+          "description": "Merge commit message.",
+          "tooltip": "Merge commit message.",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": ""
+        }
+      ]
+    },
+    {
+      "operation": "create_new_file_in_repository",
+      "title": "Create File In Repository",
+      "description": "Commits a new file to a branch.",
+      "category": "remediation",
+      "annotation": "create_new_file_in_repository",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Branch",
+          "name": "branch",
+          "type": "text",
+          "description": "Branch name, for example main or feature/example. The refs/heads/ prefix is optional.",
+          "tooltip": "Branch name, for example main or feature/example. The refs/heads/ prefix is optional.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Commit Message",
+          "name": "commit_message",
+          "type": "text",
+          "description": "Commit message.",
+          "tooltip": "Commit message.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "File Path",
+          "name": "file_path",
+          "type": "text",
+          "description": "Path of the new file, for example /docs/new.md.",
+          "tooltip": "Path of the new file, for example /docs/new.md.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Content",
+          "name": "content",
+          "type": "text",
+          "description": "File content (text).",
+          "tooltip": "File content (text).",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": ""
+        }
+      ]
+    },
+    {
+      "operation": "create_or_update_wiki_page",
+      "title": "Create Or Update Wiki Page",
+      "description": "Creates or replaces a wiki page.",
+      "category": "remediation",
+      "annotation": "create_or_update_wiki_page",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Wiki Id",
+          "name": "wiki_id",
+          "type": "text",
+          "description": "Wiki ID or name.",
+          "tooltip": "Wiki ID or name.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Path",
+          "name": "path",
+          "type": "text",
+          "description": "Page path, for example /Runbooks/Triage.",
+          "tooltip": "Page path, for example /Runbooks/Triage.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Content",
+          "name": "content",
+          "type": "text",
+          "description": "Page content (Markdown).",
+          "tooltip": "Page content (Markdown).",
+          "required": true,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "create_pull_request",
+      "title": "Create Pull Request",
+      "description": "Opens a pull request, optionally with reviewers.",
+      "category": "remediation",
+      "annotation": "create_pull_request",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Source Branch",
+          "name": "source_branch",
+          "type": "text",
+          "description": "Source branch.",
+          "tooltip": "Source branch.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Target Branch",
+          "name": "target_branch",
+          "type": "text",
+          "description": "Target branch.",
+          "tooltip": "Target branch.",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": "main"
+        },
+        {
+          "title": "Title",
+          "name": "title",
+          "type": "text",
+          "description": "Pull request title.",
+          "tooltip": "Pull request title.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Description",
+          "name": "description",
+          "type": "text",
+          "description": "Pull request description.",
+          "tooltip": "Pull request description.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Reviewers",
+          "name": "reviewers",
+          "type": "text",
+          "description": "Comma-separated reviewers (display name, UPN or ID).",
+          "tooltip": "Comma-separated reviewers (display name, UPN or ID).",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Is Draft",
+          "name": "is_draft",
+          "type": "checkbox",
+          "description": "Create as a draft.",
+          "tooltip": "Create as a draft.",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": false
+        }
+      ]
+    },
+    {
+      "operation": "create_pull_request_comment",
+      "title": "Create Pull Request Comment",
+      "description": "Starts a comment thread on a pull request, or replies in a thread.",
+      "category": "ticketing",
+      "annotation": "create_pull_request_comment",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Pull Request Id",
+          "name": "pull_request_id",
+          "type": "integer",
+          "description": "Pull request ID.",
+          "tooltip": "Pull request ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Content",
+          "name": "content",
+          "type": "text",
+          "description": "Comment text.",
+          "tooltip": "Comment text.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Thread Id",
+          "name": "thread_id",
+          "type": "integer",
+          "description": "Existing thread to reply to. Leave empty to start a thread.",
+          "tooltip": "Existing thread to reply to. Leave empty to start a thread.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Parent Comment Id",
+          "name": "parent_comment_id",
+          "type": "integer",
+          "description": "Comment to reply to within the thread.",
+          "tooltip": "Comment to reply to within the thread.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "create_repository",
+      "title": "Create Repository",
+      "description": "Creates an empty Git repository in a project.",
+      "category": "remediation",
+      "annotation": "create_repository",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Name",
+          "name": "name",
+          "type": "text",
+          "description": "Repository name.",
+          "tooltip": "Repository name.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "create_work_item",
+      "title": "Create Work Item",
+      "description": "Creates a work item (Issue, Task or Epic as the process allows), for example from a FortiSOAR incident.",
+      "category": "ticketing",
+      "annotation": "create_work_item",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Work Item Type",
+          "name": "work_item_type",
+          "type": "text",
+          "description": "Work item type, for example Issue, Task or Epic (as the process allows).",
+          "tooltip": "Work item type, for example Issue, Task or Epic (as the process allows).",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Title",
+          "name": "title",
+          "type": "text",
+          "description": "Title.",
+          "tooltip": "Title.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Description",
+          "name": "description",
+          "type": "text",
+          "description": "Description (HTML or text).",
+          "tooltip": "Description (HTML or text).",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Fields",
+          "name": "fields",
+          "type": "textarea",
+          "description": "Other fields as a JSON object, for example {\"System.Tags\": \"soc; fortisoar\"}.",
+          "tooltip": "Other fields as a JSON object, for example {\"System.Tags\": \"soc; fortisoar\"}.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "delete_branch",
+      "title": "Delete Branch",
+      "description": "Deletes a branch.",
+      "category": "remediation",
+      "annotation": "delete_branch",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Branch",
+          "name": "branch",
+          "type": "text",
+          "description": "Branch to delete.",
+          "tooltip": "Branch to delete.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "delete_existing_file_in_repository",
+      "title": "Delete File In Repository",
+      "description": "Commits the deletion of a file.",
+      "category": "remediation",
+      "annotation": "delete_existing_file_in_repository",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Branch",
+          "name": "branch",
+          "type": "text",
+          "description": "Branch name, for example main or feature/example. The refs/heads/ prefix is optional.",
+          "tooltip": "Branch name, for example main or feature/example. The refs/heads/ prefix is optional.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Commit Message",
+          "name": "commit_message",
+          "type": "text",
+          "description": "Commit message.",
+          "tooltip": "Commit message.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "File Path",
+          "name": "file_path",
+          "type": "text",
+          "description": "Path of the file to delete.",
+          "tooltip": "Path of the file to delete.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "execute_an_api_request",
+      "title": "Execute API Request",
+      "description": "Calls any Azure DevOps REST endpoint of the organization with the connector credentials.",
+      "category": "generic",
+      "annotation": "execute_an_api_request",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Method",
+          "name": "method",
+          "type": "select",
+          "description": "HTTP method.",
+          "tooltip": "HTTP method.",
+          "required": true,
+          "editable": true,
+          "visible": true,
+          "options": [
+            "GET",
+            "POST",
+            "PUT",
+            "PATCH",
+            "DELETE"
+          ]
+        },
+        {
+          "title": "Endpoint",
+          "name": "endpoint",
+          "type": "text",
+          "description": "Path under the organization, for example /_apis/projects. Must not be a URL.",
+          "tooltip": "Path under the organization, for example /_apis/projects. Must not be a URL.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Query Params",
+          "name": "query_params",
+          "type": "textarea",
+          "description": "Query parameters as a JSON object.",
+          "tooltip": "Query parameters as a JSON object.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Payload",
+          "name": "payload",
+          "type": "textarea",
+          "description": "Request body as a JSON value.",
+          "tooltip": "Request body as a JSON value.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Content Type",
+          "name": "content_type",
+          "type": "text",
+          "description": "Content-Type override, for example application/json-patch+json.",
+          "tooltip": "Content-Type override, for example application/json-patch+json.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "get_commit",
+      "title": "Get Commit",
+      "description": "Returns one commit by SHA.",
+      "category": "investigation",
+      "annotation": "get_commit",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Commit Id",
+          "name": "commit_id",
+          "type": "text",
+          "description": "Commit SHA (40 hex characters).",
+          "tooltip": "Commit SHA (40 hex characters).",
+          "required": true,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "get_file_from_repository",
+      "title": "Get File From Repository",
+      "description": "Reads a file from a branch.",
+      "category": "investigation",
+      "annotation": "get_file_from_repository",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Branch",
+          "name": "branch",
+          "type": "text",
+          "description": "Branch to read from.",
+          "tooltip": "Branch to read from.",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": "main"
+        },
+        {
+          "title": "Path",
+          "name": "path",
+          "type": "text",
+          "description": "File path in the repository, for example /README.md.",
+          "tooltip": "File path in the repository, for example /README.md.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "get_pipeline_run",
+      "title": "Get Pipeline Run",
+      "description": "Returns one pipeline run with its state and result.",
+      "category": "investigation",
+      "annotation": "get_pipeline_run",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Pipeline Id",
+          "name": "pipeline_id",
+          "type": "integer",
+          "description": "Pipeline ID.",
+          "tooltip": "Pipeline ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Run Id",
+          "name": "run_id",
+          "type": "integer",
+          "description": "Run ID.",
+          "tooltip": "Run ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "get_pull_requests_by_id",
+      "title": "Get Pull Request",
+      "description": "Returns one pull request by ID.",
+      "category": "investigation",
+      "annotation": "get_pull_requests_by_id",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Pull Request Id",
+          "name": "pull_request_id",
+          "type": "integer",
+          "description": "Pull request ID.",
+          "tooltip": "Pull request ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "get_wiki_page",
+      "title": "Get Wiki Page",
+      "description": "Reads a wiki page with its content.",
+      "category": "investigation",
+      "annotation": "get_wiki_page",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Wiki Id",
+          "name": "wiki_id",
+          "type": "text",
+          "description": "Wiki ID or name.",
+          "tooltip": "Wiki ID or name.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Path",
+          "name": "path",
+          "type": "text",
+          "description": "Page path, for example /Home.",
+          "tooltip": "Page path, for example /Home.",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": "/Home"
+        }
+      ]
+    },
+    {
+      "operation": "get_work_item",
+      "title": "Get Work Item",
+      "description": "Returns one work item with its fields.",
+      "category": "ticketing",
+      "annotation": "get_work_item",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Work Item Id",
+          "name": "work_item_id",
+          "type": "integer",
+          "description": "Work item ID.",
+          "tooltip": "Work item ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "list_audit_log",
+      "title": "List Audit Log",
+      "description": "Lists organization audit entries in a time window (repo, pipeline and permission changes).",
+      "category": "investigation",
+      "annotation": "list_audit_log",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Start Time",
+          "name": "start_time",
+          "type": "text",
+          "description": "Start of the window, ISO 8601 UTC, for example 2000-01-01T00:00:00Z.",
+          "tooltip": "Start of the window, ISO 8601 UTC, for example 2000-01-01T00:00:00Z.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "End Time",
+          "name": "end_time",
+          "type": "text",
+          "description": "End of the window, ISO 8601 UTC.",
+          "tooltip": "End of the window, ISO 8601 UTC.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Top",
+          "name": "top",
+          "type": "integer",
+          "description": "Maximum entries (1 to 200).",
+          "tooltip": "Maximum entries (1 to 200).",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": 100
+        },
+        {
+          "title": "Action Ids",
+          "name": "action_ids",
+          "type": "text",
+          "description": "Comma-separated audit action IDs to keep, for example Git.RepoCreated,Pipelines.PipelineCreated.",
+          "tooltip": "Comma-separated audit action IDs to keep, for example Git.RepoCreated,Pipelines.PipelineCreated.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "list_branches",
+      "title": "List Branches",
+      "description": "Lists the branches of a repository.",
+      "category": "investigation",
+      "annotation": "list_branches",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Filter Contains",
+          "name": "filter_contains",
+          "type": "text",
+          "description": "Only branches whose name contains this text.",
+          "tooltip": "Only branches whose name contains this text.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Top",
+          "name": "top",
+          "type": "integer",
+          "description": "Maximum number of items to return (1 to 1000).",
+          "tooltip": "Maximum number of items to return (1 to 1000).",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": 100
+        }
+      ]
+    },
+    {
+      "operation": "list_commits",
+      "title": "List Commits",
+      "description": "Lists commits, optionally on one branch.",
+      "category": "investigation",
+      "annotation": "list_commits",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Branch",
+          "name": "branch",
+          "type": "text",
+          "description": "Branch to list commits from. Leave empty for the default branch.",
+          "tooltip": "Branch to list commits from. Leave empty for the default branch.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Top",
+          "name": "top",
+          "type": "integer",
+          "description": "Maximum number of items to return (1 to 1000).",
+          "tooltip": "Maximum number of items to return (1 to 1000).",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": 100
+        }
+      ]
+    },
+    {
+      "operation": "list_pipeline_runs",
+      "title": "List Pipeline Runs",
+      "description": "Lists the recent runs of a pipeline.",
+      "category": "investigation",
+      "annotation": "list_pipeline_runs",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Pipeline Id",
+          "name": "pipeline_id",
+          "type": "integer",
+          "description": "Pipeline ID.",
+          "tooltip": "Pipeline ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Top",
+          "name": "top",
+          "type": "integer",
+          "description": "Maximum number of items to return (1 to 1000).",
+          "tooltip": "Maximum number of items to return (1 to 1000).",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": 100
+        }
+      ]
+    },
+    {
+      "operation": "list_pipelines",
+      "title": "List Pipelines",
+      "description": "Lists the pipelines in a project.",
+      "category": "investigation",
+      "annotation": "list_pipelines",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Top",
+          "name": "top",
+          "type": "integer",
+          "description": "Maximum number of items to return (1 to 1000).",
+          "tooltip": "Maximum number of items to return (1 to 1000).",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": 100
+        }
+      ]
+    },
+    {
+      "operation": "list_projects",
+      "title": "List Projects",
+      "description": "Lists the projects in the organization.",
+      "category": "investigation",
+      "annotation": "list_projects",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Top",
+          "name": "top",
+          "type": "integer",
+          "description": "Maximum number of items to return (1 to 1000).",
+          "tooltip": "Maximum number of items to return (1 to 1000).",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": 100
+        },
+        {
+          "title": "State Filter",
+          "name": "state_filter",
+          "type": "select",
+          "description": "Project state to list.",
+          "tooltip": "Project state to list.",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "options": [
+            "wellFormed",
+            "all",
+            "createPending",
+            "deleted",
+            "deleting",
+            "new",
+            "unchanged"
+          ],
+          "value": "wellFormed"
+        }
+      ]
+    },
+    {
+      "operation": "list_pull_request_comment",
+      "title": "List Pull Request Comments",
+      "description": "Lists the threads of a pull request, or the comments in one thread.",
+      "category": "investigation",
+      "annotation": "list_pull_request_comment",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Pull Request Id",
+          "name": "pull_request_id",
+          "type": "integer",
+          "description": "Pull request ID.",
+          "tooltip": "Pull request ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Thread Id",
+          "name": "thread_id",
+          "type": "integer",
+          "description": "Only this thread. Leave empty for all threads.",
+          "tooltip": "Only this thread. Leave empty for all threads.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "list_pull_request_commits",
+      "title": "List Pull Request Commits",
+      "description": "Lists the commits of a pull request.",
+      "category": "investigation",
+      "annotation": "list_pull_request_commits",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Pull Request Id",
+          "name": "pull_request_id",
+          "type": "integer",
+          "description": "Pull request ID.",
+          "tooltip": "Pull request ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "list_pull_request_reviewers",
+      "title": "List Pull Request Reviewers",
+      "description": "Lists reviewers and their votes.",
+      "category": "investigation",
+      "annotation": "list_pull_request_reviewers",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Pull Request Id",
+          "name": "pull_request_id",
+          "type": "integer",
+          "description": "Pull request ID.",
+          "tooltip": "Pull request ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "list_pull_requests",
+      "title": "List Pull Requests",
+      "description": "Lists the pull requests of a repository.",
+      "category": "investigation",
+      "annotation": "list_pull_requests",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Status",
+          "name": "status",
+          "type": "select",
+          "description": "Status filter.",
+          "tooltip": "Status filter.",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "options": [
+            "all",
+            "active",
+            "abandoned",
+            "completed",
+            "notSet"
+          ],
+          "value": "active"
+        },
+        {
+          "title": "Top",
+          "name": "top",
+          "type": "integer",
+          "description": "Maximum number of items to return (1 to 1000).",
+          "tooltip": "Maximum number of items to return (1 to 1000).",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": 100
+        }
+      ]
+    },
+    {
+      "operation": "list_repositories",
+      "title": "List Repositories",
+      "description": "Lists the Git repositories in a project.",
+      "category": "investigation",
+      "annotation": "list_repositories",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "list_service_connections",
+      "title": "List Service Connections",
+      "description": "Lists the service connections (endpoints) of a project.",
+      "category": "investigation",
+      "annotation": "list_service_connections",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Type",
+          "name": "type",
+          "type": "text",
+          "description": "Service connection type, for example generic or github.",
+          "tooltip": "Service connection type, for example generic or github.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "list_users",
+      "title": "List Users",
+      "description": "Lists the users in the organization (Graph).",
+      "category": "investigation",
+      "annotation": "list_users",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Top",
+          "name": "top",
+          "type": "integer",
+          "description": "Maximum number of items to return (1 to 1000).",
+          "tooltip": "Maximum number of items to return (1 to 1000).",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": 100
+        }
+      ]
+    },
+    {
+      "operation": "list_work_item_comments",
+      "title": "List Work Item Comments",
+      "description": "Lists the comments of a work item.",
+      "category": "ticketing",
+      "annotation": "list_work_item_comments",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Work Item Id",
+          "name": "work_item_id",
+          "type": "integer",
+          "description": "Work item ID.",
+          "tooltip": "Work item ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Top",
+          "name": "top",
+          "type": "integer",
+          "description": "Maximum number of items to return (1 to 1000).",
+          "tooltip": "Maximum number of items to return (1 to 1000).",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": 100
+        }
+      ]
+    },
+    {
+      "operation": "push_repository",
+      "title": "Push Files To Repository",
+      "description": "Commits several text files to a branch in one push. Never deletes.",
+      "category": "remediation",
+      "annotation": "push_repository",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Branch",
+          "name": "branch",
+          "type": "text",
+          "description": "Branch name, for example main or feature/example. The refs/heads/ prefix is optional.",
+          "tooltip": "Branch name, for example main or feature/example. The refs/heads/ prefix is optional.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Commit Message",
+          "name": "commit_message",
+          "type": "text",
+          "description": "Commit message.",
+          "tooltip": "Commit message.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Files",
+          "name": "files",
+          "type": "textarea",
+          "description": "JSON object of path to text content. Paths missing from the object are not deleted.",
+          "tooltip": "JSON object of path to text content. Paths missing from the object are not deleted.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "query_work_items",
+      "title": "Query Work Items",
+      "description": "Runs a WIQL query and returns the matching work items.",
+      "category": "ticketing",
+      "annotation": "query_work_items",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Wiql",
+          "name": "wiql",
+          "type": "text",
+          "description": "WIQL query text. Leave empty for all work items in the project.",
+          "tooltip": "WIQL query text. Leave empty for all work items in the project.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Top",
+          "name": "top",
+          "type": "integer",
+          "description": "Maximum number of items to return (1 to 1000).",
+          "tooltip": "Maximum number of items to return (1 to 1000).",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": 100
+        }
+      ]
+    },
+    {
+      "operation": "revoke_service_connection_pipeline_access",
+      "title": "Revoke Service Connection Pipeline Access",
+      "description": "Stops all pipelines using a service connection (authorized false), without deleting it.",
+      "category": "containment",
+      "annotation": "revoke_service_connection_pipeline_access",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Service Connection Id",
+          "name": "service_connection_id",
+          "type": "text",
+          "description": "Service connection ID (GUID).",
+          "tooltip": "Service connection ID (GUID).",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Authorized",
+          "name": "authorized",
+          "type": "checkbox",
+          "description": "False removes access for all pipelines; true grants it to all.",
+          "tooltip": "False removes access for all pipelines; true grants it to all.",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": false
+        }
+      ]
+    },
+    {
+      "operation": "run_pipeline",
+      "title": "Run Pipeline",
+      "description": "Starts a run of a pipeline, optionally on a branch with variables.",
+      "category": "remediation",
+      "annotation": "run_pipeline",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Pipeline Id",
+          "name": "pipeline_id",
+          "type": "integer",
+          "description": "Pipeline ID.",
+          "tooltip": "Pipeline ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Branch",
+          "name": "branch",
+          "type": "text",
+          "description": "Branch to run, for example main. Leave empty for the default branch.",
+          "tooltip": "Branch to run, for example main. Leave empty for the default branch.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Variables",
+          "name": "variables",
+          "type": "textarea",
+          "description": "Pipeline variables as a JSON object (name to value).",
+          "tooltip": "Pipeline variables as a JSON object (name to value).",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "update_file_in_repository",
+      "title": "Update File In Repository",
+      "description": "Replaces or appends to a file on a branch.",
+      "category": "remediation",
+      "annotation": "update_file_in_repository",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Branch",
+          "name": "branch",
+          "type": "text",
+          "description": "Branch name, for example main or feature/example. The refs/heads/ prefix is optional.",
+          "tooltip": "Branch name, for example main or feature/example. The refs/heads/ prefix is optional.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Commit Message",
+          "name": "commit_message",
+          "type": "text",
+          "description": "Commit message.",
+          "tooltip": "Commit message.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "File Path",
+          "name": "file_path",
+          "type": "text",
+          "description": "Path of the file to change.",
+          "tooltip": "Path of the file to change.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Content",
+          "name": "content",
+          "type": "text",
+          "description": "Content to write or append.",
+          "tooltip": "Content to write or append.",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "value": ""
+        },
+        {
+          "title": "Operation",
+          "name": "operation",
+          "type": "select",
+          "description": "Replace the file or append to it.",
+          "tooltip": "Replace the file or append to it.",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "options": [
+            "replace",
+            "append"
+          ],
+          "value": "replace"
+        }
+      ]
+    },
+    {
+      "operation": "update_pull_request",
+      "title": "Update Pull Request",
+      "description": "Changes a pull request title, description, draft state or status (active or abandoned).",
+      "category": "remediation",
+      "annotation": "update_pull_request",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Pull Request Id",
+          "name": "pull_request_id",
+          "type": "integer",
+          "description": "Pull request ID.",
+          "tooltip": "Pull request ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Title",
+          "name": "title",
+          "type": "text",
+          "description": "Title",
+          "tooltip": "Title",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Description",
+          "name": "description",
+          "type": "text",
+          "description": "Description",
+          "tooltip": "Description",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Status",
+          "name": "status",
+          "type": "select",
+          "description": "Reactivate or abandon the pull request.",
+          "tooltip": "Reactivate or abandon the pull request.",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "options": [
+            "active",
+            "abandoned"
+          ]
+        },
+        {
+          "title": "Is Draft",
+          "name": "is_draft",
+          "type": "checkbox",
+          "description": "Is draft",
+          "tooltip": "Is draft",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "update_repository",
+      "title": "Update Repository",
+      "description": "Renames a repository or disables and re-enables it.",
+      "category": "containment",
+      "annotation": "update_repository",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Repository Id",
+          "name": "repository_id",
+          "type": "text",
+          "description": "Repository name or ID.",
+          "tooltip": "Repository name or ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Name",
+          "name": "name",
+          "type": "text",
+          "description": "New repository name.",
+          "tooltip": "New repository name.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Is Disabled",
+          "name": "is_disabled",
+          "type": "checkbox",
+          "description": "Disable (true) or enable (false) the repository.",
+          "tooltip": "Disable (true) or enable (false) the repository.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "operation": "update_user_access",
+      "title": "Update User Access",
+      "description": "Sets a user access level, for example none to remove access, through the user entitlements API.",
+      "category": "containment",
+      "annotation": "update_user_access",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "User",
+          "name": "user",
+          "type": "text",
+          "description": "User principal name, display name or identity GUID.",
+          "tooltip": "User principal name, display name or identity GUID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Access Level",
+          "name": "access_level",
+          "type": "select",
+          "description": "Basic (express), Stakeholder, or none (remove all access).",
+          "tooltip": "Basic (express), Stakeholder, or none (remove all access).",
+          "required": false,
+          "editable": true,
+          "visible": true,
+          "options": [
+            "express",
+            "stakeholder",
+            "none"
+          ],
+          "value": "express"
+        }
+      ]
+    },
+    {
+      "operation": "update_work_item",
+      "title": "Update Work Item",
+      "description": "Sets fields on a work item, for example System.State, to sync status.",
+      "category": "ticketing",
+      "annotation": "update_work_item",
+      "output_schema": {},
+      "enabled": true,
+      "parameters": [
+        {
+          "title": "Project",
+          "name": "project",
+          "type": "text",
+          "description": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "tooltip": "Project name or ID. Leave empty to use the Default Project configured on the connector.",
+          "required": false,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Work Item Id",
+          "name": "work_item_id",
+          "type": "integer",
+          "description": "Work item ID.",
+          "tooltip": "Work item ID.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        },
+        {
+          "title": "Fields",
+          "name": "fields",
+          "type": "textarea",
+          "description": "Fields to set, as a JSON object of field reference name to value, for example {\"System.State\": \"Doing\"}.",
+          "tooltip": "Fields to set, as a JSON object of field reference name to value, for example {\"System.State\": \"Doing\"}.",
+          "required": true,
+          "editable": true,
+          "visible": true
+        }
+      ]
+    }
+  ]
+}

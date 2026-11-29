@@ -1,0 +1,33 @@
+{
+  "calls": [
+    {
+      "body": {
+        "$id": "1",
+        "customProperties": {
+          "Descriptor": "Microsoft.VisualStudio.Services.Claims.AadServicePrincipal;99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+          "IdentityDisplayName": "example-service-principal",
+          "NamespaceId": "af7b1dfb-9ca9-5937-bf24-a1ae4687b8be",
+          "RequestedPermissions": 1,
+          "Token": "AllPermissions"
+        },
+        "errorCode": 0,
+        "eventId": 3000,
+        "innerException": null,
+        "message": "Access Denied: 1b3be301-11c7-5ce8-b32a-3b718b6cb311 needs the following permission(s) to perform this action: View audit log",
+        "typeKey": "AccessCheckException",
+        "typeName": "Microsoft.VisualStudio.Services.Security.AccessCheckException, Microsoft.VisualStudio.Services.WebApi"
+      },
+      "method": "GET",
+      "path": "@auditservice.dev.azure.com/<organization>/_apis/audit/auditlog",
+      "status": 403
+    }
+  ],
+  "error": "GET /_apis/audit/auditlog returned HTTP 403: Access Denied: 1b3be301-11c7-5ce8-b32a-3b718b6cb311 needs the following permission(s) to perform this action: View audit log",
+  "params": {
+    "end_time": "2000-01-01T18:53:48Z",
+    "start_time": "2000-01-01T18:53:48Z",
+    "top": 50
+  },
+  "source": "live",
+  "status": 403
+}

@@ -1,0 +1,303 @@
+# Use-case playbooks for the azure-devops-v2 connector (v3.0.0). Clone them into your own collection before
+# editing; the sample collection is replaced on connector upgrade.
+#
+#   1. ADO Incident To Work Item   create an Issue from a FortiSOAR incident, add a comment, read it back.
+#   2. ADO PR Review Gate          list a pull request's reviewers; approved when a reviewer has voted approve,
+#                                  otherwise a review comment asks for review.
+#   3. ADO Revoke Service Access   stop all pipelines using a service connection (authorized false) when it exists.
+#
+# Every connector step carries a mock_result shaped like the live captures in fixtures/live/, wrapped in the
+# production envelope, so `fsrpb run-playbook <name> --mock` runs end to end without an organization.
+# Live runs ignore mock_result and call Azure DevOps with the connector configuration.
+
+collection: Sample - Azure DevOps v2 - 3.0.0
+description: >-
+  Use-case playbooks for the "Azure DevOps v2" connector: turning an incident into a work item, gating on pull
+  request review, and revoking a service connection's pipeline access. Clone these into your own collection
+  before editing.
+visible: true
+tags:
+  - azure-devops-v2
+  - Microsoft
+  - DevSecOps
+
+playbooks:
+
+  - name: ADO Incident To Work Item
+    description: >-
+      Creates an Issue (or the work item type given) from a FortiSOAR incident, adds a comment that links the
+      incident, and reads the work item back. A creation that fails ends with outcome not_created.
+
+      Inputs: incident_title (required), incident_description, work_item_type (default Issue).
+      Outputs: outcome (created or not_created), work_item_id.
+    is_active: true
+    debug: true
+    parameters: [incident_title, incident_description, work_item_type]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: Create Work Item
+        inputVariables:
+          - {name: incident_title, type: string, label: Incident Title}
+          - {name: incident_description, type: string, label: Incident Description}
+          - {name: work_item_type, type: string, label: Work Item Type}
+        next: Resolve Inputs
+
+      - name: Resolve Inputs
+        type: set_variable
+        next: Create Work Item
+        vars:
+          incident_title: "{{ vars.input.params.incident_title | default('', true) }}"
+          incident_description: "{{ vars.input.params.incident_description | default('', true) }}"
+          work_item_type: "{{ vars.input.params.work_item_type | default('Issue', true) }}"
+
+      - name: Create Work Item
+        type: connector
+        next: Work Item Created
+        ignore_errors: true
+        connector: azure-devops-v2
+        operation: create_work_item
+        config: ''
+        params:
+          work_item_type: "{{ vars.work_item_type }}"
+          title: "{{ vars.incident_title }}"
+          description: "{{ vars.incident_description }}"
+        mock_result:
+          data:
+            id: 3
+            rev: 1
+            fields: {System.Title: Example incident follow-up, System.WorkItemType: Issue, System.State: To Do}
+          status: success
+          message: ''
+          operation: create_work_item
+
+      - name: Work Item Created
+        type: decision
+        conditions:
+          - display: The work item has an id
+            when: "{{ (vars.steps.Create_Work_Item.data.id | default('', true) | string) != '' }}"
+            next: Comment On Work Item
+        default: Not Created
+
+      - name: Comment On Work Item
+        type: connector
+        next: Read Work Item
+        ignore_errors: true
+        connector: azure-devops-v2
+        operation: add_work_item_comment
+        config: ''
+        params:
+          work_item_id: "{{ vars.steps.Create_Work_Item.data.id }}"
+          text: "Linked from a FortiSOAR incident: {{ vars.incident_title }}"
+        mock_result:
+          data:
+            id: 4
+            text: Linked from a FortiSOAR incident
+          status: success
+          message: ''
+          operation: add_work_item_comment
+
+      - name: Read Work Item
+        type: connector
+        next: Mark Created
+        ignore_errors: true
+        connector: azure-devops-v2
+        operation: get_work_item
+        config: ''
+        params:
+          work_item_id: "{{ vars.steps.Create_Work_Item.data.id }}"
+        mock_result:
+          data:
+            id: 3
+            rev: 1
+            fields: {System.Title: Example incident follow-up, System.State: To Do}
+          status: success
+          message: ''
+          operation: get_work_item
+
+      - name: Mark Created
+        type: set_variable
+        next: End Work Item
+        vars:
+          outcome: created
+          work_item_id: "{{ vars.steps.Create_Work_Item.data.id }}"
+
+      - name: Not Created
+        type: set_variable
+        next: End Work Item
+        vars:
+          outcome: not_created
+          work_item_id: ''
+
+      - name: End Work Item
+        type: set_variable
+        vars:
+          outcome: "{{ vars.outcome | default('not_created', true) }}"
+
+  - name: ADO PR Review Gate
+    description: >-
+      Lists the reviewers of a pull request. A reviewer who voted approve (vote 10 or 5) makes the outcome approved.
+      Otherwise a review comment asks for review and the outcome is awaiting_review.
+
+      Inputs: repository_id (required), pull_request_id (required).
+      Outputs: outcome (approved or awaiting_review), approvals.
+    is_active: true
+    debug: true
+    parameters: [repository_id, pull_request_id]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: Check PR Review
+        inputVariables:
+          - {name: repository_id, type: string, label: Repository}
+          - {name: pull_request_id, type: integer, label: Pull Request ID}
+        next: List Reviewers
+
+      - name: List Reviewers
+        type: connector
+        next: Approved
+        connector: azure-devops-v2
+        operation: list_pull_request_reviewers
+        config: ''
+        params:
+          repository_id: "{{ vars.input.params.repository_id }}"
+          pull_request_id: "{{ vars.input.params.pull_request_id }}"
+        mock_result:
+          data:
+            count: 1
+            value: [{displayName: Example Reviewer, vote: 0, isRequired: false}]
+          status: success
+          message: ''
+          operation: list_pull_request_reviewers
+
+      - name: Approved
+        type: decision
+        conditions:
+          - display: A reviewer approved
+            when: "{{ (vars.steps.List_Reviewers.data.value | default([], true) | selectattr('vote', 'ge', 5) | list | length) > 0 }}"
+            next: Set Approved
+        default: Request Review
+
+      - name: Set Approved
+        type: set_variable
+        next: End Review Gate
+        vars:
+          outcome: approved
+          approvals: "{{ vars.steps.List_Reviewers.data.value | selectattr('vote', 'ge', 5) | list | length }}"
+
+      - name: Request Review
+        type: connector
+        next: Set Awaiting
+        ignore_errors: true
+        connector: azure-devops-v2
+        operation: create_pull_request_comment
+        config: ''
+        params:
+          repository_id: "{{ vars.input.params.repository_id }}"
+          pull_request_id: "{{ vars.input.params.pull_request_id }}"
+          content: "FortiSOAR review gate: this pull request needs an approving review before it merges."
+        mock_result:
+          data:
+            count: 1
+            value: [{id: 9, content: FortiSOAR review gate}]
+          status: success
+          message: ''
+          operation: create_pull_request_comment
+
+      - name: Set Awaiting
+        type: set_variable
+        next: End Review Gate
+        vars:
+          outcome: awaiting_review
+          approvals: 0
+
+      - name: End Review Gate
+        type: set_variable
+        vars:
+          outcome: "{{ vars.outcome | default('awaiting_review', true) }}"
+          approvals: "{{ vars.approvals | default(0, true) }}"
+
+  - name: ADO Revoke Service Access
+    description: >-
+      Stops every pipeline from using a service connection by setting its pipeline authorization to false. The
+      connection itself is kept, so it can be re-authorized later. Looks the connection up first; an unknown id
+      ends with outcome not_found and changes nothing.
+
+      Inputs: service_connection_id (required, GUID).
+      Outputs: outcome (revoked or not_found).
+    is_active: true
+    debug: true
+    parameters: [service_connection_id]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: Revoke Service Access
+        inputVariables:
+          - {name: service_connection_id, type: string, label: Service Connection ID}
+        next: List Connections
+
+      - name: List Connections
+        type: connector
+        next: Connection Exists
+        connector: azure-devops-v2
+        operation: list_service_connections
+        config: ''
+        params:
+          type: generic
+        mock_result:
+          data:
+            count: 1
+            value: [{id: 00000000-0000-0000-0000-000000000001, name: example-generic-connection, type: generic}]
+          status: success
+          message: ''
+          operation: list_service_connections
+
+      - name: Connection Exists
+        type: decision
+        conditions:
+          - display: The connection is in the project
+            when: "{{ vars.input.params.service_connection_id in (vars.steps.List_Connections.data.value | map(attribute='id') | list) }}"
+            next: Revoke Access
+        default: Not Found
+
+      - name: Revoke Access
+        type: connector
+        next: Set Revoked
+        connector: azure-devops-v2
+        operation: revoke_service_connection_pipeline_access
+        config: ''
+        params:
+          service_connection_id: "{{ vars.input.params.service_connection_id }}"
+          authorized: false
+        mock_result:
+          data:
+            allPipelines: {authorized: false}
+          status: success
+          message: ''
+          operation: revoke_service_connection_pipeline_access
+
+      - name: Set Revoked
+        type: set_variable
+        next: End Revoke
+        vars:
+          outcome: revoked
+
+      - name: Not Found
+        type: set_variable
+        next: End Revoke
+        vars:
+          outcome: not_found
+
+      - name: End Revoke
+        type: set_variable
+        vars:
+          outcome: "{{ vars.outcome | default('not_found', true) }}"

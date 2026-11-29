@@ -1,0 +1,209 @@
+{
+  "calls": [
+    {
+      "body": {
+        "count": 1,
+        "value": [
+          {
+            "creator": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+                }
+              },
+              "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+              "displayName": "Example User",
+              "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+              "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=90155a2e-9212-5b2a-94b2-d02956bafb62",
+              "uniqueName": "user@example.com",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62"
+            },
+            "name": "refs/heads/feature/second",
+            "objectId": "ff60a99ea06d52baaf555380e14897f6221555b6",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/refs?filter=heads%2Ffeature%2Fsecond"
+          }
+        ]
+      },
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/git/repositories/sample-app/refs",
+      "status": 200
+    },
+    {
+      "body": {
+        "_links": {
+          "commits": {
+            "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pushes/41/commits"
+          },
+          "pusher": {
+            "href": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+          },
+          "refs": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/refs/heads/feature/second"
+          },
+          "repository": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+          },
+          "self": {
+            "href": "https://dev.azure.com/<organization>/<project>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pushes/41"
+          }
+        },
+        "commits": [
+          {
+            "author": {
+              "date": "2000-01-01T18:52:18Z",
+              "name": "example-service-principal"
+            },
+            "comment": "Add placeholder doc",
+            "commitId": "43b12dee57495f109175f5e53ad584fb53b9c865",
+            "committer": {
+              "date": "2000-01-01T18:52:18Z",
+              "name": "example-service-principal"
+            },
+            "parents": [
+              "ff60a99ea06d52baaf555380e14897f6221555b6"
+            ],
+            "treeId": "e5b4f5d4468857e080a2576b0cc2886f8638d78e",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/43b12dee57495f109175f5e53ad584fb53b9c865"
+          }
+        ],
+        "date": "2000-01-01T18:52:18.9349663Z",
+        "pushId": 41,
+        "pushedBy": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+          "displayName": "example-service-principal",
+          "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+          "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+          "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+        },
+        "refUpdates": [
+          {
+            "name": "refs/heads/feature/second",
+            "newObjectId": "43b12dee57495f109175f5e53ad584fb53b9c865",
+            "oldObjectId": "ff60a99ea06d52baaf555380e14897f6221555b6",
+            "repositoryId": "dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+          }
+        ],
+        "repository": {
+          "id": "dd02dd5d-fc84-556a-8f0f-4887d427e09b",
+          "isDisabled": false,
+          "isInMaintenance": false,
+          "name": "sample-app",
+          "project": {
+            "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+            "lastUpdateTime": "2000-01-01T18:39:07.76Z",
+            "name": "<project>",
+            "revision": 12,
+            "state": "wellFormed",
+            "url": "https://dev.azure.com/<organization>/_apis/projects/ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+            "visibility": "private"
+          },
+          "remoteUrl": "https://user@example.com/<organization>/<project>/_git/sample-app",
+          "size": 577,
+          "sshUrl": "user@example.com:v3/<organization>/<project>/sample-app",
+          "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b",
+          "webUrl": "https://dev.azure.com/<organization>/<project>/_git/sample-app"
+        },
+        "url": "https://dev.azure.com/<organization>/<project>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pushes/41"
+      },
+      "method": "POST",
+      "path": "/<organization>/<project>/_apis/git/repositories/sample-app/pushes",
+      "status": 201
+    }
+  ],
+  "op": "create_new_file_in_repository",
+  "params": {
+    "branch": "feature/second",
+    "commit_message": "Add placeholder doc",
+    "content": "Placeholder.\n",
+    "file_path": "/docs/example.md",
+    "repository_id": "sample-app"
+  },
+  "result": {
+    "_links": {
+      "commits": {
+        "href": "https://dev.azure.com/<organization>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pushes/41/commits"
+      },
+      "pusher": {
+        "href": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+      },
+      "refs": {
+        "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/refs/heads/feature/second"
+      },
+      "repository": {
+        "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+      },
+      "self": {
+        "href": "https://dev.azure.com/<organization>/<project>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pushes/41"
+      }
+    },
+    "commits": [
+      {
+        "author": {
+          "date": "2000-01-01T18:52:18Z",
+          "name": "example-service-principal"
+        },
+        "comment": "Add placeholder doc",
+        "commitId": "43b12dee57495f109175f5e53ad584fb53b9c865",
+        "committer": {
+          "date": "2000-01-01T18:52:18Z",
+          "name": "example-service-principal"
+        },
+        "parents": [
+          "ff60a99ea06d52baaf555380e14897f6221555b6"
+        ],
+        "treeId": "e5b4f5d4468857e080a2576b0cc2886f8638d78e",
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/commits/43b12dee57495f109175f5e53ad584fb53b9c865"
+      }
+    ],
+    "date": "2000-01-01T18:52:18.9349663Z",
+    "pushId": 41,
+    "pushedBy": {
+      "_links": {
+        "avatar": {
+          "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+        }
+      },
+      "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+      "displayName": "example-service-principal",
+      "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+      "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+      "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+      "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+    },
+    "refUpdates": [
+      {
+        "name": "refs/heads/feature/second",
+        "newObjectId": "43b12dee57495f109175f5e53ad584fb53b9c865",
+        "oldObjectId": "ff60a99ea06d52baaf555380e14897f6221555b6",
+        "repositoryId": "dd02dd5d-fc84-556a-8f0f-4887d427e09b"
+      }
+    ],
+    "repository": {
+      "id": "dd02dd5d-fc84-556a-8f0f-4887d427e09b",
+      "isDisabled": false,
+      "isInMaintenance": false,
+      "name": "sample-app",
+      "project": {
+        "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+        "lastUpdateTime": "2000-01-01T18:39:07.76Z",
+        "name": "<project>",
+        "revision": 12,
+        "state": "wellFormed",
+        "url": "https://dev.azure.com/<organization>/_apis/projects/ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+        "visibility": "private"
+      },
+      "remoteUrl": "https://user@example.com/<organization>/<project>/_git/sample-app",
+      "size": 577,
+      "sshUrl": "user@example.com:v3/<organization>/<project>/sample-app",
+      "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b",
+      "webUrl": "https://dev.azure.com/<organization>/<project>/_git/sample-app"
+    },
+    "url": "https://dev.azure.com/<organization>/<project>/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/pushes/41"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "body": {
+    "message": "TF400733: The request has been canceled: too many requests."
+  },
+  "captured_from": null,
+  "error": "TF400733: The request has been canceled: too many requests.",
+  "reason": "Azure DevOps throttling (HTTP 429) cannot be provoked on demand on a lab project. The body follows the documented Azure DevOps throttling shape; Retry-After is the header the connector honours.",
+  "source": "synthetic",
+  "status": 429
+}

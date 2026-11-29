@@ -1,0 +1,186 @@
+# Live test for azure-devops-v2, run by `python -m pyfsr.connector_live --instance <alias>` (wrapped by
+# `make live INSTANCE=<alias>`). Ids come from scratch/seed.json (written by `make seed`, which runs
+# tools/seed_ado.py). ${ADO_RUN_TAG} is set per run so created objects never collide with an earlier run; the
+# owner's user principal name is ${ADO_OWNER_UPN}. Nothing here is a real organization, project or identity.
+connector: azure-devops-v2
+config: "Azure DevOps v2 Lab"
+playbooks:
+  source: playbooks/playbooks.yaml
+  fsrpb_db: .cache/fsr_reference_159.db
+ops:
+  - op: list_projects
+    params: {top: 5}
+  - op: list_repositories
+    params: {}
+  - op: list_pipelines
+    params: {top: 5}
+  - op: list_pipeline_runs
+    params: {pipeline_id: "${seed:pipeline_id}", top: 5}
+  - op: get_pipeline_run
+    params: {pipeline_id: "${seed:pipeline_id}", run_id: "${seed:pipeline_run_id}"}
+  - op: get_pipeline_run
+    id: get_pipeline_run_missing
+    params: {pipeline_id: "${seed:pipeline_id}", run_id: 999999}
+    expect: error
+    expect_error: "404"
+  - op: run_pipeline
+    params: {pipeline_id: "${seed:pipeline_id}", branch: main}
+    note: "hosted agent job; ran on the lab org"
+  - op: create_repository
+    params: {name: "example-live-${ADO_RUN_TAG}"}
+  - op: update_repository
+    params: {repository_id: "example-live-${ADO_RUN_TAG}", is_disabled: false}
+  - op: list_branches
+    params: {repository_id: "${seed:repository_name}", top: 20}
+  - op: create_branch
+    params: {repository_id: "${seed:repository_name}", branch: "feature/live-${ADO_RUN_TAG}", source_branch: main}
+  - op: delete_branch
+    params: {repository_id: "${seed:repository_name}", branch: "feature/live-${ADO_RUN_TAG}"}
+  - op: list_commits
+    params: {repository_id: "${seed:repository_name}", branch: main, top: 5}
+  - op: get_commit
+    params: {repository_id: "${seed:repository_name}", commit_id: "${seed:main_sha}"}
+  - op: get_commit
+    id: get_commit_missing
+    params: {repository_id: "example-missing-repo", commit_id: "0000000000000000000000000000000000000000"}
+    expect: error
+    expect_error: "404"
+  - op: get_file_from_repository
+    params: {repository_id: "${seed:repository_name}", branch: main, path: /README.md}
+  - op: get_file_from_repository
+    id: get_file_missing_repo
+    params: {repository_id: "example-missing-repo", branch: main, path: /README.md}
+    expect: error
+    expect_error: "404"
+  - op: create_new_file_in_repository
+    params: {repository_id: "${seed:repository_name}", branch: "feature/second", file_path: "/docs/live-${ADO_RUN_TAG}.md", content: "Placeholder.\n", commit_message: "Add live placeholder"}
+  - op: update_file_in_repository
+    params: {repository_id: "${seed:repository_name}", branch: "feature/second", file_path: "/docs/live-${ADO_RUN_TAG}.md", content: "Updated.\n", commit_message: "Update live placeholder", operation: replace}
+  - op: push_repository
+    params: {repository_id: "${seed:repository_name}", branch: "feature/second", commit_message: "Push two live files", files: '{"docs/live-${ADO_RUN_TAG}-a.md": "A.\n", "docs/live-${ADO_RUN_TAG}-b.md": "B.\n"}'}
+  - op: delete_existing_file_in_repository
+    params: {repository_id: "${seed:repository_name}", branch: "feature/second", file_path: "/docs/live-${ADO_RUN_TAG}.md", commit_message: "Remove live placeholder"}
+  - op: list_pull_requests
+    params: {repository_id: "${seed:repository_name}", status: all, top: 10}
+  - op: get_pull_requests_by_id
+    params: {pull_request_id: "${seed:pull_request_id}"}
+  - op: get_pull_requests_by_id
+    id: get_pull_request_missing
+    params: {pull_request_id: 999999}
+    expect: error
+    expect_error: "404"
+  - op: update_pull_request
+    params: {repository_id: "${seed:repository_name}", pull_request_id: "${seed:pull_request_id}", description: "Updated placeholder (example.com)."}
+  - op: list_pull_request_reviewers
+    params: {repository_id: "${seed:repository_name}", pull_request_id: "${seed:pull_request_id}"}
+  - op: add_pull_request_reviewer
+    params: {repository_id: "${seed:repository_name}", pull_request_id: "${seed:pull_request_id}", reviewer: "${ADO_OWNER_UPN}", is_required: false}
+    requires: [ADO_OWNER_UPN]
+  - op: list_pull_request_commits
+    params: {repository_id: "${seed:repository_name}", pull_request_id: "${seed:pull_request_id}"}
+  - op: create_pull_request_comment
+    params: {repository_id: "${seed:repository_name}", pull_request_id: "${seed:pull_request_id}", content: "Placeholder review comment (example.com)."}
+  - op: list_pull_request_comment
+    params: {repository_id: "${seed:repository_name}", pull_request_id: "${seed:pull_request_id}"}
+  - op: create_branch
+    id: create_target_branch
+    params: {repository_id: "${seed:repository_name}", branch: "live-target-${ADO_RUN_TAG}", source_branch: main}
+  - op: create_pull_request
+    params: {repository_id: "${seed:repository_name}", source_branch: "feature/second", target_branch: "live-target-${ADO_RUN_TAG}", title: "Example live pull request ${ADO_RUN_TAG}", description: "Placeholder (example.com).", is_draft: false}
+    note: "one open pull request per source and target, so each run opens it against its own target branch"
+  - op: create_merge_request
+    params: {repository_id: "${seed:repository_name}", parents: "${seed:main_sha},${seed:feature_sha}", comment: "Placeholder merge (example.com)."}
+  - op: list_users
+    params: {top: 10}
+  - op: create_work_item
+    params: {work_item_type: Task, title: "Example live task ${ADO_RUN_TAG}", description: "Placeholder work item (example.com)."}
+  - op: get_work_item
+    params: {work_item_id: "${seed:work_item_issue}"}
+  - op: get_work_item
+    id: get_work_item_missing
+    params: {work_item_id: 999999}
+    expect: error
+    expect_error: "404"
+  - op: update_work_item
+    params: {work_item_id: "${seed:work_item_task}", fields: '{"System.State": "Doing"}'}
+  - op: query_work_items
+    params: {top: 10}
+  - op: add_work_item_comment
+    params: {work_item_id: "${seed:work_item_issue}", text: "Placeholder comment (example.com)."}
+  - op: list_work_item_comments
+    params: {work_item_id: "${seed:work_item_issue}", top: 10}
+  - op: get_wiki_page
+    params: {wiki_id: "${seed:wiki_id}", path: /Home}
+  - op: create_or_update_wiki_page
+    params: {wiki_id: "${seed:wiki_id}", path: /Example-Runbook, content: "# Runbook\n\nPlaceholder (example.com)."}
+  - op: list_service_connections
+    params: {type: generic}
+  - op: revoke_service_connection_pipeline_access
+    params: {service_connection_id: "${seed:service_connection_id}", authorized: false}
+  - op: list_audit_log
+    params: {start_time: "2000-01-01T00:00:00Z", end_time: "2000-01-01T23:59:59Z", top: 50}
+    expect: error
+    expect_error: "403"
+  - op: update_user_access
+    params: {user: "${ADO_OWNER_UPN}", access_level: express}
+    requires: [ADO_OWNER_UPN]
+    expect: error
+    expect_error: "403"
+  - op: execute_an_api_request
+    params: {method: GET, endpoint: "/_apis/projects", query_params: {"$top": 1}}
+branches:
+  - name: incident_creates_work_item
+    playbook: "ADO Incident To Work Item"
+    collection: "Sample - Azure DevOps v2 - 3.0.0"
+    env: {incident_title: "Example incident ${ADO_RUN_TAG}", incident_description: "Placeholder (example.com).", work_item_type: Issue}
+    expect_status: finished
+    expect_step: "Mark Created"
+    expect_outcome: created
+    timeout: 300
+  - name: incident_work_item_refused
+    playbook: "ADO Incident To Work Item"
+    collection: "Sample - Azure DevOps v2 - 3.0.0"
+    env: {incident_title: "Example incident ${ADO_RUN_TAG}", incident_description: "Placeholder (example.com).", work_item_type: "Example Missing Type"}
+    # the refused create is ignore_errors: the run records the error, and the not_created branch still runs
+    expect_status: "finished with error"
+    expect_step: "Not Created"
+    expect_outcome: not_created
+    timeout: 300
+  - name: pr_gate_awaiting_review
+    playbook: "ADO PR Review Gate"
+    collection: "Sample - Azure DevOps v2 - 3.0.0"
+    env: {repository_id: "${seed:repository_name}", pull_request_id: "${seed:pull_request_id}"}
+    expect_status: finished
+    expect_step: "Request Review"
+    expect_outcome: awaiting_review
+    timeout: 300
+  - name: revoke_known_connection
+    playbook: "ADO Revoke Service Access"
+    collection: "Sample - Azure DevOps v2 - 3.0.0"
+    env: {service_connection_id: "${seed:service_connection_id}"}
+    expect_status: finished
+    expect_step: "Revoke Access"
+    expect_outcome: revoked
+    timeout: 300
+  - name: revoke_unknown_connection
+    playbook: "ADO Revoke Service Access"
+    collection: "Sample - Azure DevOps v2 - 3.0.0"
+    env: {service_connection_id: "00000000-0000-0000-0000-000000000000"}
+    expect_status: finished
+    expect_step: "Not Found"
+    expect_outcome: not_found
+    timeout: 300
+not_live_testable:
+  - item: "PR review gate: approved branch"
+    reason: "the lab identity cannot cast an approving vote on a pull request it did not author (a human reviewer must vote); the awaiting_review branch is live."
+
+  - item: "list_audit_log success"
+    reason: "the lab identity has no org-level 'View audit log' permission (live 403); granting it is outside the least-project-permission grant. The live run checks the 403."
+  - item: "update_user_access success"
+    reason: "the lab identity has no org-level 'Users' permission (live 403). The live run checks the 403; the success shape is synthetic (fixtures/synthetic)."
+  - item: "HTTP 401 for every operation"
+    reason: "a 401 needs a second configuration with a wrong secret; the live 401 recordings (fixtures/live/errors) cover each operation and the offline replay checks them."
+  - item: "HTTP 429"
+    reason: "throttling cannot be provoked on demand on a lab project; the body is synthetic (fixtures/live/status/429.json)."
+  - item: "disable a repository (is_disabled true)"
+    reason: "Azure DevOps refuses the change through the API for this repository type ('The repository change is not supported'). The live run only enables."

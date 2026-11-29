@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "body": {
+        "$id": "1",
+        "errorCode": 0,
+        "eventId": 3000,
+        "innerException": null,
+        "message": "TF401019: The Git repository with name or identifier example-missing-repo does not exist or you do not have permissions for the operation you are attempting.",
+        "typeKey": "GitRepositoryNotFoundException",
+        "typeName": "Microsoft.TeamFoundation.Git.Server.GitRepositoryNotFoundException, Microsoft.TeamFoundation.Git.Server"
+      },
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/git/repositories/example-missing-repo/commits/9153f9e7a57e5528b48f060f95a172169c7b16d7",
+      "status": 404
+    }
+  ],
+  "error": "GET /<project>/_apis/git/repositories/example-missing-repo/commits/9153f9e7a57e5528b48f060f95a172169c7b16d7 returned HTTP 404: TF401019: The Git repository with name or identifier example-missing-repo does not exist or you do not have permissions for the operation you are attempting.",
+  "params": {
+    "commit_id": "9153f9e7a57e5528b48f060f95a172169c7b16d7",
+    "repository_id": "example-missing-repo"
+  },
+  "source": "live",
+  "status": 404
+}

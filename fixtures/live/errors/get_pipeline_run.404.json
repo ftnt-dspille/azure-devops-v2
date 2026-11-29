@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "body": {
+        "$id": "1",
+        "errorCode": 0,
+        "eventId": 3000,
+        "innerException": null,
+        "message": "A run with id 999999 was not found.",
+        "typeKey": "RunNotFoundException",
+        "typeName": "Microsoft.Azure.Pipelines.WebApi.RunNotFoundException, Microsoft.Azure.Pipelines.WebApi"
+      },
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/pipelines/999999/runs/999999",
+      "status": 404
+    }
+  ],
+  "error": "GET /<project>/_apis/pipelines/999999/runs/999999 returned HTTP 404: A run with id 999999 was not found.",
+  "params": {
+    "pipeline_id": 999999,
+    "run_id": 999999
+  },
+  "source": "live",
+  "status": 404
+}

@@ -1,0 +1,28 @@
+{
+  "calls": [
+    {
+      "body": {
+        "pipelines": [],
+        "resource": {
+          "id": "7a1d567f-f306-5aaa-b011-131e07e5c52a",
+          "type": "endpoint"
+        }
+      },
+      "method": "PATCH",
+      "path": "/<organization>/<project>/_apis/pipelines/pipelinePermissions/endpoint/7a1d567f-f306-5aaa-b011-131e07e5c52a",
+      "status": 200
+    }
+  ],
+  "op": "revoke_service_connection_pipeline_access",
+  "params": {
+    "authorized": false,
+    "service_connection_id": "7a1d567f-f306-5aaa-b011-131e07e5c52a"
+  },
+  "result": {
+    "pipelines": [],
+    "resource": {
+      "id": "7a1d567f-f306-5aaa-b011-131e07e5c52a",
+      "type": "endpoint"
+    }
+  }
+}

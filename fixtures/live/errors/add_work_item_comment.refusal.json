@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "body": {
+        "$id": "1",
+        "errorCode": 0,
+        "eventId": 3200,
+        "innerException": null,
+        "message": "TF237135: The current user does not have permissions to save work item comments under the specified area path.",
+        "typeKey": "WorkItemUnauthorizedCommentsAccessException",
+        "typeName": "Microsoft.TeamFoundation.WorkItemTracking.Server.WorkItemUnauthorizedCommentsAccessException, Microsoft.TeamFoundation.WorkItemTracking.Server"
+      },
+      "method": "POST",
+      "path": "/<organization>/<project>/_apis/wit/workItems/999999/comments",
+      "status": 500
+    }
+  ],
+  "error": "POST /<project>/_apis/wit/workItems/999999/comments returned HTTP 500: TF237135: The current user does not have permissions to save work item comments under the specified area path.",
+  "params": {
+    "text": "example-value",
+    "work_item_id": 999999
+  },
+  "source": "live",
+  "status": null
+}

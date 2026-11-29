@@ -1,0 +1,171 @@
+{
+  "calls": [
+    {
+      "body": {
+        "_links": {
+          "fields": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/fields"
+          },
+          "html": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_workitems/edit/1"
+          },
+          "self": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1"
+          },
+          "workItemComments": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1/comments"
+          },
+          "workItemRevisions": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1/revisions"
+          },
+          "workItemType": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItemTypes/Issue"
+          },
+          "workItemUpdates": {
+            "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1/updates"
+          }
+        },
+        "commentVersionRef": {
+          "commentId": 8191674,
+          "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1/comments/8191674/versions/1",
+          "version": 1
+        },
+        "fields": {
+          "Microsoft.VSTS.Common.Priority": 2,
+          "Microsoft.VSTS.Common.StateChangeDate": "2000-01-01T18:39:05.28Z",
+          "System.AreaPath": "<project>",
+          "System.ChangedBy": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+              }
+            },
+            "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+            "displayName": "example-service-principal",
+            "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+            "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+            "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+            "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+          },
+          "System.ChangedDate": "2000-01-01T18:50:53.37Z",
+          "System.CommentCount": 4,
+          "System.CreatedBy": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+              }
+            },
+            "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+            "displayName": "Example User",
+            "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+            "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+            "uniqueName": "user@example.com",
+            "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62"
+          },
+          "System.CreatedDate": "2000-01-01T18:39:05.28Z",
+          "System.Description": "Placeholder work item (example.com).",
+          "System.History": "Placeholder comment (example.com).",
+          "System.IterationPath": "<project>",
+          "System.Reason": "Added to backlog",
+          "System.State": "To Do",
+          "System.TeamProject": "<project>",
+          "System.Title": "Example incident follow-up",
+          "System.WorkItemType": "Issue"
+        },
+        "id": 1,
+        "multilineFieldsFormat": {
+          "System.Description": "html",
+          "System.History": "html"
+        },
+        "rev": 5,
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1"
+      },
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/wit/workitems/1",
+      "status": 200
+    }
+  ],
+  "op": "get_work_item",
+  "params": {
+    "work_item_id": 1
+  },
+  "result": {
+    "_links": {
+      "fields": {
+        "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/fields"
+      },
+      "html": {
+        "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_workitems/edit/1"
+      },
+      "self": {
+        "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1"
+      },
+      "workItemComments": {
+        "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1/comments"
+      },
+      "workItemRevisions": {
+        "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1/revisions"
+      },
+      "workItemType": {
+        "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItemTypes/Issue"
+      },
+      "workItemUpdates": {
+        "href": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1/updates"
+      }
+    },
+    "commentVersionRef": {
+      "commentId": 8191674,
+      "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1/comments/8191674/versions/1",
+      "version": 1
+    },
+    "fields": {
+      "Microsoft.VSTS.Common.Priority": 2,
+      "Microsoft.VSTS.Common.StateChangeDate": "2000-01-01T18:39:05.28Z",
+      "System.AreaPath": "<project>",
+      "System.ChangedBy": {
+        "_links": {
+          "avatar": {
+            "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+          }
+        },
+        "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+        "displayName": "example-service-principal",
+        "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+        "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+        "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+        "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+      },
+      "System.ChangedDate": "2000-01-01T18:50:53.37Z",
+      "System.CommentCount": 4,
+      "System.CreatedBy": {
+        "_links": {
+          "avatar": {
+            "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+          }
+        },
+        "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+        "displayName": "Example User",
+        "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+        "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+        "uniqueName": "user@example.com",
+        "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62"
+      },
+      "System.CreatedDate": "2000-01-01T18:39:05.28Z",
+      "System.Description": "Placeholder work item (example.com).",
+      "System.History": "Placeholder comment (example.com).",
+      "System.IterationPath": "<project>",
+      "System.Reason": "Added to backlog",
+      "System.State": "To Do",
+      "System.TeamProject": "<project>",
+      "System.Title": "Example incident follow-up",
+      "System.WorkItemType": "Issue"
+    },
+    "id": 1,
+    "multilineFieldsFormat": {
+      "System.Description": "html",
+      "System.History": "html"
+    },
+    "rev": 5,
+    "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wit/workItems/1"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "calls": [
+    {
+      "body": {
+        "count": 1,
+        "value": [
+          {
+            "authorization": {
+              "parameters": {
+                "username": "example-user"
+              },
+              "scheme": "UsernamePassword"
+            },
+            "createdBy": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+                }
+              },
+              "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+              "displayName": "Example User",
+              "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+              "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+              "uniqueName": "user@example.com",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62"
+            },
+            "creationDate": "2000-01-01T18:39:45.72Z",
+            "data": {},
+            "description": "",
+            "id": "7a1d567f-f306-5aaa-b011-131e07e5c52a",
+            "isDisabled": false,
+            "isOutdated": false,
+            "isReady": true,
+            "isShared": false,
+            "name": "example-generic-connection",
+            "owner": "Library",
+            "serviceEndpointProjectReferences": [
+              {
+                "name": "example-generic-connection",
+                "projectReference": {
+                  "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+                  "name": "<project>"
+                }
+              }
+            ],
+            "serviceManagementReference": null,
+            "type": "generic",
+            "url": "https://example.com"
+          }
+        ]
+      },
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/serviceendpoint/endpoints",
+      "status": 200
+    }
+  ],
+  "op": "list_service_connections",
+  "params": {
+    "type": "generic"
+  },
+  "result": {
+    "count": 1,
+    "value": [
+      {
+        "authorization": {
+          "parameters": {
+            "username": "example-user"
+          },
+          "scheme": "UsernamePassword"
+        },
+        "createdBy": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+            }
+          },
+          "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+          "displayName": "Example User",
+          "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+          "imageUrl": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+          "uniqueName": "user@example.com",
+          "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/90155a2e-9212-5b2a-94b2-d02956bafb62"
+        },
+        "creationDate": "2000-01-01T18:39:45.72Z",
+        "data": {},
+        "description": "",
+        "id": "7a1d567f-f306-5aaa-b011-131e07e5c52a",
+        "isDisabled": false,
+        "isOutdated": false,
+        "isReady": true,
+        "isShared": false,
+        "name": "example-generic-connection",
+        "owner": "Library",
+        "serviceEndpointProjectReferences": [
+          {
+            "name": "example-generic-connection",
+            "projectReference": {
+              "id": "ab84a180-abd8-5445-bc1e-5b5d2f118e46",
+              "name": "<project>"
+            }
+          }
+        ],
+        "serviceManagementReference": null,
+        "type": "generic",
+        "url": "https://example.com"
+      }
+    ]
+  }
+}

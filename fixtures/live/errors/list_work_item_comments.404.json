@@ -1,0 +1,24 @@
+{
+  "calls": [
+    {
+      "body": {
+        "$id": "1",
+        "errorCode": 0,
+        "eventId": 3200,
+        "innerException": null,
+        "message": "TF401231: Work item 999999 does not exist.",
+        "typeKey": "WorkItemNotFoundException",
+        "typeName": "Microsoft.TeamFoundation.WorkItemTracking.Server.WorkItemNotFoundException, Microsoft.TeamFoundation.WorkItemTracking.Server"
+      },
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/wit/workItems/999999/comments",
+      "status": 404
+    }
+  ],
+  "error": "GET /<project>/_apis/wit/workItems/999999/comments returned HTTP 404: TF401231: Work item 999999 does not exist.",
+  "params": {
+    "work_item_id": 999999
+  },
+  "source": "live",
+  "status": 404
+}

@@ -1,0 +1,27 @@
+{
+  "calls": [
+    {
+      "body": {
+        "correlation_id": "26ba705f-f83e-50c1-bb24-a70af80f0414",
+        "error": "invalid_client",
+        "error_codes": [
+          7000215
+        ],
+        "error_description": "AADSTS7000215: Invalid client secret provided. Ensure the secret being sent in the request is the client secret value, not the client secret ID, for a secret added to app 'cdade13f-a302-5d14-a8a1-d0c275eade3c'. Trace ID: 9dff3127-fb31-5c6a-af50-a051568088cf Correlation ID: 26ba705f-f83e-50c1-bb24-a70af80f0414 Timestamp: 2000-01-01 18:57:21Z",
+        "error_uri": "https://login.microsoftonline.com/error?code=7000215",
+        "timestamp": "2000-01-01 18:57:21Z",
+        "trace_id": "9dff3127-fb31-5c6a-af50-a051568088cf"
+      },
+      "method": "POST",
+      "path": "@login.microsoftonline.com/99489d42-f0f6-5385-ac01-2ce096dde3ef/oauth2/v2.0/token",
+      "status": 401
+    }
+  ],
+  "error": "Microsoft Entra ID refused the client credentials (HTTP 401): AADSTS7000215: Invalid client secret provided. Ensure the secret being sent in the request is the client secret value, not the client secret ID, for a secret added to app 'cdade13f-a302-5d14-a8a1-d0c275eade3c'.",
+  "params": {
+    "parents": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407,a79e7f0e94855ee4882794a37dab07afaca9b6de",
+    "repository_id": "sample-app"
+  },
+  "source": "live",
+  "status": 401
+}

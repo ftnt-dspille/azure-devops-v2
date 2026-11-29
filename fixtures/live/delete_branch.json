@@ -1,0 +1,70 @@
+{
+  "calls": [
+    {
+      "body": {
+        "count": 1,
+        "value": [
+          {
+            "creator": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "displayName": "example-service-principal",
+              "id": "1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "imageUrl": "https://dev.azure.com/<organization>/_api/_common/identityImage?id=1b3be301-11c7-5ce8-b32a-3b718b6cb311",
+              "uniqueName": "99489d42-f0f6-5385-ac01-2ce096dde3ef\\008ab529-1d23-5f96-b126-a521bc54205e",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A81ef1df3-5087-5c26-acaa-fb666452ab5d/_apis/Identities/1b3be301-11c7-5ce8-b32a-3b718b6cb311"
+            },
+            "name": "refs/heads/feature/example-capture",
+            "objectId": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
+            "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/git/repositories/dd02dd5d-fc84-556a-8f0f-4887d427e09b/refs?filter=heads%2Ffeature%2Fexample-capture"
+          }
+        ]
+      },
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/git/repositories/sample-app/refs",
+      "status": 200
+    },
+    {
+      "body": {
+        "count": 1,
+        "value": [
+          {
+            "isLocked": false,
+            "name": "refs/heads/feature/example-capture",
+            "newObjectId": "9153f9e7a57e5528b48f060f95a172169c7b16d7",
+            "oldObjectId": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
+            "repositoryId": "dd02dd5d-fc84-556a-8f0f-4887d427e09b",
+            "success": true,
+            "updateStatus": "succeeded"
+          }
+        ]
+      },
+      "method": "POST",
+      "path": "/<organization>/<project>/_apis/git/repositories/sample-app/refs",
+      "status": 200
+    }
+  ],
+  "op": "delete_branch",
+  "params": {
+    "branch": "feature/example-capture",
+    "repository_id": "sample-app"
+  },
+  "result": {
+    "count": 1,
+    "value": [
+      {
+        "isLocked": false,
+        "name": "refs/heads/feature/example-capture",
+        "newObjectId": "9153f9e7a57e5528b48f060f95a172169c7b16d7",
+        "oldObjectId": "c3dc05bdf27c5d33a093b33bd8d785cbc6539407",
+        "repositoryId": "dd02dd5d-fc84-556a-8f0f-4887d427e09b",
+        "success": true,
+        "updateStatus": "succeeded"
+      }
+    ]
+  }
+}

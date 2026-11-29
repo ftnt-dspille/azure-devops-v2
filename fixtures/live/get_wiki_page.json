@@ -1,0 +1,35 @@
+{
+  "calls": [
+    {
+      "body": {
+        "content": "# Home\n\nPlaceholder wiki page (example.com).",
+        "gitItemPath": "/Home.md",
+        "id": 1,
+        "order": 0,
+        "path": "/Home",
+        "remoteUrl": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_wiki/wikis/0de244be-5325-5d1b-a51d-1cbb9cbca782?pagePath=%2FHome",
+        "subPages": [],
+        "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wiki/wikis/0de244be-5325-5d1b-a51d-1cbb9cbca782/pages/%2FHome"
+      },
+      "etag": "\"e99be48d2724522fbe37ddfbf842cff1a87fcf90\"",
+      "method": "GET",
+      "path": "/<organization>/<project>/_apis/wiki/wikis/0de244be-5325-5d1b-a51d-1cbb9cbca782/pages",
+      "status": 200
+    }
+  ],
+  "op": "get_wiki_page",
+  "params": {
+    "path": "/Home",
+    "wiki_id": "0de244be-5325-5d1b-a51d-1cbb9cbca782"
+  },
+  "result": {
+    "content": "# Home\n\nPlaceholder wiki page (example.com).",
+    "gitItemPath": "/Home.md",
+    "id": 1,
+    "order": 0,
+    "path": "/Home",
+    "remoteUrl": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_wiki/wikis/0de244be-5325-5d1b-a51d-1cbb9cbca782?pagePath=%2FHome",
+    "subPages": [],
+    "url": "https://dev.azure.com/<organization>/ab84a180-abd8-5445-bc1e-5b5d2f118e46/_apis/wiki/wikis/0de244be-5325-5d1b-a51d-1cbb9cbca782/pages/%2FHome"
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "calls": [
+    {
+      "body": {
+        "continuationToken": null,
+        "items": [
+          {
+            "accessLevel": {
+              "accountLicenseType": "express",
+              "assignmentSource": "unknown",
+              "gitHubLicenseType": "none",
+              "licenseDisplayName": "Basic",
+              "licensingSource": "account",
+              "msdnLicenseType": "none",
+              "status": "active",
+              "statusMessage": ""
+            },
+            "dateCreated": "2000-01-01T18:30:24.7258889Z",
+            "extensions": [],
+            "groupAssignments": [],
+            "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+            "lastAccessedDate": "2000-01-01T18:30:28.6362478Z",
+            "projectEntitlements": [],
+            "user": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+                },
+                "membershipState": {
+                  "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/MembershipStates/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+                },
+                "memberships": {
+                  "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Memberships/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+                },
+                "self": {
+                  "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Users/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+                },
+                "storageKey": {
+                  "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/StorageKeys/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+                }
+              },
+              "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+              "directoryAlias": "<organization>",
+              "displayName": "Example User",
+              "domain": "99489d42-f0f6-5385-ac01-2ce096dde3ef",
+              "mailAddress": "user@example.com",
+              "metaType": "member",
+              "origin": "aad",
+              "originId": "d44cd84b-be78-5671-b92f-6bd6083b2ca0",
+              "principalName": "user@example.com",
+              "subjectKind": "user",
+              "url": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Users/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+            }
+          }
+        ],
+        "members": [
+          {
+            "accessLevel": {
+              "accountLicenseType": "express",
+              "assignmentSource": "unknown",
+              "gitHubLicenseType": "none",
+              "licenseDisplayName": "Basic",
+              "licensingSource": "account",
+              "msdnLicenseType": "none",
+              "status": "active",
+              "statusMessage": ""
+            },
+            "dateCreated": "2000-01-01T18:30:24.7258889Z",
+            "extensions": [],
+            "groupAssignments": [],
+            "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+            "lastAccessedDate": "2000-01-01T18:30:28.6362478Z",
+            "projectEntitlements": [],
+            "user": {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+                },
+                "membershipState": {
+                  "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/MembershipStates/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+                },
+                "memberships": {
+                  "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Memberships/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+                },
+                "self": {
+                  "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Users/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+                },
+                "storageKey": {
+                  "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/StorageKeys/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+                }
+              },
+              "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+              "directoryAlias": "<organization>",
+              "displayName": "Example User",
+              "domain": "99489d42-f0f6-5385-ac01-2ce096dde3ef",
+              "mailAddress": "user@example.com",
+              "metaType": "member",
+              "origin": "aad",
+              "originId": "d44cd84b-be78-5671-b92f-6bd6083b2ca0",
+              "principalName": "user@example.com",
+              "subjectKind": "user",
+              "url": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Users/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+            }
+          }
+        ],
+        "totalCount": 1
+      },
+      "method": "GET",
+      "path": "@vsaex.dev.azure.com/<organization>/_apis/userentitlements",
+      "status": 200
+    },
+    {
+      "body": {
+        "isSuccess": true,
+        "userEntitlement": {
+          "accessLevel": {
+            "accountLicenseType": "express",
+            "assignmentSource": "unknown",
+            "gitHubLicenseType": "none",
+            "licenseDisplayName": "Basic",
+            "licensingSource": "account",
+            "msdnLicenseType": "none",
+            "status": "active",
+            "statusMessage": ""
+          },
+          "dateCreated": "2000-01-01T18:30:24.7258889Z",
+          "extensions": [],
+          "groupAssignments": [],
+          "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+          "lastAccessedDate": "2000-01-01T18:30:28.6362478Z",
+          "projectEntitlements": [],
+          "user": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+              },
+              "membershipState": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/MembershipStates/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+              },
+              "memberships": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Memberships/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+              },
+              "self": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Users/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+              },
+              "storageKey": {
+                "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/StorageKeys/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+              }
+            },
+            "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+            "directoryAlias": "<organization>",
+            "displayName": "Example User",
+            "domain": "99489d42-f0f6-5385-ac01-2ce096dde3ef",
+            "mailAddress": "user@example.com",
+            "metaType": "member",
+            "origin": "aad",
+            "originId": "d44cd84b-be78-5671-b92f-6bd6083b2ca0",
+            "principalName": "user@example.com",
+            "subjectKind": "user",
+            "url": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Users/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+          }
+        }
+      },
+      "method": "PATCH",
+      "path": "@vsaex.dev.azure.com/<organization>/_apis/userentitlements/90155a2e-9212-5b2a-94b2-d02956bafb62",
+      "status": 200
+    }
+  ],
+  "op": "update_user_access",
+  "params": {
+    "access_level": "express",
+    "user": "user@example.com"
+  },
+  "result": {
+    "isSuccess": true,
+    "userEntitlement": {
+      "accessLevel": {
+        "accountLicenseType": "express",
+        "assignmentSource": "unknown",
+        "gitHubLicenseType": "none",
+        "licenseDisplayName": "Basic",
+        "licensingSource": "account",
+        "msdnLicenseType": "none",
+        "status": "active",
+        "statusMessage": ""
+      },
+      "dateCreated": "2000-01-01T18:30:24.7258889Z",
+      "extensions": [],
+      "groupAssignments": [],
+      "id": "90155a2e-9212-5b2a-94b2-d02956bafb62",
+      "lastAccessedDate": "2000-01-01T18:30:28.6362478Z",
+      "projectEntitlements": [],
+      "user": {
+        "_links": {
+          "avatar": {
+            "href": "https://dev.azure.com/<organization>/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+          },
+          "membershipState": {
+            "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/MembershipStates/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+          },
+          "memberships": {
+            "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Memberships/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+          },
+          "self": {
+            "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Users/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+          },
+          "storageKey": {
+            "href": "https://vssps.dev.azure.com/<organization>/_apis/Graph/StorageKeys/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+          }
+        },
+        "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+        "directoryAlias": "<organization>",
+        "displayName": "Example User",
+        "domain": "99489d42-f0f6-5385-ac01-2ce096dde3ef",
+        "mailAddress": "user@example.com",
+        "metaType": "member",
+        "origin": "aad",
+        "originId": "d44cd84b-be78-5671-b92f-6bd6083b2ca0",
+        "principalName": "user@example.com",
+        "subjectKind": "user",
+        "url": "https://vssps.dev.azure.com/<organization>/_apis/Graph/Users/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+      }
+    }
+  },
+  "source": "synthetic"
+}

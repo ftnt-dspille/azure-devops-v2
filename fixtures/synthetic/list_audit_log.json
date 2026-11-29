@@ -1,0 +1,24 @@
+{
+  "calls": [
+    {
+      "body": {
+        "continuationToken": null,
+        "decoratedAuditLogEntries": []
+      },
+      "method": "GET",
+      "path": "@auditservice.dev.azure.com/<organization>/_apis/audit/auditlog",
+      "status": 200
+    }
+  ],
+  "op": "list_audit_log",
+  "params": {
+    "end_time": "2000-01-01T18:53:48Z",
+    "start_time": "2000-01-01T18:53:48Z",
+    "top": 50
+  },
+  "result": {
+    "continuationToken": null,
+    "decoratedAuditLogEntries": []
+  },
+  "source": "synthetic"
+}
