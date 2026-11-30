@@ -9,11 +9,11 @@
   "data": [
     {
       "@type": "WorkflowCollection",
-      "name": "Sample - Azure DevOps v2 - 3.0.0",
+      "name": "Sample - Azure DevOps v2 - 3.1.0",
       "description": "Use-case playbooks for the \"Azure DevOps v2\" connector: turning an incident into a work item, gating on pull request review, and revoking a service connection's pipeline access. Clone these into your own collection before editing.",
       "visible": true,
       "image": null,
-      "uuid": "dc0e9355-5db1-53b8-9461-5af36e347362",
+      "uuid": "7875d43d-7359-51c5-b28a-df5101e5acd2",
       "recordTags": [
         "azure-devops-v2",
         "Microsoft",
@@ -37,10 +37,10 @@
             "work_item_type"
           ],
           "synchronous": false,
-          "lastModifyDate": 1795978961,
-          "collection": "/api/3/workflow_collections/dc0e9355-5db1-53b8-9461-5af36e347362",
+          "lastModifyDate": 1795996727,
+          "collection": "/api/3/workflow_collections/7875d43d-7359-51c5-b28a-df5101e5acd2",
           "versions": [],
-          "triggerStep": "/api/3/workflow_steps/234cf859-221a-5c33-92ca-7729e78f1fa6",
+          "triggerStep": "/api/3/workflow_steps/853f97b9-537f-58fb-99e3-45e7d53b7f00",
           "steps": [
             {
               "@type": "WorkflowStep",
@@ -103,7 +103,7 @@
               "left": "200",
               "stepType": "/api/3/workflow_step_types/f414d039-bb0d-4e59-9c39-a8f1e880b18a",
               "group": null,
-              "uuid": "234cf859-221a-5c33-92ca-7729e78f1fa6"
+              "uuid": "853f97b9-537f-58fb-99e3-45e7d53b7f00"
             },
             {
               "@type": "WorkflowStep",
@@ -119,7 +119,7 @@
               "left": "200",
               "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
               "group": null,
-              "uuid": "79e7e3f6-6bb8-54a7-8d79-ed955f7fe468"
+              "uuid": "a1bc0a44-8aa6-5a8b-bde9-5a37bdc7bf6e"
             },
             {
               "@type": "WorkflowStep",
@@ -136,7 +136,7 @@
                   "description": "{{ vars.incident_description }}"
                 },
                 "mock_result": "{\n  \"data\": {\n    \"id\": 3,\n    \"rev\": 1,\n    \"fields\": {\n      \"System.Title\": \"Example incident follow-up\",\n      \"System.WorkItemType\": \"Issue\",\n      \"System.State\": \"To Do\"\n    }\n  },\n  \"status\": \"success\",\n  \"message\": \"\",\n  \"operation\": \"create_work_item\"\n}",
-                "version": "3.0.0",
+                "version": "3.1.0",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Create Work Item",
                 "step_variables": [],
@@ -147,7 +147,7 @@
               "left": "200",
               "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
               "group": null,
-              "uuid": "97be0ae1-acfe-5a07-855e-6d60be726d26"
+              "uuid": "8dc12867-b1f0-59cd-b640-b38ffd7ed400"
             },
             {
               "@type": "WorkflowStep",
@@ -158,13 +158,13 @@
                   {
                     "option": "The work item has an id",
                     "condition": "{{ (vars.steps.Create_Work_Item.data.id | default('', true) | string) != '' }}",
-                    "step_iri": "/api/3/workflow_steps/566cc5ef-6171-5088-97a2-1b043a9935bb",
+                    "step_iri": "/api/3/workflow_steps/10e21d3d-4cf2-5e6f-aa19-11942d294774",
                     "step_name": "Comment On Work Item"
                   },
                   {
                     "option": "Else",
                     "default": true,
-                    "step_iri": "/api/3/workflow_steps/f3954e5a-882e-5ae9-8ecf-77c2920f76b9",
+                    "step_iri": "/api/3/workflow_steps/3352374e-890d-504e-823d-fc3c219c7b70",
                     "step_name": "Not Created"
                   }
                 ]
@@ -174,7 +174,7 @@
               "left": "200",
               "stepType": "/api/3/workflow_step_types/12254cf5-5db7-4b1a-8cb1-3af081924b28",
               "group": null,
-              "uuid": "251be808-debe-5e57-b2c6-3137f6e0a301"
+              "uuid": "eacf2c3f-f768-5bd6-bb05-3017f560f883"
             },
             {
               "@type": "WorkflowStep",
@@ -190,7 +190,7 @@
                   "text": "Linked from a FortiSOAR incident: {{ vars.incident_title }}"
                 },
                 "mock_result": "{\n  \"data\": {\n    \"id\": 4,\n    \"text\": \"Linked from a FortiSOAR incident\"\n  },\n  \"status\": \"success\",\n  \"message\": \"\",\n  \"operation\": \"add_work_item_comment\"\n}",
-                "version": "3.0.0",
+                "version": "3.1.0",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Add Work Item Comment",
                 "step_variables": [],
@@ -201,7 +201,7 @@
               "left": "200",
               "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
               "group": null,
-              "uuid": "566cc5ef-6171-5088-97a2-1b043a9935bb"
+              "uuid": "10e21d3d-4cf2-5e6f-aa19-11942d294774"
             },
             {
               "@type": "WorkflowStep",
@@ -216,7 +216,7 @@
                   "work_item_id": "{{ vars.steps.Create_Work_Item.data.id }}"
                 },
                 "mock_result": "{\n  \"data\": {\n    \"id\": 3,\n    \"rev\": 1,\n    \"fields\": {\n      \"System.Title\": \"Example incident follow-up\",\n      \"System.State\": \"To Do\"\n    }\n  },\n  \"status\": \"success\",\n  \"message\": \"\",\n  \"operation\": \"get_work_item\"\n}",
-                "version": "3.0.0",
+                "version": "3.1.0",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Get Work Item",
                 "step_variables": [],
@@ -227,7 +227,7 @@
               "left": "200",
               "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
               "group": null,
-              "uuid": "983c9db0-c5d3-55ab-9d11-f3987e2f46ab"
+              "uuid": "1c6dd9d0-c8ed-537d-8c9e-a6af3d3d6091"
             },
             {
               "@type": "WorkflowStep",
@@ -242,7 +242,7 @@
               "left": "200",
               "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
               "group": null,
-              "uuid": "baa398cb-edff-55ee-8a1d-73aa3ae7a541"
+              "uuid": "0b509f54-d2ad-5bb4-9489-1202ad985d26"
             },
             {
               "@type": "WorkflowStep",
@@ -257,7 +257,7 @@
               "left": "540",
               "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
               "group": null,
-              "uuid": "f3954e5a-882e-5ae9-8ecf-77c2920f76b9"
+              "uuid": "3352374e-890d-504e-823d-fc3c219c7b70"
             },
             {
               "@type": "WorkflowStep",
@@ -271,106 +271,106 @@
               "left": "540",
               "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
               "group": null,
-              "uuid": "e9764168-5b5f-5891-88e4-8fd173bfa2d8"
+              "uuid": "b483a691-1b00-5170-a2ee-93ca4d9cb6aa"
             }
           ],
           "routes": [
             {
               "@type": "WorkflowRoute",
               "name": "Start -> Resolve Inputs",
-              "targetStep": "/api/3/workflow_steps/79e7e3f6-6bb8-54a7-8d79-ed955f7fe468",
-              "sourceStep": "/api/3/workflow_steps/234cf859-221a-5c33-92ca-7729e78f1fa6",
+              "targetStep": "/api/3/workflow_steps/a1bc0a44-8aa6-5a8b-bde9-5a37bdc7bf6e",
+              "sourceStep": "/api/3/workflow_steps/853f97b9-537f-58fb-99e3-45e7d53b7f00",
               "label": null,
               "isExecuted": false,
               "group": null,
-              "uuid": "ff1f47a5-43bc-577f-b4e0-1671c8bd16e6"
+              "uuid": "7c37dc0c-43fd-5ba2-a8fc-9c50c2c8078a"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Resolve Inputs -> Create Work Item",
-              "targetStep": "/api/3/workflow_steps/97be0ae1-acfe-5a07-855e-6d60be726d26",
-              "sourceStep": "/api/3/workflow_steps/79e7e3f6-6bb8-54a7-8d79-ed955f7fe468",
+              "targetStep": "/api/3/workflow_steps/8dc12867-b1f0-59cd-b640-b38ffd7ed400",
+              "sourceStep": "/api/3/workflow_steps/a1bc0a44-8aa6-5a8b-bde9-5a37bdc7bf6e",
               "label": null,
               "isExecuted": false,
               "group": null,
-              "uuid": "35fc7961-df22-5656-bebb-065eed4246e5"
+              "uuid": "badcb43c-7563-524e-905f-3f469c222e02"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Create Work Item -> Work Item Created",
-              "targetStep": "/api/3/workflow_steps/251be808-debe-5e57-b2c6-3137f6e0a301",
-              "sourceStep": "/api/3/workflow_steps/97be0ae1-acfe-5a07-855e-6d60be726d26",
+              "targetStep": "/api/3/workflow_steps/eacf2c3f-f768-5bd6-bb05-3017f560f883",
+              "sourceStep": "/api/3/workflow_steps/8dc12867-b1f0-59cd-b640-b38ffd7ed400",
               "label": null,
               "isExecuted": false,
               "group": null,
-              "uuid": "b559ff9c-e545-56f1-ad8f-3c908eb75b62"
+              "uuid": "527f80c2-17d8-5752-b953-3c7bf567e9a9"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Work Item Created -> Comment On Work Item",
-              "targetStep": "/api/3/workflow_steps/566cc5ef-6171-5088-97a2-1b043a9935bb",
-              "sourceStep": "/api/3/workflow_steps/251be808-debe-5e57-b2c6-3137f6e0a301",
+              "targetStep": "/api/3/workflow_steps/10e21d3d-4cf2-5e6f-aa19-11942d294774",
+              "sourceStep": "/api/3/workflow_steps/eacf2c3f-f768-5bd6-bb05-3017f560f883",
               "label": "The work item has an id",
               "isExecuted": false,
               "group": null,
-              "uuid": "fdf06533-8526-57a9-866e-c5af1d749f4b"
+              "uuid": "3f177e1b-e6aa-5e02-9033-59b2d9f87fd7"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Work Item Created -> Not Created",
-              "targetStep": "/api/3/workflow_steps/f3954e5a-882e-5ae9-8ecf-77c2920f76b9",
-              "sourceStep": "/api/3/workflow_steps/251be808-debe-5e57-b2c6-3137f6e0a301",
+              "targetStep": "/api/3/workflow_steps/3352374e-890d-504e-823d-fc3c219c7b70",
+              "sourceStep": "/api/3/workflow_steps/eacf2c3f-f768-5bd6-bb05-3017f560f883",
               "label": "Else",
               "isExecuted": false,
               "group": null,
-              "uuid": "6cb4ea51-4f26-5587-93d8-05dd7bfe16c8"
+              "uuid": "2bd3fc65-b981-5f3d-b568-5ea3b465593c"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Comment On Work Item -> Read Work Item",
-              "targetStep": "/api/3/workflow_steps/983c9db0-c5d3-55ab-9d11-f3987e2f46ab",
-              "sourceStep": "/api/3/workflow_steps/566cc5ef-6171-5088-97a2-1b043a9935bb",
+              "targetStep": "/api/3/workflow_steps/1c6dd9d0-c8ed-537d-8c9e-a6af3d3d6091",
+              "sourceStep": "/api/3/workflow_steps/10e21d3d-4cf2-5e6f-aa19-11942d294774",
               "label": null,
               "isExecuted": false,
               "group": null,
-              "uuid": "43ec41b0-3964-5d29-b962-8ce30d9180ee"
+              "uuid": "826f8c79-c637-56e2-a177-96d150825b83"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Read Work Item -> Mark Created",
-              "targetStep": "/api/3/workflow_steps/baa398cb-edff-55ee-8a1d-73aa3ae7a541",
-              "sourceStep": "/api/3/workflow_steps/983c9db0-c5d3-55ab-9d11-f3987e2f46ab",
+              "targetStep": "/api/3/workflow_steps/0b509f54-d2ad-5bb4-9489-1202ad985d26",
+              "sourceStep": "/api/3/workflow_steps/1c6dd9d0-c8ed-537d-8c9e-a6af3d3d6091",
               "label": null,
               "isExecuted": false,
               "group": null,
-              "uuid": "b9d89864-f7f8-5726-aebe-e68af2a78101"
+              "uuid": "caded64d-29d3-5514-a19d-d32b5d120f78"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Mark Created -> End Work Item",
-              "targetStep": "/api/3/workflow_steps/e9764168-5b5f-5891-88e4-8fd173bfa2d8",
-              "sourceStep": "/api/3/workflow_steps/baa398cb-edff-55ee-8a1d-73aa3ae7a541",
+              "targetStep": "/api/3/workflow_steps/b483a691-1b00-5170-a2ee-93ca4d9cb6aa",
+              "sourceStep": "/api/3/workflow_steps/0b509f54-d2ad-5bb4-9489-1202ad985d26",
               "label": null,
               "isExecuted": false,
               "group": null,
-              "uuid": "504ced91-9e3e-5024-a533-48bb0c92253d"
+              "uuid": "de10dd1c-ff7c-546b-8fe2-2df9d67e82ce"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Not Created -> End Work Item",
-              "targetStep": "/api/3/workflow_steps/e9764168-5b5f-5891-88e4-8fd173bfa2d8",
-              "sourceStep": "/api/3/workflow_steps/f3954e5a-882e-5ae9-8ecf-77c2920f76b9",
+              "targetStep": "/api/3/workflow_steps/b483a691-1b00-5170-a2ee-93ca4d9cb6aa",
+              "sourceStep": "/api/3/workflow_steps/3352374e-890d-504e-823d-fc3c219c7b70",
               "label": null,
               "isExecuted": false,
               "group": null,
-              "uuid": "122e5ee4-48ef-5be0-aeef-1125cde01e7d"
+              "uuid": "a4a3f3a7-7c69-5840-8026-651604a5a6e0"
             }
           ],
           "groups": [],
           "priority": "/api/3/picklists/9e8d41e4-8ada-4a2c-bd02-07f62c6d0a00",
           "playbookOrigin": null,
           "isEditable": true,
-          "uuid": "4a81e67f-7122-50b2-9afe-9fbe23d1c6c2",
+          "uuid": "0feba1dc-72a7-5248-a33d-40492c8eb63f",
           "owners": [],
           "isPrivate": false
         },
@@ -390,10 +390,10 @@
             "pull_request_id"
           ],
           "synchronous": false,
-          "lastModifyDate": 1795978961,
-          "collection": "/api/3/workflow_collections/dc0e9355-5db1-53b8-9461-5af36e347362",
+          "lastModifyDate": 1795996727,
+          "collection": "/api/3/workflow_collections/7875d43d-7359-51c5-b28a-df5101e5acd2",
           "versions": [],
-          "triggerStep": "/api/3/workflow_steps/6728d40d-0b65-57dc-b16e-b9c39f09cbac",
+          "triggerStep": "/api/3/workflow_steps/777f3f6d-5a63-5829-a1f8-91c0e3f2442d",
           "steps": [
             {
               "@type": "WorkflowStep",
@@ -450,7 +450,7 @@
               "left": "200",
               "stepType": "/api/3/workflow_step_types/f414d039-bb0d-4e59-9c39-a8f1e880b18a",
               "group": null,
-              "uuid": "6728d40d-0b65-57dc-b16e-b9c39f09cbac"
+              "uuid": "777f3f6d-5a63-5829-a1f8-91c0e3f2442d"
             },
             {
               "@type": "WorkflowStep",
@@ -465,7 +465,7 @@
                   "pull_request_id": "{{ vars.input.params.pull_request_id }}"
                 },
                 "mock_result": "{\n  \"data\": {\n    \"count\": 1,\n    \"value\": [\n      {\n        \"displayName\": \"Example Reviewer\",\n        \"vote\": 0,\n        \"isRequired\": false\n      }\n    ]\n  },\n  \"status\": \"success\",\n  \"message\": \"\",\n  \"operation\": \"list_pull_request_reviewers\"\n}",
-                "version": "3.0.0",
+                "version": "3.1.0",
                 "name": "Azure DevOps v2",
                 "operationTitle": "List Pull Request Reviewers",
                 "step_variables": [],
@@ -476,7 +476,7 @@
               "left": "200",
               "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
               "group": null,
-              "uuid": "697da481-fc5b-58bf-9d59-89440f915b42"
+              "uuid": "dbdd9946-5e3e-5365-95a4-c595f3f10fd0"
             },
             {
               "@type": "WorkflowStep",
@@ -487,13 +487,13 @@
                   {
                     "option": "A reviewer approved",
                     "condition": "{{ (vars.steps.List_Reviewers.data.value | default([], true) | selectattr('vote', 'ge', 5) | list | length) > 0 }}",
-                    "step_iri": "/api/3/workflow_steps/0c2709e9-7fa7-59c7-b97d-36c77f00b06d",
+                    "step_iri": "/api/3/workflow_steps/682526dd-2a2d-530a-beb7-ab98dfa3a4c4",
                     "step_name": "Set Approved"
                   },
                   {
                     "option": "Else",
                     "default": true,
-                    "step_iri": "/api/3/workflow_steps/90484328-2a01-5b39-8542-376836729799",
+                    "step_iri": "/api/3/workflow_steps/89f2b053-dff5-5ee1-9fb8-533ee3914ec2",
                     "step_name": "Request Review"
                   }
                 ]
@@ -503,7 +503,7 @@
               "left": "200",
               "stepType": "/api/3/workflow_step_types/12254cf5-5db7-4b1a-8cb1-3af081924b28",
               "group": null,
-              "uuid": "7ea0f948-dd6b-5942-9e08-f66d95e5b31b"
+              "uuid": "a9069347-1726-59e6-96e8-7d7b84cfcb49"
             },
             {
               "@type": "WorkflowStep",
@@ -518,7 +518,7 @@
               "left": "200",
               "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
               "group": null,
-              "uuid": "0c2709e9-7fa7-59c7-b97d-36c77f00b06d"
+              "uuid": "682526dd-2a2d-530a-beb7-ab98dfa3a4c4"
             },
             {
               "@type": "WorkflowStep",
@@ -535,7 +535,7 @@
                   "content": "FortiSOAR review gate: this pull request needs an approving review before it merges."
                 },
                 "mock_result": "{\n  \"data\": {\n    \"count\": 1,\n    \"value\": [\n      {\n        \"id\": 9,\n        \"content\": \"FortiSOAR review gate\"\n      }\n    ]\n  },\n  \"status\": \"success\",\n  \"message\": \"\",\n  \"operation\": \"create_pull_request_comment\"\n}",
-                "version": "3.0.0",
+                "version": "3.1.0",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Create Pull Request Comment",
                 "step_variables": [],
@@ -546,7 +546,7 @@
               "left": "540",
               "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
               "group": null,
-              "uuid": "90484328-2a01-5b39-8542-376836729799"
+              "uuid": "89f2b053-dff5-5ee1-9fb8-533ee3914ec2"
             },
             {
               "@type": "WorkflowStep",
@@ -561,7 +561,7 @@
               "left": "540",
               "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
               "group": null,
-              "uuid": "38192771-2619-5374-a65c-ac6061391906"
+              "uuid": "69fe2aa2-236b-597c-a919-3f4b22bc518a"
             },
             {
               "@type": "WorkflowStep",
@@ -576,86 +576,86 @@
               "left": "200",
               "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
               "group": null,
-              "uuid": "528267d1-0086-518f-a3a9-ac9b834eabfe"
+              "uuid": "95831e90-eaf2-55f3-9454-bf4cdacd9007"
             }
           ],
           "routes": [
             {
               "@type": "WorkflowRoute",
               "name": "Start -> List Reviewers",
-              "targetStep": "/api/3/workflow_steps/697da481-fc5b-58bf-9d59-89440f915b42",
-              "sourceStep": "/api/3/workflow_steps/6728d40d-0b65-57dc-b16e-b9c39f09cbac",
+              "targetStep": "/api/3/workflow_steps/dbdd9946-5e3e-5365-95a4-c595f3f10fd0",
+              "sourceStep": "/api/3/workflow_steps/777f3f6d-5a63-5829-a1f8-91c0e3f2442d",
               "label": null,
               "isExecuted": false,
               "group": null,
-              "uuid": "d7149274-1ad4-514a-ac4e-fdd460f052fe"
+              "uuid": "dde50990-c37d-5f1b-8235-3ced27f5386e"
             },
             {
               "@type": "WorkflowRoute",
               "name": "List Reviewers -> Approved",
-              "targetStep": "/api/3/workflow_steps/7ea0f948-dd6b-5942-9e08-f66d95e5b31b",
-              "sourceStep": "/api/3/workflow_steps/697da481-fc5b-58bf-9d59-89440f915b42",
+              "targetStep": "/api/3/workflow_steps/a9069347-1726-59e6-96e8-7d7b84cfcb49",
+              "sourceStep": "/api/3/workflow_steps/dbdd9946-5e3e-5365-95a4-c595f3f10fd0",
               "label": null,
               "isExecuted": false,
               "group": null,
-              "uuid": "84c90844-0804-5584-baac-e49d10558b4b"
+              "uuid": "8aa62d77-6826-5d9a-9113-d73d3cd3fc73"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Approved -> Set Approved",
-              "targetStep": "/api/3/workflow_steps/0c2709e9-7fa7-59c7-b97d-36c77f00b06d",
-              "sourceStep": "/api/3/workflow_steps/7ea0f948-dd6b-5942-9e08-f66d95e5b31b",
+              "targetStep": "/api/3/workflow_steps/682526dd-2a2d-530a-beb7-ab98dfa3a4c4",
+              "sourceStep": "/api/3/workflow_steps/a9069347-1726-59e6-96e8-7d7b84cfcb49",
               "label": "A reviewer approved",
               "isExecuted": false,
               "group": null,
-              "uuid": "db2babdb-6ea1-5f85-b9a7-a607e335321c"
+              "uuid": "6984d9bc-27d3-5a85-b173-33675c776e40"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Approved -> Request Review",
-              "targetStep": "/api/3/workflow_steps/90484328-2a01-5b39-8542-376836729799",
-              "sourceStep": "/api/3/workflow_steps/7ea0f948-dd6b-5942-9e08-f66d95e5b31b",
+              "targetStep": "/api/3/workflow_steps/89f2b053-dff5-5ee1-9fb8-533ee3914ec2",
+              "sourceStep": "/api/3/workflow_steps/a9069347-1726-59e6-96e8-7d7b84cfcb49",
               "label": "Else",
               "isExecuted": false,
               "group": null,
-              "uuid": "f6258a62-7917-598c-827e-d6f6bf8fd85d"
+              "uuid": "df4030a8-7b36-54f4-b070-8d80b5526d1f"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Set Approved -> End Review Gate",
-              "targetStep": "/api/3/workflow_steps/528267d1-0086-518f-a3a9-ac9b834eabfe",
-              "sourceStep": "/api/3/workflow_steps/0c2709e9-7fa7-59c7-b97d-36c77f00b06d",
+              "targetStep": "/api/3/workflow_steps/95831e90-eaf2-55f3-9454-bf4cdacd9007",
+              "sourceStep": "/api/3/workflow_steps/682526dd-2a2d-530a-beb7-ab98dfa3a4c4",
               "label": null,
               "isExecuted": false,
               "group": null,
-              "uuid": "3338e279-0145-561f-a4c0-bf93c0d09c9f"
+              "uuid": "8d450967-4db5-575c-9c1c-cd8c27e2b849"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Request Review -> Set Awaiting",
-              "targetStep": "/api/3/workflow_steps/38192771-2619-5374-a65c-ac6061391906",
-              "sourceStep": "/api/3/workflow_steps/90484328-2a01-5b39-8542-376836729799",
+              "targetStep": "/api/3/workflow_steps/69fe2aa2-236b-597c-a919-3f4b22bc518a",
+              "sourceStep": "/api/3/workflow_steps/89f2b053-dff5-5ee1-9fb8-533ee3914ec2",
               "label": null,
               "isExecuted": false,
               "group": null,
-              "uuid": "f9cd81c0-d753-59bb-a23e-559fc5342de8"
+              "uuid": "e0b3532f-b7e5-5fb1-8850-d01814f13256"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Set Awaiting -> End Review Gate",
-              "targetStep": "/api/3/workflow_steps/528267d1-0086-518f-a3a9-ac9b834eabfe",
-              "sourceStep": "/api/3/workflow_steps/38192771-2619-5374-a65c-ac6061391906",
+              "targetStep": "/api/3/workflow_steps/95831e90-eaf2-55f3-9454-bf4cdacd9007",
+              "sourceStep": "/api/3/workflow_steps/69fe2aa2-236b-597c-a919-3f4b22bc518a",
               "label": null,
               "isExecuted": false,
               "group": null,
-              "uuid": "c8f72b5d-0d55-558c-8f0e-b3d66badd736"
+              "uuid": "5782147c-04c2-5261-8a9a-ac78f10805d8"
             }
           ],
           "groups": [],
           "priority": "/api/3/picklists/9e8d41e4-8ada-4a2c-bd02-07f62c6d0a00",
           "playbookOrigin": null,
           "isEditable": true,
-          "uuid": "fb6a55e4-9f35-5320-8703-5852db6288cc",
+          "uuid": "d27069f2-d2a9-53a9-be4f-2733594d0202",
           "owners": [],
           "isPrivate": false
         },
@@ -674,10 +674,10 @@
             "service_connection_id"
           ],
           "synchronous": false,
-          "lastModifyDate": 1795978961,
-          "collection": "/api/3/workflow_collections/dc0e9355-5db1-53b8-9461-5af36e347362",
+          "lastModifyDate": 1795996727,
+          "collection": "/api/3/workflow_collections/7875d43d-7359-51c5-b28a-df5101e5acd2",
           "versions": [],
-          "triggerStep": "/api/3/workflow_steps/c2ed272a-b684-5e41-8264-fbd7ffa0d5d0",
+          "triggerStep": "/api/3/workflow_steps/8aa9f94f-5d6e-50fe-88d8-25caed04d0a5",
           "steps": [
             {
               "@type": "WorkflowStep",
@@ -728,7 +728,7 @@
               "left": "200",
               "stepType": "/api/3/workflow_step_types/f414d039-bb0d-4e59-9c39-a8f1e880b18a",
               "group": null,
-              "uuid": "c2ed272a-b684-5e41-8264-fbd7ffa0d5d0"
+              "uuid": "8aa9f94f-5d6e-50fe-88d8-25caed04d0a5"
             },
             {
               "@type": "WorkflowStep",
@@ -742,7 +742,7 @@
                   "type": "generic"
                 },
                 "mock_result": "{\n  \"data\": {\n    \"count\": 1,\n    \"value\": [\n      {\n        \"id\": \"00000000-0000-0000-0000-000000000001\",\n        \"name\": \"example-generic-connection\",\n        \"type\": \"generic\"\n      }\n    ]\n  },\n  \"status\": \"success\",\n  \"message\": \"\",\n  \"operation\": \"list_service_connections\"\n}",
-                "version": "3.0.0",
+                "version": "3.1.0",
                 "name": "Azure DevOps v2",
                 "operationTitle": "List Service Connections",
                 "step_variables": [],
@@ -753,7 +753,7 @@
               "left": "200",
               "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
               "group": null,
-              "uuid": "7cf4e718-eb26-5933-a484-361efc8b79cf"
+              "uuid": "64c44d2a-79ec-5e51-9b35-31826c302f3f"
             },
             {
               "@type": "WorkflowStep",
@@ -764,13 +764,13 @@
                   {
                     "option": "The connection is in the project",
                     "condition": "{{ vars.input.params.service_connection_id in (vars.steps.List_Connections.data.value | map(attribute='id') | list) }}",
-                    "step_iri": "/api/3/workflow_steps/bf8274ae-526d-5d24-8df0-5304aa75a783",
+                    "step_iri": "/api/3/workflow_steps/1c4306a8-cd17-5d92-91f1-85cc9044ba19",
                     "step_name": "Revoke Access"
                   },
                   {
                     "option": "Else",
                     "default": true,
-                    "step_iri": "/api/3/workflow_steps/01e759eb-d20d-573a-b836-c61ea127eb97",
+                    "step_iri": "/api/3/workflow_steps/8cf2658c-aabf-5d28-bce3-3d58d986c23d",
                     "step_name": "Not Found"
                   }
                 ]
@@ -780,7 +780,7 @@
               "left": "200",
               "stepType": "/api/3/workflow_step_types/12254cf5-5db7-4b1a-8cb1-3af081924b28",
               "group": null,
-              "uuid": "b555b1b6-b445-5c56-a925-cc22d04b3dcf"
+              "uuid": "c57e4c62-cb99-56b2-8cae-a7aabca80c45"
             },
             {
               "@type": "WorkflowStep",
@@ -795,7 +795,7 @@
                   "authorized": false
                 },
                 "mock_result": "{\n  \"data\": {\n    \"allPipelines\": {\n      \"authorized\": false\n    }\n  },\n  \"status\": \"success\",\n  \"message\": \"\",\n  \"operation\": \"revoke_service_connection_pipeline_access\"\n}",
-                "version": "3.0.0",
+                "version": "3.1.0",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Revoke Service Connection Pipeline Access",
                 "step_variables": [],
@@ -806,7 +806,7 @@
               "left": "200",
               "stepType": "/api/3/workflow_step_types/0bfed618-0316-11e7-93ae-92361f002671",
               "group": null,
-              "uuid": "bf8274ae-526d-5d24-8df0-5304aa75a783"
+              "uuid": "1c4306a8-cd17-5d92-91f1-85cc9044ba19"
             },
             {
               "@type": "WorkflowStep",
@@ -820,7 +820,7 @@
               "left": "200",
               "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
               "group": null,
-              "uuid": "8b0f6a2f-70af-54b8-b086-0f5b4fe2396c"
+              "uuid": "cf6094d8-92c7-55c1-92aa-405fee9987c5"
             },
             {
               "@type": "WorkflowStep",
@@ -834,7 +834,7 @@
               "left": "540",
               "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
               "group": null,
-              "uuid": "01e759eb-d20d-573a-b836-c61ea127eb97"
+              "uuid": "8cf2658c-aabf-5d28-bce3-3d58d986c23d"
             },
             {
               "@type": "WorkflowStep",
@@ -848,86 +848,86 @@
               "left": "540",
               "stepType": "/api/3/workflow_step_types/04d0cf46-b6a8-42c4-8683-60a7eaa69e8f",
               "group": null,
-              "uuid": "50ad70c2-fccb-566a-8268-ca5478562d76"
+              "uuid": "c264bfcf-be8e-59de-92b8-ed14af32bf4a"
             }
           ],
           "routes": [
             {
               "@type": "WorkflowRoute",
               "name": "Start -> List Connections",
-              "targetStep": "/api/3/workflow_steps/7cf4e718-eb26-5933-a484-361efc8b79cf",
-              "sourceStep": "/api/3/workflow_steps/c2ed272a-b684-5e41-8264-fbd7ffa0d5d0",
+              "targetStep": "/api/3/workflow_steps/64c44d2a-79ec-5e51-9b35-31826c302f3f",
+              "sourceStep": "/api/3/workflow_steps/8aa9f94f-5d6e-50fe-88d8-25caed04d0a5",
               "label": null,
               "isExecuted": false,
               "group": null,
-              "uuid": "f19b5315-1ec8-54fa-9e26-58e1d0070e0d"
+              "uuid": "57d5b216-caf2-5e9c-bfe6-88ab20aed92b"
             },
             {
               "@type": "WorkflowRoute",
               "name": "List Connections -> Connection Exists",
-              "targetStep": "/api/3/workflow_steps/b555b1b6-b445-5c56-a925-cc22d04b3dcf",
-              "sourceStep": "/api/3/workflow_steps/7cf4e718-eb26-5933-a484-361efc8b79cf",
+              "targetStep": "/api/3/workflow_steps/c57e4c62-cb99-56b2-8cae-a7aabca80c45",
+              "sourceStep": "/api/3/workflow_steps/64c44d2a-79ec-5e51-9b35-31826c302f3f",
               "label": null,
               "isExecuted": false,
               "group": null,
-              "uuid": "4e83e53f-f44e-507a-a64b-62cbc165c562"
+              "uuid": "f2aac404-f5e9-5e12-aa5d-f5baf480ea0e"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Connection Exists -> Revoke Access",
-              "targetStep": "/api/3/workflow_steps/bf8274ae-526d-5d24-8df0-5304aa75a783",
-              "sourceStep": "/api/3/workflow_steps/b555b1b6-b445-5c56-a925-cc22d04b3dcf",
+              "targetStep": "/api/3/workflow_steps/1c4306a8-cd17-5d92-91f1-85cc9044ba19",
+              "sourceStep": "/api/3/workflow_steps/c57e4c62-cb99-56b2-8cae-a7aabca80c45",
               "label": "The connection is in the project",
               "isExecuted": false,
               "group": null,
-              "uuid": "16c4c101-84cb-5aba-9e59-87956367e26b"
+              "uuid": "6fe85014-2fab-5f23-b6ae-d5c0a1c37448"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Connection Exists -> Not Found",
-              "targetStep": "/api/3/workflow_steps/01e759eb-d20d-573a-b836-c61ea127eb97",
-              "sourceStep": "/api/3/workflow_steps/b555b1b6-b445-5c56-a925-cc22d04b3dcf",
+              "targetStep": "/api/3/workflow_steps/8cf2658c-aabf-5d28-bce3-3d58d986c23d",
+              "sourceStep": "/api/3/workflow_steps/c57e4c62-cb99-56b2-8cae-a7aabca80c45",
               "label": "Else",
               "isExecuted": false,
               "group": null,
-              "uuid": "ad9762d1-3c85-5c45-866f-da3762da49f6"
+              "uuid": "41964a0c-a891-5654-a0ba-3878a29b634e"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Revoke Access -> Set Revoked",
-              "targetStep": "/api/3/workflow_steps/8b0f6a2f-70af-54b8-b086-0f5b4fe2396c",
-              "sourceStep": "/api/3/workflow_steps/bf8274ae-526d-5d24-8df0-5304aa75a783",
+              "targetStep": "/api/3/workflow_steps/cf6094d8-92c7-55c1-92aa-405fee9987c5",
+              "sourceStep": "/api/3/workflow_steps/1c4306a8-cd17-5d92-91f1-85cc9044ba19",
               "label": null,
               "isExecuted": false,
               "group": null,
-              "uuid": "024251f1-0181-58d0-961c-2e7f8cb4d3b6"
+              "uuid": "dab4ca8e-4e3f-5ca6-bbed-4d776cc8627d"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Set Revoked -> End Revoke",
-              "targetStep": "/api/3/workflow_steps/50ad70c2-fccb-566a-8268-ca5478562d76",
-              "sourceStep": "/api/3/workflow_steps/8b0f6a2f-70af-54b8-b086-0f5b4fe2396c",
+              "targetStep": "/api/3/workflow_steps/c264bfcf-be8e-59de-92b8-ed14af32bf4a",
+              "sourceStep": "/api/3/workflow_steps/cf6094d8-92c7-55c1-92aa-405fee9987c5",
               "label": null,
               "isExecuted": false,
               "group": null,
-              "uuid": "df603d0f-2a57-51a0-b721-35e9b179dba7"
+              "uuid": "680f4bf5-a1d0-5436-bc36-f9a12b923586"
             },
             {
               "@type": "WorkflowRoute",
               "name": "Not Found -> End Revoke",
-              "targetStep": "/api/3/workflow_steps/50ad70c2-fccb-566a-8268-ca5478562d76",
-              "sourceStep": "/api/3/workflow_steps/01e759eb-d20d-573a-b836-c61ea127eb97",
+              "targetStep": "/api/3/workflow_steps/c264bfcf-be8e-59de-92b8-ed14af32bf4a",
+              "sourceStep": "/api/3/workflow_steps/8cf2658c-aabf-5d28-bce3-3d58d986c23d",
               "label": null,
               "isExecuted": false,
               "group": null,
-              "uuid": "453bd0c5-08ec-5576-8bca-2087082a110e"
+              "uuid": "f385e8d4-aa7d-56d0-9138-c22dbab8179e"
             }
           ],
           "groups": [],
           "priority": "/api/3/picklists/9e8d41e4-8ada-4a2c-bd02-07f62c6d0a00",
           "playbookOrigin": null,
           "isEditable": true,
-          "uuid": "7379a2a9-5f03-553d-9b13-9077de11195a",
+          "uuid": "606bae94-8168-5748-91be-982cd7ecb0d5",
           "owners": [],
           "isPrivate": false
         }

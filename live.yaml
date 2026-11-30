@@ -154,7 +154,7 @@ ops:
 branches:
   - name: incident_creates_work_item
     playbook: "ADO Incident To Work Item"
-    collection: "Sample - Azure DevOps v2 - 3.0.0"
+    collection: "Sample - Azure DevOps v2 - 3.1.0"
     env: {incident_title: "Example incident ${ADO_RUN_TAG}", incident_description: "Placeholder (example.com).", work_item_type: Issue}
     expect_status: finished
     expect_step: "Mark Created"
@@ -162,7 +162,7 @@ branches:
     timeout: 300
   - name: incident_work_item_refused
     playbook: "ADO Incident To Work Item"
-    collection: "Sample - Azure DevOps v2 - 3.0.0"
+    collection: "Sample - Azure DevOps v2 - 3.1.0"
     env: {incident_title: "Example incident ${ADO_RUN_TAG}", incident_description: "Placeholder (example.com).", work_item_type: "Example Missing Type"}
     # the refused create is ignore_errors: the run records the error, and the not_created branch still runs
     expect_status: "finished with error"
@@ -171,7 +171,7 @@ branches:
     timeout: 300
   - name: pr_gate_awaiting_review
     playbook: "ADO PR Review Gate"
-    collection: "Sample - Azure DevOps v2 - 3.0.0"
+    collection: "Sample - Azure DevOps v2 - 3.1.0"
     env: {repository_id: "${seed:repository_name}", pull_request_id: "${seed:pull_request_id}"}
     expect_status: finished
     expect_step: "Request Review"
@@ -179,7 +179,7 @@ branches:
     timeout: 300
   - name: revoke_known_connection
     playbook: "ADO Revoke Service Access"
-    collection: "Sample - Azure DevOps v2 - 3.0.0"
+    collection: "Sample - Azure DevOps v2 - 3.1.0"
     env: {service_connection_id: "${seed:service_connection_id}"}
     expect_status: finished
     expect_step: "Revoke Access"
@@ -187,7 +187,7 @@ branches:
     timeout: 300
   - name: revoke_unknown_connection
     playbook: "ADO Revoke Service Access"
-    collection: "Sample - Azure DevOps v2 - 3.0.0"
+    collection: "Sample - Azure DevOps v2 - 3.1.0"
     env: {service_connection_id: "00000000-0000-0000-0000-000000000000"}
     expect_status: finished
     expect_step: "Not Found"
