@@ -22,7 +22,7 @@ ops:
     id: get_pipeline_run_missing
     params: {pipeline_id: "${seed:pipeline_id}", run_id: 999999}
     expect: error
-    expect_error: "404"
+    expect_error: {status: 400, contains: "A run with id 999999 was not found"}
   - op: run_pipeline
     params: {pipeline_id: "${seed:pipeline_id}", branch: main}
     note: "hosted agent job; ran on the lab org"
@@ -44,14 +44,14 @@ ops:
     id: get_commit_missing
     params: {repository_id: "example-missing-repo", commit_id: "0000000000000000000000000000000000000000"}
     expect: error
-    expect_error: "404"
+    expect_error: {status: 400, contains: "TF401019"}
   - op: get_file_from_repository
     params: {repository_id: "${seed:repository_name}", branch: main, path: /README.md}
   - op: get_file_from_repository
     id: get_file_missing_repo
     params: {repository_id: "example-missing-repo", branch: main, path: /README.md}
     expect: error
-    expect_error: "404"
+    expect_error: {status: 400, contains: "TF401019"}
   - op: create_new_file_in_repository
     params: {repository_id: "${seed:repository_name}", branch: "feature/second", file_path: "/docs/live-${ADO_RUN_TAG}.md", content: "Placeholder.\n", commit_message: "Add live placeholder"}
   - op: update_file_in_repository
@@ -68,7 +68,7 @@ ops:
     id: get_pull_request_missing
     params: {pull_request_id: 999999}
     expect: error
-    expect_error: "404"
+    expect_error: {status: 400, contains: "TF401180"}
   - op: update_pull_request
     params: {repository_id: "${seed:repository_name}", pull_request_id: "${seed:pull_request_id}", description: "Updated placeholder (example.com)."}
   - op: list_pull_request_reviewers
@@ -100,7 +100,7 @@ ops:
     id: get_work_item_missing
     params: {work_item_id: 999999}
     expect: error
-    expect_error: "404"
+    expect_error: {status: 400, contains: "TF401232"}
   - op: update_work_item
     params: {work_item_id: "${seed:work_item_task}", fields: '{"System.State": "Doing"}'}
   - op: query_work_items
@@ -120,12 +120,12 @@ ops:
   - op: list_audit_log
     params: {start_time: "2000-01-01T00:00:00Z", end_time: "2000-01-01T23:59:59Z", top: 50}
     expect: error
-    expect_error: "403"
+    expect_error: {status: 400, contains: "View audit log"}
   - op: update_user_access
     params: {user: "${ADO_OWNER_UPN}", access_level: express}
     requires: [ADO_OWNER_UPN]
     expect: error
-    expect_error: "403"
+    expect_error: {status: 400, contains: "permission(s) on the resource Users"}
   - op: execute_an_api_request
     params: {method: GET, endpoint: "/_apis/projects", query_params: {"$top": 1}}
   # dropdown options (hidden operations, called by the UI): the cascade parent is passed as a sibling value

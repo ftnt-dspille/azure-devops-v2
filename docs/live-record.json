@@ -44,7 +44,9 @@
       "status": "expected-error",
       "note": null,
       "ref": "op:6",
-      "id": "get_pipeline_run_missing"
+      "id": "get_pipeline_run_missing",
+      "error_match": "typed",
+      "error": "HTTP 400 APIError: GET /<token> returned HTTP 404: A run with id 999999 was not found. Connector :: azure-devops-v2V3.1.0"
     },
     {
       "op": "run_pipeline",
@@ -108,7 +110,9 @@
       "status": "expected-error",
       "note": null,
       "ref": "op:15",
-      "id": "get_commit_missing"
+      "id": "get_commit_missing",
+      "error_match": "typed",
+      "error": "HTTP 400 APIError: GET /<token> returned HTTP 404: TF401019: The Git repository with name or identifier example-missing-repo does not exist or you do not have permissions for the operation you are attempting...."
     },
     {
       "op": "get_file_from_repository",
@@ -123,7 +127,9 @@
       "status": "expected-error",
       "note": null,
       "ref": "op:17",
-      "id": "get_file_missing_repo"
+      "id": "get_file_missing_repo",
+      "error_match": "typed",
+      "error": "HTTP 400 APIError: GET /<token> returned HTTP 404: TF401019: The Git repository with name or identifier example-missing-repo does not exist or you do not have permissions for the operation you are attempting...."
     },
     {
       "op": "create_new_file_in_repository",
@@ -173,7 +179,9 @@
       "status": "expected-error",
       "note": null,
       "ref": "op:24",
-      "id": "get_pull_request_missing"
+      "id": "get_pull_request_missing",
+      "error_match": "typed",
+      "error": "HTTP 400 APIError: GET /<token> returned HTTP 404: TF401180: The requested pull request was not found. Connector :: azure-devops-v2V3.1.0"
     },
     {
       "op": "update_pull_request",
@@ -192,10 +200,9 @@
     {
       "op": "add_pull_request_reviewer",
       "version": "3.1.0",
-      "status": "needs-provisioning",
+      "status": "ok",
       "note": null,
-      "ref": "op:27",
-      "reason": "missing: ADO_OWNER_UPN"
+      "ref": "op:27"
     },
     {
       "op": "list_pull_request_commits",
@@ -267,7 +274,9 @@
       "status": "expected-error",
       "note": null,
       "ref": "op:37",
-      "id": "get_work_item_missing"
+      "id": "get_work_item_missing",
+      "error_match": "typed",
+      "error": "HTTP 400 APIError: GET /<token> returned HTTP 404: TF401232: Work item 999999 does not exist, or you do not have permissions to read it. Connector :: azure-devops-v2V3.1.0"
     },
     {
       "op": "update_work_item",
@@ -330,15 +339,18 @@
       "version": "3.1.0",
       "status": "expected-error",
       "note": null,
-      "ref": "op:46"
+      "ref": "op:46",
+      "error_match": "typed",
+      "error": "HTTP 400 APIError: GET /_apis/audit/auditlog returned HTTP 403: Access Denied: <uuid> needs the following permission(s) to perform this action: View audit log Connector :: azure-devops-v2V3.1.0"
     },
     {
       "op": "update_user_access",
       "version": "3.1.0",
-      "status": "needs-provisioning",
+      "status": "expected-error",
       "note": null,
       "ref": "op:47",
-      "reason": "missing: ADO_OWNER_UPN"
+      "error_match": "typed",
+      "error": "HTTP 400 APIError: PATCH /_apis/userentitlements/<uuid> returned HTTP 403: Access Denied: <uuid> needs the following permission(s) on the resource Users to perform this action: ReadExtended Users Connector ::..."
     },
     {
       "op": "execute_an_api_request",
