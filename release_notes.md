@@ -1,5 +1,11 @@
 # Release notes
 
+## 3.1.1
+
+Sample playbooks now cover every operation: 35 per-operation playbooks were added beside the existing use-case playbooks. Each one takes its operation's parameters as typed inputs, makes one connector call and returns a summary. The sample collection is renamed to "Sample - Azure DevOps v2 - 3.1.1".
+
+No connector code changed. Verification: offline tests and compile/validate. The new playbooks have not been run against a live box.
+
 ## 3.1.0
 
 Dropdowns for existing objects. Every parameter that names an existing object the connector can look up is a

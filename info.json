@@ -1,7 +1,7 @@
 {
   "name": "azure-devops-v2",
   "label": "Azure DevOps v2",
-  "version": "3.1.0",
+  "version": "3.1.1",
   "publisher": "Fortinet",
   "description": "Azure DevOps connector. Manages repositories, branches, files, pull requests and merges, pipelines and runs, work items and wiki pages, service connection pipeline access and user access in an Azure DevOps organization, and reads the organization audit log. Authenticates with a Microsoft Entra ID app registration (client credentials, recommended) or a personal access token. Includes an execute API request operation that calls any Azure DevOps REST endpoint of the organization with the connector credentials.",
   "cs_approved": false,

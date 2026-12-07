@@ -10,7 +10,7 @@
 # production envelope, so `fsrpb run-playbook <name> --mock` runs end to end without an organization.
 # Live runs ignore mock_result and call Azure DevOps with the connector configuration.
 
-collection: Sample - Azure DevOps v2 - 3.1.0
+collection: Sample - Azure DevOps v2 - 3.1.1
 description: >-
   Use-case playbooks for the "Azure DevOps v2" connector: turning an incident into a work item, gating on pull
   request review, and revoking a service connection's pipeline access. Clone these into your own collection
@@ -301,3 +301,1420 @@ playbooks:
         type: set_variable
         vars:
           outcome: "{{ vars.outcome | default('not_found', true) }}"
+
+  - name: "Azure DevOps v2: Add Pull Request Reviewer"
+    description: >-
+      Runs the Add Pull Request Reviewer operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, pull_request_id, reviewer, is_required. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, pull_request_id, reviewer, is_required]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Add Pull Request Reviewer"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: pull_request_id, type: string, label: "Pull Request Id"}
+          - {name: reviewer, type: string, label: "Reviewer"}
+          - {name: is_required, type: boolean, label: "Is Required"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: add_pull_request_reviewer
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          pull_request_id: "{{ vars.input.params.pull_request_id }}"
+          reviewer: "{{ vars.input.params.reviewer }}"
+          is_required: "{{ vars.input.params.is_required }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Add Pull Request Reviewer result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Create Branch"
+    description: >-
+      Runs the Create Branch operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, branch, source_branch. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, branch, source_branch]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Create Branch"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: branch, type: string, label: "Branch"}
+          - {name: source_branch, type: string, label: "Source Branch"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: create_branch
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          branch: "{{ vars.input.params.branch }}"
+          source_branch: "{{ vars.input.params.source_branch }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Create Branch result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Create Merge Commit"
+    description: >-
+      Runs the Create Merge Commit operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, parents, comment. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, parents, comment]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Create Merge Commit"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: parents, type: string, label: "Parents"}
+          - {name: comment, type: string, label: "Comment"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: create_merge_request
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          parents: "{{ vars.input.params.parents }}"
+          comment: "{{ vars.input.params.comment }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Create Merge Commit result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Create File In Repository"
+    description: >-
+      Runs the Create File In Repository operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, branch, commit_message, file_path, content. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, branch, commit_message, file_path, content]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Create File In Repository"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: branch, type: string, label: "Branch"}
+          - {name: commit_message, type: string, label: "Commit Message"}
+          - {name: file_path, type: string, label: "File Path"}
+          - {name: content, type: string, label: "Content"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: create_new_file_in_repository
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          branch: "{{ vars.input.params.branch }}"
+          commit_message: "{{ vars.input.params.commit_message }}"
+          file_path: "{{ vars.input.params.file_path }}"
+          content: "{{ vars.input.params.content }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Create File In Repository result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Create Or Update Wiki Page"
+    description: >-
+      Runs the Create Or Update Wiki Page operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, wiki_id, path, content. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, wiki_id, path, content]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Create Or Update Wiki Page"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: wiki_id, type: string, label: "Wiki Id"}
+          - {name: path, type: string, label: "Path"}
+          - {name: content, type: string, label: "Content"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: create_or_update_wiki_page
+        params:
+          project: "{{ vars.input.params.project }}"
+          wiki_id: "{{ vars.input.params.wiki_id }}"
+          path: "{{ vars.input.params.path }}"
+          content: "{{ vars.input.params.content }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Create Or Update Wiki Page result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Create Pull Request"
+    description: >-
+      Runs the Create Pull Request operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, source_branch, target_branch, title, description, reviewers, is_draft. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, source_branch, target_branch, title, description, reviewers, is_draft]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Create Pull Request"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: source_branch, type: string, label: "Source Branch"}
+          - {name: target_branch, type: string, label: "Target Branch"}
+          - {name: title, type: string, label: "Title"}
+          - {name: description, type: string, label: "Description"}
+          - {name: reviewers, type: string, label: "Reviewers"}
+          - {name: is_draft, type: boolean, label: "Is Draft"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: create_pull_request
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          source_branch: "{{ vars.input.params.source_branch }}"
+          target_branch: "{{ vars.input.params.target_branch }}"
+          title: "{{ vars.input.params.title }}"
+          description: "{{ vars.input.params.description }}"
+          reviewers: "{{ vars.input.params.reviewers }}"
+          is_draft: "{{ vars.input.params.is_draft }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Create Pull Request result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Create Repository"
+    description: >-
+      Runs the Create Repository operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, name. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, name]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Create Repository"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: name, type: string, label: "Name"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: create_repository
+        params:
+          project: "{{ vars.input.params.project }}"
+          name: "{{ vars.input.params.name }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Create Repository result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Delete Branch"
+    description: >-
+      Runs the Delete Branch operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, branch. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, branch]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Delete Branch"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: branch, type: string, label: "Branch"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: delete_branch
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          branch: "{{ vars.input.params.branch }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Delete Branch result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Delete File In Repository"
+    description: >-
+      Runs the Delete File In Repository operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, branch, commit_message, file_path. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, branch, commit_message, file_path]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Delete File In Repository"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: branch, type: string, label: "Branch"}
+          - {name: commit_message, type: string, label: "Commit Message"}
+          - {name: file_path, type: string, label: "File Path"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: delete_existing_file_in_repository
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          branch: "{{ vars.input.params.branch }}"
+          commit_message: "{{ vars.input.params.commit_message }}"
+          file_path: "{{ vars.input.params.file_path }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Delete File In Repository result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Execute API Request"
+    description: >-
+      Runs the Execute API Request operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: method, endpoint, query_params, payload, content_type. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [method, endpoint, query_params, payload, content_type]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Execute API Request"
+        inputVariables:
+          - {name: method, type: string, label: "Method"}
+          - {name: endpoint, type: string, label: "Endpoint"}
+          - {name: query_params, type: string, label: "Query Params"}
+          - {name: payload, type: string, label: "Payload"}
+          - {name: content_type, type: string, label: "Content Type"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: execute_an_api_request
+        params:
+          method: "{{ vars.input.params.method }}"
+          endpoint: "{{ vars.input.params.endpoint }}"
+          query_params: "{{ vars.input.params.query_params }}"
+          payload: "{{ vars.input.params.payload }}"
+          content_type: "{{ vars.input.params.content_type }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Execute API Request result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Get Commit"
+    description: >-
+      Runs the Get Commit operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, commit_id. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, commit_id]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Get Commit"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: commit_id, type: string, label: "Commit Id"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: get_commit
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          commit_id: "{{ vars.input.params.commit_id }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Get Commit result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Get File From Repository"
+    description: >-
+      Runs the Get File From Repository operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, branch, path. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, branch, path]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Get File From Repository"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: branch, type: string, label: "Branch"}
+          - {name: path, type: string, label: "Path"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: get_file_from_repository
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          branch: "{{ vars.input.params.branch }}"
+          path: "{{ vars.input.params.path }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Get File From Repository result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Get Pipeline Run"
+    description: >-
+      Runs the Get Pipeline Run operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, pipeline_id, run_id. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, pipeline_id, run_id]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Get Pipeline Run"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: pipeline_id, type: string, label: "Pipeline Id"}
+          - {name: run_id, type: string, label: "Run Id"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: get_pipeline_run
+        params:
+          project: "{{ vars.input.params.project }}"
+          pipeline_id: "{{ vars.input.params.pipeline_id }}"
+          run_id: "{{ vars.input.params.run_id }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Get Pipeline Run result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Get Pull Request"
+    description: >-
+      Runs the Get Pull Request operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, pull_request_id. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, pull_request_id]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Get Pull Request"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: pull_request_id, type: string, label: "Pull Request Id"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: get_pull_requests_by_id
+        params:
+          project: "{{ vars.input.params.project }}"
+          pull_request_id: "{{ vars.input.params.pull_request_id }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Get Pull Request result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Get Wiki Page"
+    description: >-
+      Runs the Get Wiki Page operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, wiki_id, path. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, wiki_id, path]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Get Wiki Page"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: wiki_id, type: string, label: "Wiki Id"}
+          - {name: path, type: string, label: "Path"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: get_wiki_page
+        params:
+          project: "{{ vars.input.params.project }}"
+          wiki_id: "{{ vars.input.params.wiki_id }}"
+          path: "{{ vars.input.params.path }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Get Wiki Page result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: List Audit Log"
+    description: >-
+      Runs the List Audit Log operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: start_time, end_time, top, action_ids. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [start_time, end_time, top, action_ids]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: List Audit Log"
+        inputVariables:
+          - {name: start_time, type: string, label: "Start Time"}
+          - {name: end_time, type: string, label: "End Time"}
+          - {name: top, type: integer, label: "Top"}
+          - {name: action_ids, type: string, label: "Action Ids"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: list_audit_log
+        params:
+          start_time: "{{ vars.input.params.start_time }}"
+          end_time: "{{ vars.input.params.end_time }}"
+          top: "{{ vars.input.params.top }}"
+          action_ids: "{{ vars.input.params.action_ids }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "List Audit Log result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: List Branches"
+    description: >-
+      Runs the List Branches operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, filter_contains, top. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, filter_contains, top]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: List Branches"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: filter_contains, type: string, label: "Filter Contains"}
+          - {name: top, type: integer, label: "Top"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: list_branches
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          filter_contains: "{{ vars.input.params.filter_contains }}"
+          top: "{{ vars.input.params.top }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "List Branches result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: List Commits"
+    description: >-
+      Runs the List Commits operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, branch, top. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, branch, top]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: List Commits"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: branch, type: string, label: "Branch"}
+          - {name: top, type: integer, label: "Top"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: list_commits
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          branch: "{{ vars.input.params.branch }}"
+          top: "{{ vars.input.params.top }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "List Commits result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: List Pipeline Runs"
+    description: >-
+      Runs the List Pipeline Runs operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, pipeline_id, top. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, pipeline_id, top]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: List Pipeline Runs"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: pipeline_id, type: string, label: "Pipeline Id"}
+          - {name: top, type: integer, label: "Top"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: list_pipeline_runs
+        params:
+          project: "{{ vars.input.params.project }}"
+          pipeline_id: "{{ vars.input.params.pipeline_id }}"
+          top: "{{ vars.input.params.top }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "List Pipeline Runs result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: List Pipelines"
+    description: >-
+      Runs the List Pipelines operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, top. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, top]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: List Pipelines"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: top, type: integer, label: "Top"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: list_pipelines
+        params:
+          project: "{{ vars.input.params.project }}"
+          top: "{{ vars.input.params.top }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "List Pipelines result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: List Projects"
+    description: >-
+      Runs the List Projects operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: top, state_filter. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [top, state_filter]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: List Projects"
+        inputVariables:
+          - {name: top, type: integer, label: "Top"}
+          - {name: state_filter, type: string, label: "State Filter"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: list_projects
+        params:
+          top: "{{ vars.input.params.top }}"
+          state_filter: "{{ vars.input.params.state_filter }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "List Projects result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: List Pull Request Comments"
+    description: >-
+      Runs the List Pull Request Comments operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, pull_request_id, thread_id. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, pull_request_id, thread_id]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: List Pull Request Comments"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: pull_request_id, type: string, label: "Pull Request Id"}
+          - {name: thread_id, type: integer, label: "Thread Id"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: list_pull_request_comment
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          pull_request_id: "{{ vars.input.params.pull_request_id }}"
+          thread_id: "{{ vars.input.params.thread_id }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "List Pull Request Comments result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: List Pull Request Commits"
+    description: >-
+      Runs the List Pull Request Commits operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, pull_request_id. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, pull_request_id]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: List Pull Request Commits"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: pull_request_id, type: string, label: "Pull Request Id"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: list_pull_request_commits
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          pull_request_id: "{{ vars.input.params.pull_request_id }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "List Pull Request Commits result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: List Pull Requests"
+    description: >-
+      Runs the List Pull Requests operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, status, top. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, status, top]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: List Pull Requests"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: status, type: string, label: "Status"}
+          - {name: top, type: integer, label: "Top"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: list_pull_requests
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          status: "{{ vars.input.params.status }}"
+          top: "{{ vars.input.params.top }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "List Pull Requests result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: List Repositories"
+    description: >-
+      Runs the List Repositories operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: List Repositories"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: list_repositories
+        params:
+          project: "{{ vars.input.params.project }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "List Repositories result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: List Users"
+    description: >-
+      Runs the List Users operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: top. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [top]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: List Users"
+        inputVariables:
+          - {name: top, type: integer, label: "Top"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: list_users
+        params:
+          top: "{{ vars.input.params.top }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "List Users result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: List Work Item Comments"
+    description: >-
+      Runs the List Work Item Comments operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, work_item_id, top. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, work_item_id, top]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: List Work Item Comments"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: work_item_id, type: string, label: "Work Item Id"}
+          - {name: top, type: integer, label: "Top"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: list_work_item_comments
+        params:
+          project: "{{ vars.input.params.project }}"
+          work_item_id: "{{ vars.input.params.work_item_id }}"
+          top: "{{ vars.input.params.top }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "List Work Item Comments result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Push Files To Repository"
+    description: >-
+      Runs the Push Files To Repository operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, branch, commit_message, files. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, branch, commit_message, files]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Push Files To Repository"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: branch, type: string, label: "Branch"}
+          - {name: commit_message, type: string, label: "Commit Message"}
+          - {name: files, type: string, label: "Files"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: push_repository
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          branch: "{{ vars.input.params.branch }}"
+          commit_message: "{{ vars.input.params.commit_message }}"
+          files: "{{ vars.input.params.files }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Push Files To Repository result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Query Work Items"
+    description: >-
+      Runs the Query Work Items operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, wiql, top. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, wiql, top]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Query Work Items"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: wiql, type: string, label: "Wiql"}
+          - {name: top, type: integer, label: "Top"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: query_work_items
+        params:
+          project: "{{ vars.input.params.project }}"
+          wiql: "{{ vars.input.params.wiql }}"
+          top: "{{ vars.input.params.top }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Query Work Items result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Run Pipeline"
+    description: >-
+      Runs the Run Pipeline operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, pipeline_id, branch, variables. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, pipeline_id, branch, variables]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Run Pipeline"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: pipeline_id, type: string, label: "Pipeline Id"}
+          - {name: branch, type: string, label: "Branch"}
+          - {name: variables, type: string, label: "Variables"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: run_pipeline
+        params:
+          project: "{{ vars.input.params.project }}"
+          pipeline_id: "{{ vars.input.params.pipeline_id }}"
+          branch: "{{ vars.input.params.branch }}"
+          variables: "{{ vars.input.params.variables }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Run Pipeline result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Update File In Repository"
+    description: >-
+      Runs the Update File In Repository operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, branch, commit_message, file_path, content, operation. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, branch, commit_message, file_path, content, operation]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Update File In Repository"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: branch, type: string, label: "Branch"}
+          - {name: commit_message, type: string, label: "Commit Message"}
+          - {name: file_path, type: string, label: "File Path"}
+          - {name: content, type: string, label: "Content"}
+          - {name: operation, type: string, label: "Operation"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: update_file_in_repository
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          branch: "{{ vars.input.params.branch }}"
+          commit_message: "{{ vars.input.params.commit_message }}"
+          file_path: "{{ vars.input.params.file_path }}"
+          content: "{{ vars.input.params.content }}"
+          operation: "{{ vars.input.params.operation }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Update File In Repository result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Update Pull Request"
+    description: >-
+      Runs the Update Pull Request operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, pull_request_id, title, description, status, is_draft. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, pull_request_id, title, description, status, is_draft]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Update Pull Request"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: pull_request_id, type: string, label: "Pull Request Id"}
+          - {name: title, type: string, label: "Title"}
+          - {name: description, type: string, label: "Description"}
+          - {name: status, type: string, label: "Status"}
+          - {name: is_draft, type: boolean, label: "Is Draft"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: update_pull_request
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          pull_request_id: "{{ vars.input.params.pull_request_id }}"
+          title: "{{ vars.input.params.title }}"
+          description: "{{ vars.input.params.description }}"
+          status: "{{ vars.input.params.status }}"
+          is_draft: "{{ vars.input.params.is_draft }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Update Pull Request result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Update Repository"
+    description: >-
+      Runs the Update Repository operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, repository_id, name, is_disabled. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, repository_id, name, is_disabled]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Update Repository"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: repository_id, type: string, label: "Repository Id"}
+          - {name: name, type: string, label: "Name"}
+          - {name: is_disabled, type: boolean, label: "Is Disabled"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: update_repository
+        params:
+          project: "{{ vars.input.params.project }}"
+          repository_id: "{{ vars.input.params.repository_id }}"
+          name: "{{ vars.input.params.name }}"
+          is_disabled: "{{ vars.input.params.is_disabled }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Update Repository result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Update User Access"
+    description: >-
+      Runs the Update User Access operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: user, access_level. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [user, access_level]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Update User Access"
+        inputVariables:
+          - {name: user, type: string, label: "User"}
+          - {name: access_level, type: string, label: "Access Level"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: update_user_access
+        params:
+          user: "{{ vars.input.params.user }}"
+          access_level: "{{ vars.input.params.access_level }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Update User Access result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
+
+  - name: "Azure DevOps v2: Update Work Item"
+    description: >-
+      Runs the Update Work Item operation of the Azure DevOps v2 connector and returns a readable
+      summary. Inputs: project, work_item_id, fields. Blank optional inputs are sent as empty
+      values, so fill in only what the operation needs.
+    is_active: true
+    parameters: [project, work_item_id, fields]
+    steps:
+
+      - name: Start
+        type: start
+        module: incidents
+        requires_record: false
+        button_label: "Azure DevOps v2: Update Work Item"
+        inputVariables:
+          - {name: project, type: string, label: "Project"}
+          - {name: work_item_id, type: string, label: "Work Item Id"}
+          - {name: fields, type: string, label: "Fields"}
+        next: Run Operation
+
+      - name: Run Operation
+        type: connector
+        connector: azure-devops-v2
+        operation: update_work_item
+        params:
+          project: "{{ vars.input.params.project }}"
+          work_item_id: "{{ vars.input.params.work_item_id }}"
+          fields: "{{ vars.input.params.fields }}"
+        next: Summarise
+
+      - name: Summarise
+        type: set_variable
+        vars:
+          summary: "Update Work Item result: {{ (vars.steps.Run_Operation.data or vars.steps.Run_Operation) | tojson | truncate(600) }}"
+        next: End
+
+      - name: End
+        type: end
