@@ -87,3 +87,10 @@ def test_status_class_bodies_and_synthetic_reasons():
 
 def test_not_live_list_has_reasons():
     assert all(reason.strip() for reason in NOT_LIVE_SUCCESS.values())
+
+
+def test_every_operation_declares_an_output_schema():
+    # info.json's output_schema comes from each operation's recorded success result (tools/build_info.py); an empty one
+    # leaves the operation without a documented output for the playbook builder.
+    empty = [o["operation"] for o in INFO["operations"] if not o.get("output_schema")]
+    assert not empty, "empty output_schema (regenerate info.json, and check the success fixture): " + ", ".join(empty)

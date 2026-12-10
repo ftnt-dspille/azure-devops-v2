@@ -154,7 +154,22 @@
       "description": "Adds a reviewer to a pull request.",
       "category": "remediation",
       "annotation": "add_pull_request_reviewer",
-      "output_schema": {},
+      "output_schema": {
+        "_links": {
+          "avatar": {
+            "href": ""
+          }
+        },
+        "displayName": "",
+        "hasDeclined": false,
+        "id": "",
+        "imageUrl": "",
+        "isFlagged": false,
+        "reviewerUrl": "",
+        "uniqueName": "",
+        "url": "",
+        "vote": 0
+      },
       "enabled": true,
       "parameters": [
         {
@@ -222,7 +237,43 @@
       "description": "Adds a comment to a work item.",
       "category": "ticketing",
       "annotation": "add_work_item_comment",
-      "output_schema": {},
+      "output_schema": {
+        "createdBy": {
+          "_links": {
+            "avatar": {
+              "href": ""
+            }
+          },
+          "descriptor": "",
+          "displayName": "",
+          "id": "",
+          "imageUrl": "",
+          "uniqueName": "",
+          "url": ""
+        },
+        "createdDate": "",
+        "format": "",
+        "id": 0,
+        "modifiedBy": {
+          "_links": {
+            "avatar": {
+              "href": ""
+            }
+          },
+          "descriptor": "",
+          "displayName": "",
+          "id": "",
+          "imageUrl": "",
+          "uniqueName": "",
+          "url": ""
+        },
+        "modifiedDate": "",
+        "renderedText": "",
+        "text": "",
+        "url": "",
+        "version": 0,
+        "workItemId": 0
+      },
       "enabled": true,
       "parameters": [
         {
@@ -266,7 +317,20 @@
       "description": "Creates a branch from an existing branch.",
       "category": "remediation",
       "annotation": "create_branch",
-      "output_schema": {},
+      "output_schema": {
+        "count": 0,
+        "value": [
+          {
+            "isLocked": false,
+            "name": "",
+            "newObjectId": "",
+            "oldObjectId": "",
+            "repositoryId": "",
+            "success": false,
+            "updateStatus": ""
+          }
+        ]
+      },
       "enabled": true,
       "parameters": [
         {
@@ -323,7 +387,15 @@
       "description": "Creates a merge commit of two or more parent commits.",
       "category": "remediation",
       "annotation": "create_merge_request",
-      "output_schema": {},
+      "output_schema": {
+        "comment": "",
+        "detailedStatus": {},
+        "mergeOperationId": 0,
+        "parents": [
+          ""
+        ],
+        "status": ""
+      },
       "enabled": true,
       "parameters": [
         {
@@ -378,7 +450,88 @@
       "description": "Commits a new file to a branch.",
       "category": "remediation",
       "annotation": "create_new_file_in_repository",
-      "output_schema": {},
+      "output_schema": {
+        "_links": {
+          "commits": {
+            "href": ""
+          },
+          "pusher": {
+            "href": ""
+          },
+          "refs": {
+            "href": ""
+          },
+          "repository": {
+            "href": ""
+          },
+          "self": {
+            "href": ""
+          }
+        },
+        "commits": [
+          {
+            "author": {
+              "date": "",
+              "name": ""
+            },
+            "comment": "",
+            "commitId": "",
+            "committer": {
+              "date": "",
+              "name": ""
+            },
+            "parents": [
+              ""
+            ],
+            "treeId": "",
+            "url": ""
+          }
+        ],
+        "date": "",
+        "pushId": 0,
+        "pushedBy": {
+          "_links": {
+            "avatar": {
+              "href": ""
+            }
+          },
+          "descriptor": "",
+          "displayName": "",
+          "id": "",
+          "imageUrl": "",
+          "uniqueName": "",
+          "url": ""
+        },
+        "refUpdates": [
+          {
+            "name": "",
+            "newObjectId": "",
+            "oldObjectId": "",
+            "repositoryId": ""
+          }
+        ],
+        "repository": {
+          "id": "",
+          "isDisabled": false,
+          "isInMaintenance": false,
+          "name": "",
+          "project": {
+            "id": "",
+            "lastUpdateTime": "",
+            "name": "",
+            "revision": 0,
+            "state": "",
+            "url": "",
+            "visibility": ""
+          },
+          "remoteUrl": "",
+          "size": 0,
+          "sshUrl": "",
+          "url": "",
+          "webUrl": ""
+        },
+        "url": ""
+      },
       "enabled": true,
       "parameters": [
         {
@@ -455,7 +608,16 @@
       "description": "Creates or replaces a wiki page.",
       "category": "remediation",
       "annotation": "create_or_update_wiki_page",
-      "output_schema": {},
+      "output_schema": {
+        "content": "",
+        "gitItemPath": "",
+        "id": 0,
+        "order": 0,
+        "path": "",
+        "remoteUrl": "",
+        "subPages": [],
+        "url": ""
+      },
       "enabled": true,
       "parameters": [
         {
@@ -509,7 +671,114 @@
       "description": "Opens a pull request, optionally with reviewers.",
       "category": "remediation",
       "annotation": "create_pull_request",
-      "output_schema": {},
+      "output_schema": {
+        "_links": {
+          "createdBy": {
+            "href": ""
+          },
+          "iterations": {
+            "href": ""
+          },
+          "repository": {
+            "href": ""
+          },
+          "self": {
+            "href": ""
+          },
+          "sourceBranch": {
+            "href": ""
+          },
+          "sourceCommit": {
+            "href": ""
+          },
+          "statuses": {
+            "href": ""
+          },
+          "targetBranch": {
+            "href": ""
+          },
+          "targetCommit": {
+            "href": ""
+          },
+          "workItems": {
+            "href": ""
+          }
+        },
+        "artifactId": "",
+        "codeReviewId": 0,
+        "createdBy": {
+          "_links": {
+            "avatar": {
+              "href": ""
+            }
+          },
+          "descriptor": "",
+          "displayName": "",
+          "id": "",
+          "imageUrl": "",
+          "uniqueName": "",
+          "url": ""
+        },
+        "creationDate": "",
+        "description": "",
+        "isDraft": false,
+        "labels": [],
+        "lastMergeSourceCommit": {
+          "commitId": "",
+          "url": ""
+        },
+        "lastMergeTargetCommit": {
+          "commitId": "",
+          "url": ""
+        },
+        "mergeId": "",
+        "mergeStatus": "",
+        "pullRequestId": 0,
+        "repository": {
+          "id": "",
+          "isDisabled": false,
+          "isInMaintenance": false,
+          "name": "",
+          "project": {
+            "id": "",
+            "lastUpdateTime": "",
+            "name": "",
+            "revision": 0,
+            "state": "",
+            "url": "",
+            "visibility": ""
+          },
+          "remoteUrl": "",
+          "size": 0,
+          "sshUrl": "",
+          "url": "",
+          "webUrl": ""
+        },
+        "reviewers": [
+          {
+            "_links": {
+              "avatar": {
+                "href": ""
+              }
+            },
+            "displayName": "",
+            "hasDeclined": false,
+            "id": "",
+            "imageUrl": "",
+            "isFlagged": false,
+            "reviewerUrl": "",
+            "uniqueName": "",
+            "url": "",
+            "vote": 0
+          }
+        ],
+        "sourceRefName": "",
+        "status": "",
+        "supportsIterations": false,
+        "targetRefName": "",
+        "title": "",
+        "url": ""
+      },
       "enabled": true,
       "parameters": [
         {
@@ -610,7 +879,63 @@
       "description": "Starts a comment thread on a pull request, or replies in a thread.",
       "category": "ticketing",
       "annotation": "create_pull_request_comment",
-      "output_schema": {},
+      "output_schema": {
+        "_links": {
+          "repository": {
+            "href": ""
+          },
+          "self": {
+            "href": ""
+          }
+        },
+        "comments": [
+          {
+            "_links": {
+              "pullRequests": {
+                "href": ""
+              },
+              "repository": {
+                "href": ""
+              },
+              "self": {
+                "href": ""
+              },
+              "threads": {
+                "href": ""
+              }
+            },
+            "author": {
+              "_links": {
+                "avatar": {
+                  "href": ""
+                }
+              },
+              "descriptor": "",
+              "displayName": "",
+              "id": "",
+              "imageUrl": "",
+              "uniqueName": "",
+              "url": ""
+            },
+            "commentType": "",
+            "content": "",
+            "id": 0,
+            "lastContentUpdatedDate": "",
+            "lastUpdatedDate": "",
+            "parentCommentId": 0,
+            "publishedDate": ""
+          }
+        ],
+        "id": 0,
+        "identities": null,
+        "isDeleted": false,
+        "lastUpdatedDate": "",
+        "properties": null,
+        "publishedDate": "",
+        "pullRequestThreadContext": null,
+        "status": "",
+        "threadContext": null
+      },
       "enabled": true,
       "parameters": [
         {
@@ -686,7 +1011,26 @@
       "description": "Creates an empty Git repository in a project.",
       "category": "remediation",
       "annotation": "create_repository",
-      "output_schema": {},
+      "output_schema": {
+        "id": "",
+        "isDisabled": false,
+        "isInMaintenance": false,
+        "name": "",
+        "project": {
+          "id": "",
+          "lastUpdateTime": "",
+          "name": "",
+          "revision": 0,
+          "state": "",
+          "url": "",
+          "visibility": ""
+        },
+        "remoteUrl": "",
+        "size": 0,
+        "sshUrl": "",
+        "url": "",
+        "webUrl": ""
+      },
       "enabled": true,
       "parameters": [
         {
@@ -718,7 +1062,78 @@
       "description": "Creates a work item (Issue, Task or Epic as the process allows), for example from a FortiSOAR incident.",
       "category": "ticketing",
       "annotation": "create_work_item",
-      "output_schema": {},
+      "output_schema": {
+        "_links": {
+          "fields": {
+            "href": ""
+          },
+          "html": {
+            "href": ""
+          },
+          "self": {
+            "href": ""
+          },
+          "workItemComments": {
+            "href": ""
+          },
+          "workItemRevisions": {
+            "href": ""
+          },
+          "workItemType": {
+            "href": ""
+          },
+          "workItemUpdates": {
+            "href": ""
+          }
+        },
+        "fields": {
+          "Microsoft.VSTS.Common.Priority": 0,
+          "Microsoft.VSTS.Common.StateChangeDate": "",
+          "System.AreaPath": "",
+          "System.ChangedBy": {
+            "_links": {
+              "avatar": {
+                "href": ""
+              }
+            },
+            "descriptor": "",
+            "displayName": "",
+            "id": "",
+            "imageUrl": "",
+            "uniqueName": "",
+            "url": ""
+          },
+          "System.ChangedDate": "",
+          "System.CommentCount": 0,
+          "System.CreatedBy": {
+            "_links": {
+              "avatar": {
+                "href": ""
+              }
+            },
+            "descriptor": "",
+            "displayName": "",
+            "id": "",
+            "imageUrl": "",
+            "uniqueName": "",
+            "url": ""
+          },
+          "System.CreatedDate": "",
+          "System.Description": "",
+          "System.IterationPath": "",
+          "System.Reason": "",
+          "System.State": "",
+          "System.TeamProject": "",
+          "System.Title": "",
+          "System.WorkItemType": ""
+        },
+        "id": 0,
+        "multilineFieldsFormat": {
+          "System.Description": ""
+        },
+        "rev": 0,
+        "url": ""
+      },
       "enabled": true,
       "parameters": [
         {
@@ -782,7 +1197,20 @@
       "description": "Deletes a branch.",
       "category": "remediation",
       "annotation": "delete_branch",
-      "output_schema": {},
+      "output_schema": {
+        "count": 0,
+        "value": [
+          {
+            "isLocked": false,
+            "name": "",
+            "newObjectId": "",
+            "oldObjectId": "",
+            "repositoryId": "",
+            "success": false,
+            "updateStatus": ""
+          }
+        ]
+      },
       "enabled": true,
       "parameters": [
         {
@@ -828,7 +1256,88 @@
       "description": "Commits the deletion of a file.",
       "category": "remediation",
       "annotation": "delete_existing_file_in_repository",
-      "output_schema": {},
+      "output_schema": {
+        "_links": {
+          "commits": {
+            "href": ""
+          },
+          "pusher": {
+            "href": ""
+          },
+          "refs": {
+            "href": ""
+          },
+          "repository": {
+            "href": ""
+          },
+          "self": {
+            "href": ""
+          }
+        },
+        "commits": [
+          {
+            "author": {
+              "date": "",
+              "name": ""
+            },
+            "comment": "",
+            "commitId": "",
+            "committer": {
+              "date": "",
+              "name": ""
+            },
+            "parents": [
+              ""
+            ],
+            "treeId": "",
+            "url": ""
+          }
+        ],
+        "date": "",
+        "pushId": 0,
+        "pushedBy": {
+          "_links": {
+            "avatar": {
+              "href": ""
+            }
+          },
+          "descriptor": "",
+          "displayName": "",
+          "id": "",
+          "imageUrl": "",
+          "uniqueName": "",
+          "url": ""
+        },
+        "refUpdates": [
+          {
+            "name": "",
+            "newObjectId": "",
+            "oldObjectId": "",
+            "repositoryId": ""
+          }
+        ],
+        "repository": {
+          "id": "",
+          "isDisabled": false,
+          "isInMaintenance": false,
+          "name": "",
+          "project": {
+            "id": "",
+            "lastUpdateTime": "",
+            "name": "",
+            "revision": 0,
+            "state": "",
+            "url": "",
+            "visibility": ""
+          },
+          "remoteUrl": "",
+          "size": 0,
+          "sshUrl": "",
+          "url": "",
+          "webUrl": ""
+        },
+        "url": ""
+      },
       "enabled": true,
       "parameters": [
         {
@@ -894,7 +1403,20 @@
       "description": "Calls any Azure DevOps REST endpoint of the organization with the connector credentials.",
       "category": "generic",
       "annotation": "execute_an_api_request",
-      "output_schema": {},
+      "output_schema": {
+        "count": 0,
+        "value": [
+          {
+            "id": "",
+            "lastUpdateTime": "",
+            "name": "",
+            "revision": 0,
+            "state": "",
+            "url": "",
+            "visibility": ""
+          }
+        ]
+      },
       "enabled": true,
       "parameters": [
         {
@@ -962,7 +1484,57 @@
       "description": "Returns one commit by SHA.",
       "category": "investigation",
       "annotation": "get_commit",
-      "output_schema": {},
+      "output_schema": {
+        "_links": {
+          "changes": {
+            "href": ""
+          },
+          "repository": {
+            "href": ""
+          },
+          "self": {
+            "href": ""
+          },
+          "web": {
+            "href": ""
+          }
+        },
+        "author": {
+          "date": "",
+          "email": "",
+          "imageUrl": "",
+          "name": ""
+        },
+        "comment": "",
+        "commitId": "",
+        "committer": {
+          "date": "",
+          "email": "",
+          "imageUrl": "",
+          "name": ""
+        },
+        "parents": [],
+        "push": {
+          "date": "",
+          "pushId": 0,
+          "pushedBy": {
+            "_links": {
+              "avatar": {
+                "href": ""
+              }
+            },
+            "descriptor": "",
+            "displayName": "",
+            "id": "",
+            "imageUrl": "",
+            "uniqueName": "",
+            "url": ""
+          }
+        },
+        "remoteUrl": "",
+        "treeId": "",
+        "url": ""
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1006,7 +1578,25 @@
       "description": "Reads a file from a branch.",
       "category": "investigation",
       "annotation": "get_file_from_repository",
-      "output_schema": {},
+      "output_schema": {
+        "_links": {
+          "blob": {
+            "href": ""
+          },
+          "repository": {
+            "href": ""
+          },
+          "self": {
+            "href": ""
+          }
+        },
+        "commitId": "",
+        "content": "",
+        "gitObjectType": "",
+        "objectId": "",
+        "path": "",
+        "url": ""
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1063,7 +1653,59 @@
       "description": "Returns one pipeline run with its state and result.",
       "category": "investigation",
       "annotation": "get_pipeline_run",
-      "output_schema": {},
+      "output_schema": {
+        "_links": {
+          "pipeline": {
+            "href": ""
+          },
+          "pipeline.web": {
+            "href": ""
+          },
+          "self": {
+            "href": ""
+          },
+          "web": {
+            "href": ""
+          }
+        },
+        "createdDate": "",
+        "finishedDate": "",
+        "id": 0,
+        "name": "",
+        "pipeline": {
+          "folder": "",
+          "id": 0,
+          "name": "",
+          "revision": 0,
+          "url": ""
+        },
+        "resources": {
+          "repositories": {
+            "self": {
+              "refName": "",
+              "repository": {
+                "fullName": "",
+                "id": "",
+                "type": ""
+              },
+              "version": ""
+            }
+          }
+        },
+        "result": "",
+        "state": "",
+        "tags": [],
+        "templateParameters": {},
+        "url": "",
+        "yamlDetails": {
+          "expandedYamlUrl": "",
+          "rootYamlFile": {
+            "ref": "",
+            "repoAlias": "",
+            "yamlFile": ""
+          }
+        }
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1109,7 +1751,96 @@
       "description": "Returns one pull request by ID.",
       "category": "investigation",
       "annotation": "get_pull_requests_by_id",
-      "output_schema": {},
+      "output_schema": {
+        "artifactId": "",
+        "codeReviewId": 0,
+        "createdBy": {
+          "_links": {
+            "avatar": {
+              "href": ""
+            }
+          },
+          "descriptor": "",
+          "displayName": "",
+          "id": "",
+          "imageUrl": "",
+          "uniqueName": "",
+          "url": ""
+        },
+        "creationDate": "",
+        "description": "",
+        "isDraft": false,
+        "lastMergeCommit": {
+          "author": {
+            "date": "",
+            "email": "",
+            "name": ""
+          },
+          "comment": "",
+          "commitId": "",
+          "committer": {
+            "date": "",
+            "email": "",
+            "name": ""
+          },
+          "url": ""
+        },
+        "lastMergeSourceCommit": {
+          "commitId": "",
+          "url": ""
+        },
+        "lastMergeTargetCommit": {
+          "commitId": "",
+          "url": ""
+        },
+        "mergeId": "",
+        "mergeStatus": "",
+        "pullRequestId": 0,
+        "repository": {
+          "id": "",
+          "isDisabled": false,
+          "isInMaintenance": false,
+          "name": "",
+          "project": {
+            "id": "",
+            "lastUpdateTime": "",
+            "name": "",
+            "revision": 0,
+            "state": "",
+            "url": "",
+            "visibility": ""
+          },
+          "remoteUrl": "",
+          "size": 0,
+          "sshUrl": "",
+          "url": "",
+          "webUrl": ""
+        },
+        "reviewers": [
+          {
+            "_links": {
+              "avatar": {
+                "href": ""
+              }
+            },
+            "displayName": "",
+            "hasDeclined": false,
+            "id": "",
+            "imageUrl": "",
+            "isFlagged": false,
+            "reviewerUrl": "",
+            "uniqueName": "",
+            "url": "",
+            "vote": 0
+          }
+        ],
+        "sourceRefName": "",
+        "status": "",
+        "supportsIterations": false,
+        "targetRefName": "",
+        "title": "",
+        "url": ""
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1143,7 +1874,16 @@
       "description": "Reads a wiki page with its content.",
       "category": "investigation",
       "annotation": "get_wiki_page",
-      "output_schema": {},
+      "output_schema": {
+        "content": "",
+        "gitItemPath": "",
+        "id": 0,
+        "order": 0,
+        "path": "",
+        "remoteUrl": "",
+        "subPages": [],
+        "url": ""
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1188,7 +1928,85 @@
       "description": "Returns one work item with its fields.",
       "category": "ticketing",
       "annotation": "get_work_item",
-      "output_schema": {},
+      "output_schema": {
+        "_links": {
+          "fields": {
+            "href": ""
+          },
+          "html": {
+            "href": ""
+          },
+          "self": {
+            "href": ""
+          },
+          "workItemComments": {
+            "href": ""
+          },
+          "workItemRevisions": {
+            "href": ""
+          },
+          "workItemType": {
+            "href": ""
+          },
+          "workItemUpdates": {
+            "href": ""
+          }
+        },
+        "commentVersionRef": {
+          "commentId": 0,
+          "url": "",
+          "version": 0
+        },
+        "fields": {
+          "Microsoft.VSTS.Common.Priority": 0,
+          "Microsoft.VSTS.Common.StateChangeDate": "",
+          "System.AreaPath": "",
+          "System.ChangedBy": {
+            "_links": {
+              "avatar": {
+                "href": ""
+              }
+            },
+            "descriptor": "",
+            "displayName": "",
+            "id": "",
+            "imageUrl": "",
+            "uniqueName": "",
+            "url": ""
+          },
+          "System.ChangedDate": "",
+          "System.CommentCount": 0,
+          "System.CreatedBy": {
+            "_links": {
+              "avatar": {
+                "href": ""
+              }
+            },
+            "descriptor": "",
+            "displayName": "",
+            "id": "",
+            "imageUrl": "",
+            "uniqueName": "",
+            "url": ""
+          },
+          "System.CreatedDate": "",
+          "System.Description": "",
+          "System.History": "",
+          "System.IterationPath": "",
+          "System.Reason": "",
+          "System.State": "",
+          "System.TeamProject": "",
+          "System.Title": "",
+          "System.WorkItemType": ""
+        },
+        "id": 0,
+        "multilineFieldsFormat": {
+          "System.Description": "",
+          "System.History": ""
+        },
+        "rev": 0,
+        "url": ""
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1222,7 +2040,10 @@
       "description": "Lists organization audit entries in a time window (repo, pipeline and permission changes).",
       "category": "investigation",
       "annotation": "list_audit_log",
-      "output_schema": {},
+      "output_schema": {
+        "continuationToken": null,
+        "decoratedAuditLogEntries": []
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1274,7 +2095,9 @@
       "description": "Lists the branches of the repository (or of a pipeline repository) for the Branch dropdown.",
       "category": "investigation",
       "annotation": "list_branch_options",
-      "output_schema": {},
+      "output_schema": [
+        ""
+      ],
       "enabled": true,
       "parameters": [
         {
@@ -1316,7 +2139,29 @@
       "description": "Lists the branches of a repository.",
       "category": "investigation",
       "annotation": "list_branches",
-      "output_schema": {},
+      "output_schema": {
+        "count": 0,
+        "value": [
+          {
+            "creator": {
+              "_links": {
+                "avatar": {
+                  "href": ""
+                }
+              },
+              "descriptor": "",
+              "displayName": "",
+              "id": "",
+              "imageUrl": "",
+              "uniqueName": "",
+              "url": ""
+            },
+            "name": "",
+            "objectId": "",
+            "url": ""
+          }
+        ]
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1371,7 +2216,32 @@
       "description": "Lists commits, optionally on one branch.",
       "category": "investigation",
       "annotation": "list_commits",
-      "output_schema": {},
+      "output_schema": {
+        "count": 0,
+        "value": [
+          {
+            "author": {
+              "date": "",
+              "email": "",
+              "name": ""
+            },
+            "changeCounts": {
+              "Add": 0,
+              "Delete": 0,
+              "Edit": 0
+            },
+            "comment": "",
+            "commitId": "",
+            "committer": {
+              "date": "",
+              "email": "",
+              "name": ""
+            },
+            "remoteUrl": "",
+            "url": ""
+          }
+        ]
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1428,7 +2298,9 @@
       "description": "Lists the pipelines of the project for the Pipeline dropdown.",
       "category": "investigation",
       "annotation": "list_pipeline_options",
-      "output_schema": {},
+      "output_schema": [
+        ""
+      ],
       "enabled": true,
       "parameters": [
         {
@@ -1450,7 +2322,9 @@
       "description": "Lists the runs of the pipeline (the Pipeline sibling) for the Pipeline Run dropdown.",
       "category": "investigation",
       "annotation": "list_pipeline_run_options",
-      "output_schema": {},
+      "output_schema": [
+        ""
+      ],
       "enabled": true,
       "parameters": [
         {
@@ -1482,7 +2356,42 @@
       "description": "Lists the recent runs of a pipeline.",
       "category": "investigation",
       "annotation": "list_pipeline_runs",
-      "output_schema": {},
+      "output_schema": {
+        "count": 0,
+        "value": [
+          {
+            "_links": {
+              "pipeline": {
+                "href": ""
+              },
+              "pipeline.web": {
+                "href": ""
+              },
+              "self": {
+                "href": ""
+              },
+              "web": {
+                "href": ""
+              }
+            },
+            "createdDate": "",
+            "finishedDate": "",
+            "id": 0,
+            "name": "",
+            "pipeline": {
+              "folder": "",
+              "id": 0,
+              "name": "",
+              "revision": 0,
+              "url": ""
+            },
+            "result": "",
+            "state": "",
+            "templateParameters": {},
+            "url": ""
+          }
+        ]
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1527,7 +2436,26 @@
       "description": "Lists the pipelines in a project.",
       "category": "investigation",
       "annotation": "list_pipelines",
-      "output_schema": {},
+      "output_schema": {
+        "count": 0,
+        "value": [
+          {
+            "_links": {
+              "self": {
+                "href": ""
+              },
+              "web": {
+                "href": ""
+              }
+            },
+            "folder": "",
+            "id": 0,
+            "name": "",
+            "revision": 0,
+            "url": ""
+          }
+        ]
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1560,7 +2488,9 @@
       "description": "Lists the projects of the organization for the Project dropdown.",
       "category": "investigation",
       "annotation": "list_project_options",
-      "output_schema": {},
+      "output_schema": [
+        ""
+      ],
       "enabled": true,
       "parameters": [],
       "visible": false
@@ -1571,7 +2501,20 @@
       "description": "Lists the projects in the organization.",
       "category": "investigation",
       "annotation": "list_projects",
-      "output_schema": {},
+      "output_schema": {
+        "count": 0,
+        "value": [
+          {
+            "id": "",
+            "lastUpdateTime": "",
+            "name": "",
+            "revision": 0,
+            "state": "",
+            "url": "",
+            "visibility": ""
+          }
+        ]
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1613,7 +2556,125 @@
       "description": "Lists the threads of a pull request, or the comments in one thread.",
       "category": "investigation",
       "annotation": "list_pull_request_comment",
-      "output_schema": {},
+      "output_schema": {
+        "count": 0,
+        "value": [
+          {
+            "_links": {
+              "repository": {
+                "href": ""
+              },
+              "self": {
+                "href": ""
+              }
+            },
+            "comments": [
+              {
+                "_links": {
+                  "pullRequests": {
+                    "href": ""
+                  },
+                  "repository": {
+                    "href": ""
+                  },
+                  "self": {
+                    "href": ""
+                  },
+                  "threads": {
+                    "href": ""
+                  }
+                },
+                "author": {
+                  "_links": {
+                    "avatar": {
+                      "href": ""
+                    }
+                  },
+                  "descriptor": "",
+                  "displayName": "",
+                  "id": "",
+                  "imageUrl": "",
+                  "uniqueName": "",
+                  "url": ""
+                },
+                "commentType": "",
+                "content": "",
+                "id": 0,
+                "lastContentUpdatedDate": "",
+                "lastUpdatedDate": "",
+                "parentCommentId": 0,
+                "publishedDate": "",
+                "usersLiked": []
+              }
+            ],
+            "id": 0,
+            "identities": {
+              "1": {
+                "_links": {
+                  "avatar": {
+                    "href": ""
+                  }
+                },
+                "descriptor": "",
+                "displayName": "",
+                "id": "",
+                "imageUrl": "",
+                "uniqueName": "",
+                "url": ""
+              },
+              "2": {
+                "_links": {
+                  "avatar": {
+                    "href": ""
+                  }
+                },
+                "descriptor": "",
+                "displayName": "",
+                "id": "",
+                "imageUrl": "",
+                "uniqueName": "",
+                "url": ""
+              }
+            },
+            "isDeleted": false,
+            "lastUpdatedDate": "",
+            "properties": {
+              "CodeReviewReviewersUpdatedAddedIdentity": {
+                "$type": "",
+                "$value": ""
+              },
+              "CodeReviewReviewersUpdatedByIdentity": {
+                "$type": "",
+                "$value": ""
+              },
+              "CodeReviewReviewersUpdatedNumAdded": {
+                "$type": "",
+                "$value": 0
+              },
+              "CodeReviewReviewersUpdatedNumChanged": {
+                "$type": "",
+                "$value": 0
+              },
+              "CodeReviewReviewersUpdatedNumDeclined": {
+                "$type": "",
+                "$value": 0
+              },
+              "CodeReviewReviewersUpdatedNumRemoved": {
+                "$type": "",
+                "$value": 0
+              },
+              "CodeReviewThreadType": {
+                "$type": "",
+                "$value": ""
+              }
+            },
+            "publishedDate": "",
+            "pullRequestThreadContext": null,
+            "threadContext": null,
+            "status": ""
+          }
+        ]
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1669,7 +2730,26 @@
       "description": "Lists the commits of a pull request.",
       "category": "investigation",
       "annotation": "list_pull_request_commits",
-      "output_schema": {},
+      "output_schema": {
+        "count": 0,
+        "value": [
+          {
+            "author": {
+              "date": "",
+              "email": "",
+              "name": ""
+            },
+            "comment": "",
+            "commitId": "",
+            "committer": {
+              "date": "",
+              "email": "",
+              "name": ""
+            },
+            "url": ""
+          }
+        ]
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1715,7 +2795,9 @@
       "description": "Lists the pull requests of the repository, or of the project, for the Pull Request dropdown.",
       "category": "investigation",
       "annotation": "list_pull_request_options",
-      "output_schema": {},
+      "output_schema": [
+        ""
+      ],
       "enabled": true,
       "parameters": [
         {
@@ -1747,7 +2829,27 @@
       "description": "Lists reviewers and their votes.",
       "category": "investigation",
       "annotation": "list_pull_request_reviewers",
-      "output_schema": {},
+      "output_schema": {
+        "count": 0,
+        "value": [
+          {
+            "_links": {
+              "avatar": {
+                "href": ""
+              }
+            },
+            "displayName": "",
+            "hasDeclined": false,
+            "id": "",
+            "imageUrl": "",
+            "isFlagged": false,
+            "reviewerUrl": "",
+            "uniqueName": "",
+            "url": "",
+            "vote": 0
+          }
+        ]
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1793,7 +2895,82 @@
       "description": "Lists the pull requests of a repository.",
       "category": "investigation",
       "annotation": "list_pull_requests",
-      "output_schema": {},
+      "output_schema": {
+        "count": 0,
+        "value": [
+          {
+            "codeReviewId": 0,
+            "createdBy": {
+              "_links": {
+                "avatar": {
+                  "href": ""
+                }
+              },
+              "descriptor": "",
+              "displayName": "",
+              "id": "",
+              "imageUrl": "",
+              "uniqueName": "",
+              "url": ""
+            },
+            "creationDate": "",
+            "description": "",
+            "isDraft": false,
+            "lastMergeCommit": {
+              "commitId": "",
+              "url": ""
+            },
+            "lastMergeSourceCommit": {
+              "commitId": "",
+              "url": ""
+            },
+            "lastMergeTargetCommit": {
+              "commitId": "",
+              "url": ""
+            },
+            "mergeId": "",
+            "mergeStatus": "",
+            "pullRequestId": 0,
+            "repository": {
+              "id": "",
+              "name": "",
+              "project": {
+                "id": "",
+                "lastUpdateTime": "",
+                "name": "",
+                "state": "",
+                "visibility": ""
+              },
+              "url": ""
+            },
+            "reviewers": [
+              {
+                "_links": {
+                  "avatar": {
+                    "href": ""
+                  }
+                },
+                "displayName": "",
+                "hasDeclined": false,
+                "id": "",
+                "imageUrl": "",
+                "isFlagged": false,
+                "reviewerUrl": "",
+                "uniqueName": "",
+                "url": "",
+                "vote": 0
+              }
+            ],
+            "sourceRefName": "",
+            "status": "",
+            "supportsIterations": false,
+            "targetRefName": "",
+            "title": "",
+            "url": "",
+            "closedDate": ""
+          }
+        ]
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1856,7 +3033,32 @@
       "description": "Lists the Git repositories in a project.",
       "category": "investigation",
       "annotation": "list_repositories",
-      "output_schema": {},
+      "output_schema": {
+        "count": 0,
+        "value": [
+          {
+            "id": "",
+            "isDisabled": false,
+            "isInMaintenance": false,
+            "name": "",
+            "project": {
+              "id": "",
+              "lastUpdateTime": "",
+              "name": "",
+              "revision": 0,
+              "state": "",
+              "url": "",
+              "visibility": ""
+            },
+            "remoteUrl": "",
+            "size": 0,
+            "sshUrl": "",
+            "url": "",
+            "webUrl": "",
+            "defaultBranch": ""
+          }
+        ]
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1878,7 +3080,9 @@
       "description": "Lists the repositories of the project (the Project sibling) for the Repository dropdown.",
       "category": "investigation",
       "annotation": "list_repository_options",
-      "output_schema": {},
+      "output_schema": [
+        ""
+      ],
       "enabled": true,
       "parameters": [
         {
@@ -1900,7 +3104,9 @@
       "description": "Lists the service connections of the project for the Service Connection dropdown.",
       "category": "investigation",
       "annotation": "list_service_connection_options",
-      "output_schema": {},
+      "output_schema": [
+        ""
+      ],
       "enabled": true,
       "parameters": [
         {
@@ -1922,7 +3128,54 @@
       "description": "Lists the service connections (endpoints) of a project.",
       "category": "investigation",
       "annotation": "list_service_connections",
-      "output_schema": {},
+      "output_schema": {
+        "count": 0,
+        "value": [
+          {
+            "authorization": {
+              "parameters": {
+                "username": ""
+              },
+              "scheme": ""
+            },
+            "createdBy": {
+              "_links": {
+                "avatar": {
+                  "href": ""
+                }
+              },
+              "descriptor": "",
+              "displayName": "",
+              "id": "",
+              "imageUrl": "",
+              "uniqueName": "",
+              "url": ""
+            },
+            "creationDate": "",
+            "data": {},
+            "description": "",
+            "id": "",
+            "isDisabled": false,
+            "isOutdated": false,
+            "isReady": false,
+            "isShared": false,
+            "name": "",
+            "owner": "",
+            "serviceEndpointProjectReferences": [
+              {
+                "name": "",
+                "projectReference": {
+                  "id": "",
+                  "name": ""
+                }
+              }
+            ],
+            "serviceManagementReference": null,
+            "type": "",
+            "url": ""
+          }
+        ]
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1954,7 +3207,9 @@
       "description": "Lists organization users (principal names) for the reviewer and user dropdowns.",
       "category": "investigation",
       "annotation": "list_user_options",
-      "output_schema": {},
+      "output_schema": [
+        ""
+      ],
       "enabled": true,
       "parameters": [],
       "visible": false
@@ -1965,7 +3220,41 @@
       "description": "Lists the users in the organization (Graph).",
       "category": "investigation",
       "annotation": "list_users",
-      "output_schema": {},
+      "output_schema": {
+        "count": 0,
+        "value": [
+          {
+            "_links": {
+              "avatar": {
+                "href": ""
+              },
+              "membershipState": {
+                "href": ""
+              },
+              "memberships": {
+                "href": ""
+              },
+              "self": {
+                "href": ""
+              },
+              "storageKey": {
+                "href": ""
+              }
+            },
+            "descriptor": "",
+            "displayName": "",
+            "domain": "",
+            "mailAddress": "",
+            "origin": "",
+            "originId": "",
+            "principalName": "",
+            "subjectKind": "",
+            "url": "",
+            "directoryAlias": "",
+            "metaType": ""
+          }
+        ]
+      },
       "enabled": true,
       "parameters": [
         {
@@ -1987,7 +3276,9 @@
       "description": "Lists the wikis of the project for the Wiki dropdown.",
       "category": "investigation",
       "annotation": "list_wiki_options",
-      "output_schema": {},
+      "output_schema": [
+        ""
+      ],
       "enabled": true,
       "parameters": [
         {
@@ -2009,7 +3300,49 @@
       "description": "Lists the comments of a work item.",
       "category": "ticketing",
       "annotation": "list_work_item_comments",
-      "output_schema": {},
+      "output_schema": {
+        "comments": [
+          {
+            "createdBy": {
+              "_links": {
+                "avatar": {
+                  "href": ""
+                }
+              },
+              "descriptor": "",
+              "displayName": "",
+              "id": "",
+              "imageUrl": "",
+              "uniqueName": "",
+              "url": ""
+            },
+            "createdDate": "",
+            "format": "",
+            "id": 0,
+            "mentions": [],
+            "modifiedBy": {
+              "_links": {
+                "avatar": {
+                  "href": ""
+                }
+              },
+              "descriptor": "",
+              "displayName": "",
+              "id": "",
+              "imageUrl": "",
+              "uniqueName": "",
+              "url": ""
+            },
+            "modifiedDate": "",
+            "renderedText": "",
+            "text": "",
+            "url": "",
+            "version": 0,
+            "workItemId": 0
+          }
+        ],
+        "count": 0
+      },
       "enabled": true,
       "parameters": [
         {
@@ -2054,7 +3387,9 @@
       "description": "Lists open work items of the project for the Work Item dropdown.",
       "category": "investigation",
       "annotation": "list_work_item_options",
-      "output_schema": {},
+      "output_schema": [
+        ""
+      ],
       "enabled": true,
       "parameters": [
         {
@@ -2076,7 +3411,9 @@
       "description": "Lists the work item types of the project for the Work Item Type dropdown.",
       "category": "investigation",
       "annotation": "list_work_item_type_options",
-      "output_schema": {},
+      "output_schema": [
+        ""
+      ],
       "enabled": true,
       "parameters": [
         {
@@ -2098,7 +3435,88 @@
       "description": "Commits several text files to a branch in one push. Never deletes.",
       "category": "remediation",
       "annotation": "push_repository",
-      "output_schema": {},
+      "output_schema": {
+        "_links": {
+          "commits": {
+            "href": ""
+          },
+          "pusher": {
+            "href": ""
+          },
+          "refs": {
+            "href": ""
+          },
+          "repository": {
+            "href": ""
+          },
+          "self": {
+            "href": ""
+          }
+        },
+        "commits": [
+          {
+            "author": {
+              "date": "",
+              "name": ""
+            },
+            "comment": "",
+            "commitId": "",
+            "committer": {
+              "date": "",
+              "name": ""
+            },
+            "parents": [
+              ""
+            ],
+            "treeId": "",
+            "url": ""
+          }
+        ],
+        "date": "",
+        "pushId": 0,
+        "pushedBy": {
+          "_links": {
+            "avatar": {
+              "href": ""
+            }
+          },
+          "descriptor": "",
+          "displayName": "",
+          "id": "",
+          "imageUrl": "",
+          "uniqueName": "",
+          "url": ""
+        },
+        "refUpdates": [
+          {
+            "name": "",
+            "newObjectId": "",
+            "oldObjectId": "",
+            "repositoryId": ""
+          }
+        ],
+        "repository": {
+          "id": "",
+          "isDisabled": false,
+          "isInMaintenance": false,
+          "name": "",
+          "project": {
+            "id": "",
+            "lastUpdateTime": "",
+            "name": "",
+            "revision": 0,
+            "state": "",
+            "url": "",
+            "visibility": ""
+          },
+          "remoteUrl": "",
+          "size": 0,
+          "sshUrl": "",
+          "url": "",
+          "webUrl": ""
+        },
+        "url": ""
+      },
       "enabled": true,
       "parameters": [
         {
@@ -2164,7 +3582,81 @@
       "description": "Runs a WIQL query and returns the matching work items.",
       "category": "ticketing",
       "annotation": "query_work_items",
-      "output_schema": {},
+      "output_schema": {
+        "count": 0,
+        "value": [
+          {
+            "commentVersionRef": {
+              "commentId": 0,
+              "url": "",
+              "version": 0
+            },
+            "fields": {
+              "Microsoft.VSTS.Common.Priority": 0,
+              "Microsoft.VSTS.Common.StateChangeDate": "",
+              "System.AreaPath": "",
+              "System.ChangedBy": {
+                "_links": {
+                  "avatar": {
+                    "href": ""
+                  }
+                },
+                "descriptor": "",
+                "displayName": "",
+                "id": "",
+                "imageUrl": "",
+                "uniqueName": "",
+                "url": ""
+              },
+              "System.ChangedDate": "",
+              "System.CommentCount": 0,
+              "System.CreatedBy": {
+                "_links": {
+                  "avatar": {
+                    "href": ""
+                  }
+                },
+                "descriptor": "",
+                "displayName": "",
+                "id": "",
+                "imageUrl": "",
+                "uniqueName": "",
+                "url": ""
+              },
+              "System.CreatedDate": "",
+              "System.Description": "",
+              "System.History": "",
+              "System.IterationPath": "",
+              "System.Reason": "",
+              "System.State": "",
+              "System.TeamProject": "",
+              "System.Title": "",
+              "System.WorkItemType": "",
+              "Microsoft.VSTS.Common.ActivatedBy": {
+                "_links": {
+                  "avatar": {
+                    "href": ""
+                  }
+                },
+                "descriptor": "",
+                "displayName": "",
+                "id": "",
+                "imageUrl": "",
+                "uniqueName": "",
+                "url": ""
+              },
+              "Microsoft.VSTS.Common.ActivatedDate": ""
+            },
+            "id": 0,
+            "multilineFieldsFormat": {
+              "System.Description": "",
+              "System.History": ""
+            },
+            "rev": 0,
+            "url": ""
+          }
+        ]
+      },
       "enabled": true,
       "parameters": [
         {
@@ -2207,7 +3699,13 @@
       "description": "Stops all pipelines using a service connection (authorized false), without deleting it.",
       "category": "containment",
       "annotation": "revoke_service_connection_pipeline_access",
-      "output_schema": {},
+      "output_schema": {
+        "pipelines": [],
+        "resource": {
+          "id": "",
+          "type": ""
+        }
+      },
       "enabled": true,
       "parameters": [
         {
@@ -2252,7 +3750,47 @@
       "description": "Starts a run of a pipeline, optionally on a branch with variables.",
       "category": "remediation",
       "annotation": "run_pipeline",
-      "output_schema": {},
+      "output_schema": {
+        "_links": {
+          "pipeline": {
+            "href": ""
+          },
+          "pipeline.web": {
+            "href": ""
+          },
+          "self": {
+            "href": ""
+          },
+          "web": {
+            "href": ""
+          }
+        },
+        "createdDate": "",
+        "id": 0,
+        "name": "",
+        "pipeline": {
+          "folder": "",
+          "id": 0,
+          "name": "",
+          "revision": 0,
+          "url": ""
+        },
+        "resources": {
+          "repositories": {
+            "self": {
+              "refName": "",
+              "repository": {
+                "id": "",
+                "type": ""
+              },
+              "version": ""
+            }
+          }
+        },
+        "state": "",
+        "templateParameters": {},
+        "url": ""
+      },
       "enabled": true,
       "parameters": [
         {
@@ -2308,7 +3846,88 @@
       "description": "Replaces or appends to a file on a branch.",
       "category": "remediation",
       "annotation": "update_file_in_repository",
-      "output_schema": {},
+      "output_schema": {
+        "_links": {
+          "commits": {
+            "href": ""
+          },
+          "pusher": {
+            "href": ""
+          },
+          "refs": {
+            "href": ""
+          },
+          "repository": {
+            "href": ""
+          },
+          "self": {
+            "href": ""
+          }
+        },
+        "commits": [
+          {
+            "author": {
+              "date": "",
+              "name": ""
+            },
+            "comment": "",
+            "commitId": "",
+            "committer": {
+              "date": "",
+              "name": ""
+            },
+            "parents": [
+              ""
+            ],
+            "treeId": "",
+            "url": ""
+          }
+        ],
+        "date": "",
+        "pushId": 0,
+        "pushedBy": {
+          "_links": {
+            "avatar": {
+              "href": ""
+            }
+          },
+          "descriptor": "",
+          "displayName": "",
+          "id": "",
+          "imageUrl": "",
+          "uniqueName": "",
+          "url": ""
+        },
+        "refUpdates": [
+          {
+            "name": "",
+            "newObjectId": "",
+            "oldObjectId": "",
+            "repositoryId": ""
+          }
+        ],
+        "repository": {
+          "id": "",
+          "isDisabled": false,
+          "isInMaintenance": false,
+          "name": "",
+          "project": {
+            "id": "",
+            "lastUpdateTime": "",
+            "name": "",
+            "revision": 0,
+            "state": "",
+            "url": "",
+            "visibility": ""
+          },
+          "remoteUrl": "",
+          "size": 0,
+          "sshUrl": "",
+          "url": "",
+          "webUrl": ""
+        },
+        "url": ""
+      },
       "enabled": true,
       "parameters": [
         {
@@ -2400,7 +4019,128 @@
       "description": "Changes a pull request title, description, draft state or status (active or abandoned).",
       "category": "remediation",
       "annotation": "update_pull_request",
-      "output_schema": {},
+      "output_schema": {
+        "_links": {
+          "createdBy": {
+            "href": ""
+          },
+          "iterations": {
+            "href": ""
+          },
+          "repository": {
+            "href": ""
+          },
+          "self": {
+            "href": ""
+          },
+          "sourceBranch": {
+            "href": ""
+          },
+          "sourceCommit": {
+            "href": ""
+          },
+          "statuses": {
+            "href": ""
+          },
+          "targetBranch": {
+            "href": ""
+          },
+          "targetCommit": {
+            "href": ""
+          },
+          "workItems": {
+            "href": ""
+          }
+        },
+        "artifactId": "",
+        "codeReviewId": 0,
+        "createdBy": {
+          "_links": {
+            "avatar": {
+              "href": ""
+            }
+          },
+          "descriptor": "",
+          "displayName": "",
+          "id": "",
+          "imageUrl": "",
+          "uniqueName": "",
+          "url": ""
+        },
+        "creationDate": "",
+        "description": "",
+        "isDraft": false,
+        "lastMergeCommit": {
+          "author": {
+            "date": "",
+            "email": "",
+            "name": ""
+          },
+          "comment": "",
+          "commitId": "",
+          "committer": {
+            "date": "",
+            "email": "",
+            "name": ""
+          },
+          "url": ""
+        },
+        "lastMergeSourceCommit": {
+          "commitId": "",
+          "url": ""
+        },
+        "lastMergeTargetCommit": {
+          "commitId": "",
+          "url": ""
+        },
+        "mergeId": "",
+        "mergeStatus": "",
+        "pullRequestId": 0,
+        "repository": {
+          "id": "",
+          "isDisabled": false,
+          "isInMaintenance": false,
+          "name": "",
+          "project": {
+            "id": "",
+            "lastUpdateTime": "",
+            "name": "",
+            "revision": 0,
+            "state": "",
+            "url": "",
+            "visibility": ""
+          },
+          "remoteUrl": "",
+          "size": 0,
+          "sshUrl": "",
+          "url": "",
+          "webUrl": ""
+        },
+        "reviewers": [
+          {
+            "_links": {
+              "avatar": {
+                "href": ""
+              }
+            },
+            "displayName": "",
+            "hasDeclined": false,
+            "id": "",
+            "imageUrl": "",
+            "isFlagged": false,
+            "reviewerUrl": "",
+            "uniqueName": "",
+            "url": "",
+            "vote": 0
+          }
+        ],
+        "sourceRefName": "",
+        "status": "",
+        "supportsIterations": false,
+        "targetRefName": "",
+        "title": "",
+        "url": ""
+      },
       "enabled": true,
       "parameters": [
         {
@@ -2490,7 +4230,26 @@
       "description": "Renames a repository or disables and re-enables it.",
       "category": "containment",
       "annotation": "update_repository",
-      "output_schema": {},
+      "output_schema": {
+        "id": "",
+        "isDisabled": false,
+        "isInMaintenance": false,
+        "name": "",
+        "project": {
+          "id": "",
+          "lastUpdateTime": "",
+          "name": "",
+          "revision": 0,
+          "state": "",
+          "url": "",
+          "visibility": ""
+        },
+        "remoteUrl": "",
+        "size": 0,
+        "sshUrl": "",
+        "url": "",
+        "webUrl": ""
+      },
       "enabled": true,
       "parameters": [
         {
@@ -2544,7 +4303,57 @@
       "description": "Sets a user access level, for example none to remove access, through the user entitlements API.",
       "category": "containment",
       "annotation": "update_user_access",
-      "output_schema": {},
+      "output_schema": {
+        "isSuccess": false,
+        "userEntitlement": {
+          "accessLevel": {
+            "accountLicenseType": "",
+            "assignmentSource": "",
+            "gitHubLicenseType": "",
+            "licenseDisplayName": "",
+            "licensingSource": "",
+            "msdnLicenseType": "",
+            "status": "",
+            "statusMessage": ""
+          },
+          "dateCreated": "",
+          "extensions": [],
+          "groupAssignments": [],
+          "id": "",
+          "lastAccessedDate": "",
+          "projectEntitlements": [],
+          "user": {
+            "_links": {
+              "avatar": {
+                "href": ""
+              },
+              "membershipState": {
+                "href": ""
+              },
+              "memberships": {
+                "href": ""
+              },
+              "self": {
+                "href": ""
+              },
+              "storageKey": {
+                "href": ""
+              }
+            },
+            "descriptor": "",
+            "directoryAlias": "",
+            "displayName": "",
+            "domain": "",
+            "mailAddress": "",
+            "metaType": "",
+            "origin": "",
+            "originId": "",
+            "principalName": "",
+            "subjectKind": "",
+            "url": ""
+          }
+        }
+      },
       "enabled": true,
       "parameters": [
         {
@@ -2582,7 +4391,92 @@
       "description": "Sets fields on a work item, for example System.State, to sync status.",
       "category": "ticketing",
       "annotation": "update_work_item",
-      "output_schema": {},
+      "output_schema": {
+        "_links": {
+          "fields": {
+            "href": ""
+          },
+          "html": {
+            "href": ""
+          },
+          "self": {
+            "href": ""
+          },
+          "workItemComments": {
+            "href": ""
+          },
+          "workItemRevisions": {
+            "href": ""
+          },
+          "workItemType": {
+            "href": ""
+          },
+          "workItemUpdates": {
+            "href": ""
+          }
+        },
+        "fields": {
+          "Microsoft.VSTS.Common.ActivatedBy": {
+            "_links": {
+              "avatar": {
+                "href": ""
+              }
+            },
+            "descriptor": "",
+            "displayName": "",
+            "id": "",
+            "imageUrl": "",
+            "uniqueName": "",
+            "url": ""
+          },
+          "Microsoft.VSTS.Common.ActivatedDate": "",
+          "Microsoft.VSTS.Common.Priority": 0,
+          "Microsoft.VSTS.Common.StateChangeDate": "",
+          "System.AreaPath": "",
+          "System.ChangedBy": {
+            "_links": {
+              "avatar": {
+                "href": ""
+              }
+            },
+            "descriptor": "",
+            "displayName": "",
+            "id": "",
+            "imageUrl": "",
+            "uniqueName": "",
+            "url": ""
+          },
+          "System.ChangedDate": "",
+          "System.CommentCount": 0,
+          "System.CreatedBy": {
+            "_links": {
+              "avatar": {
+                "href": ""
+              }
+            },
+            "descriptor": "",
+            "displayName": "",
+            "id": "",
+            "imageUrl": "",
+            "uniqueName": "",
+            "url": ""
+          },
+          "System.CreatedDate": "",
+          "System.Description": "",
+          "System.IterationPath": "",
+          "System.Reason": "",
+          "System.State": "",
+          "System.TeamProject": "",
+          "System.Title": "",
+          "System.WorkItemType": ""
+        },
+        "id": 0,
+        "multilineFieldsFormat": {
+          "System.Description": ""
+        },
+        "rev": 0,
+        "url": ""
+      },
       "enabled": true,
       "parameters": [
         {

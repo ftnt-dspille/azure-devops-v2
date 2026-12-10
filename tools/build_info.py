@@ -79,6 +79,55 @@ OPTION_OPS = {
 JSON_TYPES = {dict, list, typing.Any}
 
 
+FIXTURES = REPO / 'fixtures'
+
+
+def _blank(value):
+    """A response reduced to its shape: strings become "", numbers 0, booleans false, null stays null. A list keeps one
+    element shape, merged over every element so a key any element carries is kept. Keys are never invented."""
+    if value is None:
+        return None
+    if isinstance(value, bool):
+        return False
+    if isinstance(value, (int, float)):
+        return 0
+    if isinstance(value, str):
+        return ''
+    if isinstance(value, list):
+        if not value:
+            return []
+        shape = _blank(value[0])
+        for item in value[1:]:
+            shape = _union(shape, _blank(item))
+        return [shape]
+    if isinstance(value, dict):
+        return {key: _blank(item) for key, item in value.items()}
+    return ''
+
+
+def _union(left, right):
+    if isinstance(left, dict) and isinstance(right, dict):
+        merged = dict(left)
+        for key, item in right.items():
+            merged[key] = _union(merged[key], item) if key in merged else item
+        return merged
+    if isinstance(left, list) and isinstance(right, list) and left and right:
+        return [_union(left[0], right[0])]
+    return left if left not in (None, [], {}) else right
+
+
+def output_schema(operation):
+    """The output_schema of an operation: the blanked shape of its recorded success result (the value the connector
+    returns to the playbook). The live capture is authoritative; the synthetic mock is used only where the live
+    success path is not reachable on the lab (see fixtures/registry.py)."""
+    fixture = FIXTURES / 'live' / (operation + '.json')
+    if not fixture.exists():
+        fixture = FIXTURES / 'synthetic' / (operation + '.json')
+    if not fixture.exists():
+        raise SystemExit('no success fixture for %s: cannot build its output_schema' % operation)
+    return _blank(json.loads(fixture.read_text())['result'])
+
+
 def _ptype(annotation):
     origin = typing.get_origin(annotation)
     args = [a for a in typing.get_args(annotation) if a is not type(None)]
@@ -141,7 +190,7 @@ def build() -> dict:
             'description': description,
             'category': category,
             'annotation': name,
-            'output_schema': {},
+            'output_schema': output_schema(name),
             'enabled': True,
             'parameters': params,
         })

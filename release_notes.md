@@ -4,7 +4,9 @@
 
 Sample playbooks now cover every operation: 35 per-operation playbooks were added beside the existing use-case playbooks. Each one takes its operation's parameters as typed inputs, makes one connector call and returns a summary. The sample collection is renamed to "Sample - Azure DevOps v2 - 3.1.1".
 
-No connector code changed. Verification: offline tests and compile/validate. The new playbooks have not been run against a live box.
+Every operation now declares an `output_schema` in info.json: the shape of its recorded success result, with the values blanked (strings empty, numbers 0, booleans false). tools/build_info.py derives it from the success fixtures, so the playbook builder shows each operation's output fields. No connector runtime code changed.
+
+Verification: offline tests and compile/validate. The new playbooks have not been run against a live box.
 
 ## 3.1.0
 
