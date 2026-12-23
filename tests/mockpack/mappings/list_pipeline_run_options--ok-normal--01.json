@@ -1,0 +1,550 @@
+{
+  "name": "list_pipeline_run_options ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/pipelines/1/runs",
+    "queryParameters": {
+      "$top": {
+        "equalTo": "100"
+      },
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "count": 16,
+      "value": [
+        {
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/16"
+            },
+            "web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=16"
+            },
+            "pipeline.web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+            },
+            "pipeline": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+            }
+          },
+          "templateParameters": {},
+          "pipeline": {
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+            "id": 1,
+            "revision": 1,
+            "name": "sample-app-ci",
+            "folder": "\\"
+          },
+          "state": "completed",
+          "result": "succeeded",
+          "createdDate": "1970-01-01T22:10:10.4025159Z",
+          "finishedDate": "1970-01-01T22:10:24.9014407Z",
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/16",
+          "id": 16,
+          "name": "20261201.5"
+        },
+        {
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/15"
+            },
+            "web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=15"
+            },
+            "pipeline.web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+            },
+            "pipeline": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+            }
+          },
+          "templateParameters": {},
+          "pipeline": {
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+            "id": 1,
+            "revision": 1,
+            "name": "sample-app-ci",
+            "folder": "\\"
+          },
+          "state": "completed",
+          "result": "succeeded",
+          "createdDate": "1970-01-01T22:09:15.8601969Z",
+          "finishedDate": "1970-01-01T22:09:29.4028855Z",
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/15",
+          "id": 15,
+          "name": "20261201.4"
+        },
+        {
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/14"
+            },
+            "web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=14"
+            },
+            "pipeline.web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+            },
+            "pipeline": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+            }
+          },
+          "templateParameters": {},
+          "pipeline": {
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+            "id": 1,
+            "revision": 1,
+            "name": "sample-app-ci",
+            "folder": "\\"
+          },
+          "state": "completed",
+          "result": "succeeded",
+          "createdDate": "1970-01-01T22:05:54.5509208Z",
+          "finishedDate": "1970-01-01T22:07:13.6237117Z",
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/14",
+          "id": 14,
+          "name": "20261201.3"
+        },
+        {
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/13"
+            },
+            "web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=13"
+            },
+            "pipeline.web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+            },
+            "pipeline": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+            }
+          },
+          "templateParameters": {},
+          "pipeline": {
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+            "id": 1,
+            "revision": 1,
+            "name": "sample-app-ci",
+            "folder": "\\"
+          },
+          "state": "completed",
+          "result": "succeeded",
+          "createdDate": "1970-01-01T22:04:45.381058Z",
+          "finishedDate": "1970-01-01T22:05:21.7391475Z",
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/13",
+          "id": 13,
+          "name": "20261201.2"
+        },
+        {
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/12"
+            },
+            "web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=12"
+            },
+            "pipeline.web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+            },
+            "pipeline": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+            }
+          },
+          "templateParameters": {},
+          "pipeline": {
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+            "id": 1,
+            "revision": 1,
+            "name": "sample-app-ci",
+            "folder": "\\"
+          },
+          "state": "completed",
+          "result": "succeeded",
+          "createdDate": "1970-01-01T22:04:23.966442Z",
+          "finishedDate": "1970-01-01T22:04:56.9860153Z",
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/12",
+          "id": 12,
+          "name": "20261201.1"
+        },
+        {
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/11"
+            },
+            "web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=11"
+            },
+            "pipeline.web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+            },
+            "pipeline": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+            }
+          },
+          "templateParameters": {},
+          "pipeline": {
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+            "id": 1,
+            "revision": 1,
+            "name": "sample-app-ci",
+            "folder": "\\"
+          },
+          "state": "completed",
+          "result": "succeeded",
+          "createdDate": "1970-01-01T23:48:41.3771878Z",
+          "finishedDate": "1970-01-01T23:49:04.5213594Z",
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/11",
+          "id": 11,
+          "name": "20261129.11"
+        },
+        {
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/10"
+            },
+            "web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=10"
+            },
+            "pipeline.web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+            },
+            "pipeline": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+            }
+          },
+          "templateParameters": {},
+          "pipeline": {
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+            "id": 1,
+            "revision": 1,
+            "name": "sample-app-ci",
+            "folder": "\\"
+          },
+          "state": "completed",
+          "result": "succeeded",
+          "createdDate": "1970-01-01T19:41:20.4873885Z",
+          "finishedDate": "1970-01-01T19:41:35.9663973Z",
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/10",
+          "id": 10,
+          "name": "20261129.10"
+        },
+        {
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/9"
+            },
+            "web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=9"
+            },
+            "pipeline.web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+            },
+            "pipeline": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+            }
+          },
+          "templateParameters": {},
+          "pipeline": {
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+            "id": 1,
+            "revision": 1,
+            "name": "sample-app-ci",
+            "folder": "\\"
+          },
+          "state": "completed",
+          "result": "succeeded",
+          "createdDate": "1970-01-01T19:11:41.8617246Z",
+          "finishedDate": "1970-01-01T19:14:50.857102Z",
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/9",
+          "id": 9,
+          "name": "20261129.9"
+        },
+        {
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/8"
+            },
+            "web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=8"
+            },
+            "pipeline.web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+            },
+            "pipeline": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+            }
+          },
+          "templateParameters": {},
+          "pipeline": {
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+            "id": 1,
+            "revision": 1,
+            "name": "sample-app-ci",
+            "folder": "\\"
+          },
+          "state": "completed",
+          "result": "succeeded",
+          "createdDate": "1970-01-01T19:09:30.7578647Z",
+          "finishedDate": "1970-01-01T19:09:46.8369031Z",
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/8",
+          "id": 8,
+          "name": "20261129.8"
+        },
+        {
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/7"
+            },
+            "web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=7"
+            },
+            "pipeline.web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+            },
+            "pipeline": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+            }
+          },
+          "templateParameters": {},
+          "pipeline": {
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+            "id": 1,
+            "revision": 1,
+            "name": "sample-app-ci",
+            "folder": "\\"
+          },
+          "state": "completed",
+          "result": "succeeded",
+          "createdDate": "1970-01-01T19:01:30.5543449Z",
+          "finishedDate": "1970-01-01T19:01:43.0261308Z",
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/7",
+          "id": 7,
+          "name": "20261129.7"
+        },
+        {
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/6"
+            },
+            "web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=6"
+            },
+            "pipeline.web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+            },
+            "pipeline": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+            }
+          },
+          "templateParameters": {},
+          "pipeline": {
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+            "id": 1,
+            "revision": 1,
+            "name": "sample-app-ci",
+            "folder": "\\"
+          },
+          "state": "completed",
+          "result": "succeeded",
+          "createdDate": "1970-01-01T19:00:41.3222581Z",
+          "finishedDate": "1970-01-01T19:00:53.324967Z",
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/6",
+          "id": 6,
+          "name": "20261129.6"
+        },
+        {
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/5"
+            },
+            "web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=5"
+            },
+            "pipeline.web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+            },
+            "pipeline": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+            }
+          },
+          "templateParameters": {},
+          "pipeline": {
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+            "id": 1,
+            "revision": 1,
+            "name": "sample-app-ci",
+            "folder": "\\"
+          },
+          "state": "completed",
+          "result": "succeeded",
+          "createdDate": "1970-01-01T18:52:14.156356Z",
+          "finishedDate": "1970-01-01T18:57:20.8509562Z",
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/5",
+          "id": 5,
+          "name": "20261129.5"
+        },
+        {
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/4"
+            },
+            "web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=4"
+            },
+            "pipeline.web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+            },
+            "pipeline": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+            }
+          },
+          "templateParameters": {},
+          "pipeline": {
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+            "id": 1,
+            "revision": 1,
+            "name": "sample-app-ci",
+            "folder": "\\"
+          },
+          "state": "completed",
+          "result": "succeeded",
+          "createdDate": "1970-01-01T18:50:43.0699907Z",
+          "finishedDate": "1970-01-01T18:52:17.0944961Z",
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/4",
+          "id": 4,
+          "name": "20261129.4"
+        },
+        {
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/3"
+            },
+            "web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=3"
+            },
+            "pipeline.web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+            },
+            "pipeline": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+            }
+          },
+          "templateParameters": {},
+          "pipeline": {
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+            "id": 1,
+            "revision": 1,
+            "name": "sample-app-ci",
+            "folder": "\\"
+          },
+          "state": "completed",
+          "result": "succeeded",
+          "createdDate": "1970-01-01T18:48:30.3335467Z",
+          "finishedDate": "1970-01-01T18:52:03.3246638Z",
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/3",
+          "id": 3,
+          "name": "20261129.3"
+        },
+        {
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/2"
+            },
+            "web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=2"
+            },
+            "pipeline.web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+            },
+            "pipeline": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+            }
+          },
+          "templateParameters": {},
+          "pipeline": {
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+            "id": 1,
+            "revision": 1,
+            "name": "sample-app-ci",
+            "folder": "\\"
+          },
+          "state": "completed",
+          "result": "succeeded",
+          "createdDate": "1970-01-01T18:46:43.2854998Z",
+          "finishedDate": "1970-01-01T18:46:58.7736475Z",
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/2",
+          "id": 2,
+          "name": "20261129.2"
+        },
+        {
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/1"
+            },
+            "web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=1"
+            },
+            "pipeline.web": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+            },
+            "pipeline": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+            }
+          },
+          "templateParameters": {},
+          "pipeline": {
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+            "id": 1,
+            "revision": 1,
+            "name": "sample-app-ci",
+            "folder": "\\"
+          },
+          "state": "completed",
+          "result": "succeeded",
+          "createdDate": "1970-01-01T18:39:45.8780161Z",
+          "finishedDate": "1970-01-01T18:40:04.7039946Z",
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/1",
+          "id": 1,
+          "name": "20261129.1"
+        }
+      ]
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "list_pipeline_run_options",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "$top": "100",
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "list_pipeline_run_options--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

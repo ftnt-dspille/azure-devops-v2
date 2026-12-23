@@ -1,0 +1,116 @@
+{
+  "name": "get_commit ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/7b5e151a-0dc4-50fd-b691-360f35f13756/oauth2/v2.0/token"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-ms-request-id": "8aa61f59-84f7-5500-b7bd-93caeffa9da5"
+    },
+    "jsonBody": {
+      "token_type": "Bearer",
+      "expires_in": 3599,
+      "ext_expires_in": 3599,
+      "access_token": "REDACTED"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_commit",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/x-www-form-urlencoded"
+        },
+        "request_body": "grant_type=client_credentials&client_id=dad70caa-d6ff-5f0d-91a5-5132280a09d1&client_secret=REDACTED&scope=db58b3cd-5e34-57fb-94d1-f6d802c976ce%2F.default"
+      },
+      "host": "login",
+      "case_meta": {
+        "config": {
+          "server_url": "https://dev.azure.com",
+          "organization": "example-org",
+          "project": "Testing",
+          "auth_type": "Entra ID Service Principal",
+          "tenant_id": "7b5e151a-0dc4-50fd-b691-360f35f13756",
+          "client_id": "dad70caa-d6ff-5f0d-91a5-5132280a09d1",
+          "client_secret": "REDACTED",
+          "api_version": "7.1",
+          "verify_ssl": true
+        },
+        "params": {
+          "repository_id": "sample-app",
+          "commit_id": "43bdd0c218d8d8c9736824d9688fc2a4adde8dbe"
+        },
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "treeId": "dcffae0ca158cbbaae15f27b0ff8cd680f60c91c",
+          "commitId": "43bdd0c218d8d8c9736824d9688fc2a4adde8dbe",
+          "author": {
+            "name": "example-app",
+            "email": "example-app",
+            "date": "1970-01-01T22:10:30Z"
+          },
+          "committer": {
+            "name": "example-app",
+            "email": "example-app",
+            "date": "1970-01-01T22:10:30Z"
+          },
+          "comment": "Placeholder merge (example.com).",
+          "parents": [
+            "06b466e5bae4d00c5fc101e27338a3cae6fa652f",
+            "a8cd319570289af82bb2af24dc2968184d88f1bb"
+          ],
+          "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/43bdd0c218d8d8c9736824d9688fc2a4adde8dbe",
+          "remoteUrl": "https://dev.azure.com/example-org/Testing/_git/sample-app/commit/43bdd0c218d8d8c9736824d9688fc2a4adde8dbe",
+          "_links": {
+            "self": {
+              "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/43bdd0c218d8d8c9736824d9688fc2a4adde8dbe"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+            },
+            "web": {
+              "href": "https://dev.azure.com/example-org/Testing/_git/sample-app/commit/43bdd0c218d8d8c9736824d9688fc2a4adde8dbe"
+            },
+            "changes": {
+              "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/43bdd0c218d8d8c9736824d9688fc2a4adde8dbe/changes"
+            }
+          },
+          "push": {
+            "pushedBy": {
+              "displayName": "person-0ee6f4e4",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+              "imageUrl": "https://dev.azure.com/example-org/_api/_common/identityImage?id=7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            },
+            "pushId": 198,
+            "date": "1970-01-01T22:10:30.3901678Z"
+          }
+        },
+        "error": null
+      }
+    }
+  },
+  "scenarioName": "get_commit--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

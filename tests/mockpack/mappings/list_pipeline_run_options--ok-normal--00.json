@@ -1,0 +1,81 @@
+{
+  "name": "list_pipeline_run_options ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/7b5e151a-0dc4-50fd-b691-360f35f13756/oauth2/v2.0/token"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-ms-request-id": "93686615-57aa-548d-822b-f09cb91c5c5f"
+    },
+    "jsonBody": {
+      "token_type": "Bearer",
+      "expires_in": 3599,
+      "ext_expires_in": 3599,
+      "access_token": "REDACTED"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "list_pipeline_run_options",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/x-www-form-urlencoded"
+        },
+        "request_body": "grant_type=client_credentials&client_id=dad70caa-d6ff-5f0d-91a5-5132280a09d1&client_secret=REDACTED&scope=db58b3cd-5e34-57fb-94d1-f6d802c976ce%2F.default"
+      },
+      "host": "login",
+      "case_meta": {
+        "config": {
+          "server_url": "https://dev.azure.com",
+          "organization": "example-org",
+          "project": "Testing",
+          "auth_type": "Entra ID Service Principal",
+          "tenant_id": "7b5e151a-0dc4-50fd-b691-360f35f13756",
+          "client_id": "dad70caa-d6ff-5f0d-91a5-5132280a09d1",
+          "client_secret": "REDACTED",
+          "api_version": "7.1",
+          "verify_ssl": true
+        },
+        "params": {
+          "pipeline_id": 1
+        },
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": [
+          "20261201.5 [16]",
+          "20261201.4 [15]",
+          "20261201.3 [14]",
+          "20261201.2 [13]",
+          "20261201.1 [12]",
+          "20261129.11 [11]",
+          "20261129.10 [10]",
+          "20261129.9 [9]",
+          "20261129.8 [8]",
+          "20261129.7 [7]",
+          "20261129.6 [6]",
+          "20261129.5 [5]",
+          "20261129.4 [4]",
+          "20261129.3 [3]",
+          "20261129.2 [2]",
+          "20261129.1 [1]"
+        ],
+        "error": null
+      }
+    }
+  },
+  "scenarioName": "list_pipeline_run_options--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

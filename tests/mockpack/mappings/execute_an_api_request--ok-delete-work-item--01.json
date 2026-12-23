@@ -1,0 +1,92 @@
+{
+  "name": "execute_an_api_request ok-delete-work-item step 1",
+  "priority": 5,
+  "request": {
+    "method": "DELETE",
+    "urlPath": "/example-org/Testing/_apis/wit/workitems/24",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "id": 24,
+      "type": "Issue",
+      "name": "mockpack throwaway issue (updated)",
+      "project": "Testing",
+      "deletedDate": "12/18/2026 3:59:35 PM",
+      "deletedBy": "example-app <1042e084-5f2d-5933-98d4-a3066448a38b>",
+      "code": 200,
+      "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/recyclebin/24",
+      "resource": {
+        "id": 24,
+        "rev": 4,
+        "fields": {
+          "System.AreaPath": "Testing",
+          "System.TeamProject": "Testing",
+          "System.IterationPath": "Testing",
+          "System.WorkItemType": "Issue",
+          "System.State": "To Do",
+          "System.Reason": "Added to backlog",
+          "System.CreatedDate": "1970-01-01T15:57:20.627Z",
+          "System.CreatedBy": "example-app <1042e084-5f2d-5933-98d4-a3066448a38b>",
+          "System.ChangedDate": "1970-01-01T15:59:35.7Z",
+          "System.ChangedBy": "example-app <1042e084-5f2d-5933-98d4-a3066448a38b>",
+          "System.CommentCount": 1,
+          "System.Title": "mockpack throwaway issue (updated)",
+          "Microsoft.VSTS.Common.StateChangeDate": "1970-01-01T15:57:20.627Z",
+          "Microsoft.VSTS.Common.Priority": 2,
+          "System.Description": "throwaway",
+          "System.Tags": "mockpack"
+        },
+        "multilineFieldsFormat": {
+          "System.Description": "html"
+        },
+        "_links": {
+          "self": {
+            "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/recyclebin/24"
+          },
+          "workItemType": {
+            "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItemTypes/Issue"
+          },
+          "fields": {
+            "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields"
+          }
+        },
+        "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/recyclebin/24"
+      }
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "execute_an_api_request",
+      "case": "ok-delete-work-item",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "execute_an_api_request--ok-delete-work-item",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

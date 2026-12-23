@@ -1,0 +1,117 @@
+{
+  "name": "get_pipeline_run ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/7b5e151a-0dc4-50fd-b691-360f35f13756/oauth2/v2.0/token"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-ms-request-id": "a24592ff-0d4a-50ab-a56b-4da6bddaddde"
+    },
+    "jsonBody": {
+      "token_type": "Bearer",
+      "expires_in": 3599,
+      "ext_expires_in": 3599,
+      "access_token": "REDACTED"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_pipeline_run",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/x-www-form-urlencoded"
+        },
+        "request_body": "grant_type=client_credentials&client_id=dad70caa-d6ff-5f0d-91a5-5132280a09d1&client_secret=REDACTED&scope=db58b3cd-5e34-57fb-94d1-f6d802c976ce%2F.default"
+      },
+      "host": "login",
+      "case_meta": {
+        "config": {
+          "server_url": "https://dev.azure.com",
+          "organization": "example-org",
+          "project": "Testing",
+          "auth_type": "Entra ID Service Principal",
+          "tenant_id": "7b5e151a-0dc4-50fd-b691-360f35f13756",
+          "client_id": "dad70caa-d6ff-5f0d-91a5-5132280a09d1",
+          "client_secret": "REDACTED",
+          "api_version": "7.1",
+          "verify_ssl": true
+        },
+        "params": {
+          "pipeline_id": 1,
+          "run_id": 16
+        },
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "yamlDetails": {
+            "rootYamlFile": {
+              "ref": "refs/heads/main",
+              "yamlFile": "azure-pipelines.yml",
+              "repoAlias": "self"
+            },
+            "expandedYamlUrl": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/build/builds/16/logs/1"
+          },
+          "_links": {
+            "self": {
+              "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/16"
+            },
+            "web": {
+              "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=16"
+            },
+            "pipeline.web": {
+              "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+            },
+            "pipeline": {
+              "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+            }
+          },
+          "templateParameters": {},
+          "pipeline": {
+            "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+            "id": 1,
+            "revision": 1,
+            "name": "sample-app-ci",
+            "folder": "\\"
+          },
+          "state": "completed",
+          "result": "succeeded",
+          "createdDate": "1970-01-01T22:10:10.4025159Z",
+          "finishedDate": "1970-01-01T22:10:24.9014407Z",
+          "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/16",
+          "resources": {
+            "repositories": {
+              "self": {
+                "repository": {
+                  "id": "364a1782-9e94-54aa-8726-7aa38031fca2",
+                  "fullName": "Testing/sample-app",
+                  "type": "azureReposGit"
+                },
+                "refName": "refs/heads/main",
+                "version": "06b466e5bae4d00c5fc101e27338a3cae6fa652f"
+              }
+            }
+          },
+          "tags": [],
+          "id": 16,
+          "name": "20261201.5"
+        },
+        "error": null
+      }
+    }
+  },
+  "scenarioName": "get_pipeline_run--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

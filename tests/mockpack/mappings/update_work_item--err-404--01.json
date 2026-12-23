@@ -1,0 +1,52 @@
+{
+  "name": "update_work_item err-404 step 1",
+  "priority": 5,
+  "request": {
+    "method": "PATCH",
+    "urlPath": "/example-org/Testing/_apis/wit/workitems/999999",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "jsonBody": {
+      "$id": "1",
+      "innerException": null,
+      "message": "TF401232: Work item 999999 does not exist, or you do not have permissions to read it.",
+      "typeName": "Microsoft.TeamFoundation.WorkItemTracking.Server.WorkItemUnauthorizedAccessException, Microsoft.TeamFoundation.WorkItemTracking.Server",
+      "typeKey": "WorkItemUnauthorizedAccessException",
+      "errorCode": 0,
+      "eventId": 3200
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "update_work_item",
+      "case": "err-404",
+      "step": 1,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json-patch+json"
+        },
+        "request_body": "[{\"op\": \"add\", \"path\": \"/fields/System.Title\", \"value\": \"x\"}]"
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "update_work_item--err-404",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

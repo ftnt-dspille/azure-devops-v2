@@ -1,0 +1,42 @@
+{
+  "name": "update_user_access ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "PATCH",
+    "urlPath": "/example-org/_apis/userentitlements/04e2e36d-e914-5863-a459-6a12d1f49ebb",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1-preview.3"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "jsonBody": {
+      "isSuccess": true,
+      "operationResults": [
+        {
+          "operationResult": {
+            "isSuccess": true,
+            "errors": []
+          }
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "update_user_access",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "derived",
+      "auth": true,
+      "note": "Derived from the Azure DevOps REST API 7.1 reference: the operation changes shared organization state (pipeline runs, service connection authorization, user licenses), so it was not run against the test organization. Step 2 of 2: the entitlement is patched.",
+      "host": "vsaex"
+    }
+  }
+}

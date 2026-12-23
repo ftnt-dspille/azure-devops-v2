@@ -1,0 +1,66 @@
+{
+  "name": "update_repository ok-normal step 2",
+  "priority": 5,
+  "request": {
+    "method": "PATCH",
+    "urlPath": "/example-org/Testing/_apis/git/repositories/cd3eb90f-3622-5dc3-94eb-058c52503c4f",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "id": "cd3eb90f-3622-5dc3-94eb-058c52503c4f",
+      "name": "mockpack-tw-repo-renamed",
+      "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/cd3eb90f-3622-5dc3-94eb-058c52503c4f",
+      "project": {
+        "id": "b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+        "name": "Testing",
+        "url": "{{pack.base_url}}/ado/example-org/_apis/projects/b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+        "state": "wellFormed",
+        "revision": 12,
+        "visibility": "private",
+        "lastUpdateTime": "1970-01-01T18:39:07.76Z"
+      },
+      "size": 0,
+      "remoteUrl": "https://user-a838fe4a@example.com/example-org/Testing/_git/mockpack-tw-repo-renamed",
+      "sshUrl": "user-f7b2af2f@example.com:v3/example-org/Testing/mockpack-tw-repo-renamed",
+      "webUrl": "{{pack.base_url}}/ado/example-org/Testing/_git/mockpack-tw-repo-renamed",
+      "isDisabled": false,
+      "isInMaintenance": false
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "update_repository",
+      "case": "ok-normal",
+      "step": 2,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"name\": \"mockpack-tw-repo-renamed\"}"
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "update_repository--ok-normal",
+  "requiredScenarioState": "step-2",
+  "newScenarioState": "step-3"
+}

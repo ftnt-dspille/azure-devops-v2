@@ -1,0 +1,40 @@
+{
+  "name": "run_pipeline err-404 step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/example-org/Testing/_apis/pipelines/999999/runs",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1-preview.1"
+      }
+    }
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "jsonBody": {
+      "$id": "1",
+      "innerException": null,
+      "message": "Pipeline does not exist or you do not have permission to see it.",
+      "typeName": "Microsoft.Azure.Pipelines.WebApi.PipelineNotFoundException, Microsoft.Azure.Pipelines.WebApi",
+      "typeKey": "PipelineNotFoundException",
+      "errorCode": 0,
+      "eventId": 3000
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "run_pipeline",
+      "case": "err-404",
+      "step": 0,
+      "kind": "error",
+      "provenance": "derived",
+      "auth": true,
+      "note": "Derived from the Azure DevOps REST API 7.1 reference: the operation changes shared organization state (pipeline runs, service connection authorization, user licenses), so it was not run against the test organization.",
+      "host": "ado"
+    }
+  }
+}

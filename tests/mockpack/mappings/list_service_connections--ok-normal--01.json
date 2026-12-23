@@ -1,0 +1,92 @@
+{
+  "name": "list_service_connections ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/serviceendpoint/endpoints",
+    "queryParameters": {
+      "includeFailed": {
+        "equalTo": "true"
+      },
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "count": 1,
+      "value": [
+        {
+          "data": {},
+          "id": "c7638672-083b-57cd-bdb3-930c42d428d3",
+          "name": "example-generic-connection",
+          "type": "generic",
+          "url": "https://example.com",
+          "createdBy": {
+            "displayName": "Example User",
+            "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/a73cc45a-f06d-506d-b08d-071f0263228f",
+            "_links": {
+              "avatar": {
+                "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+              }
+            },
+            "id": "a73cc45a-f06d-506d-b08d-071f0263228f",
+            "uniqueName": "user-66dd6ad2@example.com",
+            "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+            "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+          },
+          "description": "",
+          "authorization": "REDACTED",
+          "isShared": false,
+          "isOutdated": false,
+          "isReady": true,
+          "isDisabled": false,
+          "creationDate": "1970-01-01T18:39:45.72Z",
+          "owner": "Library",
+          "serviceEndpointProjectReferences": [
+            {
+              "projectReference": {
+                "id": "b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+                "name": "Testing"
+              },
+              "name": "example-generic-connection"
+            }
+          ],
+          "serviceManagementReference": null
+        }
+      ]
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "list_service_connections",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "includeFailed": "true",
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "list_service_connections--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

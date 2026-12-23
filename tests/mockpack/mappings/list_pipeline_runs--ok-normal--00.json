@@ -1,0 +1,565 @@
+{
+  "name": "list_pipeline_runs ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/7b5e151a-0dc4-50fd-b691-360f35f13756/oauth2/v2.0/token"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-ms-request-id": "448837cd-a1d7-5739-9e72-4e9219260426"
+    },
+    "jsonBody": {
+      "token_type": "Bearer",
+      "expires_in": 3599,
+      "ext_expires_in": 3599,
+      "access_token": "REDACTED"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "list_pipeline_runs",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/x-www-form-urlencoded"
+        },
+        "request_body": "grant_type=client_credentials&client_id=dad70caa-d6ff-5f0d-91a5-5132280a09d1&client_secret=REDACTED&scope=db58b3cd-5e34-57fb-94d1-f6d802c976ce%2F.default"
+      },
+      "host": "login",
+      "case_meta": {
+        "config": {
+          "server_url": "https://dev.azure.com",
+          "organization": "example-org",
+          "project": "Testing",
+          "auth_type": "Entra ID Service Principal",
+          "tenant_id": "7b5e151a-0dc4-50fd-b691-360f35f13756",
+          "client_id": "dad70caa-d6ff-5f0d-91a5-5132280a09d1",
+          "client_secret": "REDACTED",
+          "api_version": "7.1",
+          "verify_ssl": true
+        },
+        "params": {
+          "pipeline_id": 1,
+          "top": 5
+        },
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "count": 16,
+          "value": [
+            {
+              "_links": {
+                "self": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/16"
+                },
+                "web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=16"
+                },
+                "pipeline.web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+                },
+                "pipeline": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+                }
+              },
+              "templateParameters": {},
+              "pipeline": {
+                "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+                "id": 1,
+                "revision": 1,
+                "name": "sample-app-ci",
+                "folder": "\\"
+              },
+              "state": "completed",
+              "result": "succeeded",
+              "createdDate": "1970-01-01T22:10:10.4025159Z",
+              "finishedDate": "1970-01-01T22:10:24.9014407Z",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/16",
+              "id": 16,
+              "name": "20261201.5"
+            },
+            {
+              "_links": {
+                "self": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/15"
+                },
+                "web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=15"
+                },
+                "pipeline.web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+                },
+                "pipeline": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+                }
+              },
+              "templateParameters": {},
+              "pipeline": {
+                "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+                "id": 1,
+                "revision": 1,
+                "name": "sample-app-ci",
+                "folder": "\\"
+              },
+              "state": "completed",
+              "result": "succeeded",
+              "createdDate": "1970-01-01T22:09:15.8601969Z",
+              "finishedDate": "1970-01-01T22:09:29.4028855Z",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/15",
+              "id": 15,
+              "name": "20261201.4"
+            },
+            {
+              "_links": {
+                "self": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/14"
+                },
+                "web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=14"
+                },
+                "pipeline.web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+                },
+                "pipeline": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+                }
+              },
+              "templateParameters": {},
+              "pipeline": {
+                "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+                "id": 1,
+                "revision": 1,
+                "name": "sample-app-ci",
+                "folder": "\\"
+              },
+              "state": "completed",
+              "result": "succeeded",
+              "createdDate": "1970-01-01T22:05:54.5509208Z",
+              "finishedDate": "1970-01-01T22:07:13.6237117Z",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/14",
+              "id": 14,
+              "name": "20261201.3"
+            },
+            {
+              "_links": {
+                "self": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/13"
+                },
+                "web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=13"
+                },
+                "pipeline.web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+                },
+                "pipeline": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+                }
+              },
+              "templateParameters": {},
+              "pipeline": {
+                "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+                "id": 1,
+                "revision": 1,
+                "name": "sample-app-ci",
+                "folder": "\\"
+              },
+              "state": "completed",
+              "result": "succeeded",
+              "createdDate": "1970-01-01T22:04:45.381058Z",
+              "finishedDate": "1970-01-01T22:05:21.7391475Z",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/13",
+              "id": 13,
+              "name": "20261201.2"
+            },
+            {
+              "_links": {
+                "self": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/12"
+                },
+                "web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=12"
+                },
+                "pipeline.web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+                },
+                "pipeline": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+                }
+              },
+              "templateParameters": {},
+              "pipeline": {
+                "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+                "id": 1,
+                "revision": 1,
+                "name": "sample-app-ci",
+                "folder": "\\"
+              },
+              "state": "completed",
+              "result": "succeeded",
+              "createdDate": "1970-01-01T22:04:23.966442Z",
+              "finishedDate": "1970-01-01T22:04:56.9860153Z",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/12",
+              "id": 12,
+              "name": "20261201.1"
+            },
+            {
+              "_links": {
+                "self": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/11"
+                },
+                "web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=11"
+                },
+                "pipeline.web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+                },
+                "pipeline": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+                }
+              },
+              "templateParameters": {},
+              "pipeline": {
+                "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+                "id": 1,
+                "revision": 1,
+                "name": "sample-app-ci",
+                "folder": "\\"
+              },
+              "state": "completed",
+              "result": "succeeded",
+              "createdDate": "1970-01-01T23:48:41.3771878Z",
+              "finishedDate": "1970-01-01T23:49:04.5213594Z",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/11",
+              "id": 11,
+              "name": "20261129.11"
+            },
+            {
+              "_links": {
+                "self": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/10"
+                },
+                "web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=10"
+                },
+                "pipeline.web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+                },
+                "pipeline": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+                }
+              },
+              "templateParameters": {},
+              "pipeline": {
+                "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+                "id": 1,
+                "revision": 1,
+                "name": "sample-app-ci",
+                "folder": "\\"
+              },
+              "state": "completed",
+              "result": "succeeded",
+              "createdDate": "1970-01-01T19:41:20.4873885Z",
+              "finishedDate": "1970-01-01T19:41:35.9663973Z",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/10",
+              "id": 10,
+              "name": "20261129.10"
+            },
+            {
+              "_links": {
+                "self": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/9"
+                },
+                "web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=9"
+                },
+                "pipeline.web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+                },
+                "pipeline": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+                }
+              },
+              "templateParameters": {},
+              "pipeline": {
+                "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+                "id": 1,
+                "revision": 1,
+                "name": "sample-app-ci",
+                "folder": "\\"
+              },
+              "state": "completed",
+              "result": "succeeded",
+              "createdDate": "1970-01-01T19:11:41.8617246Z",
+              "finishedDate": "1970-01-01T19:14:50.857102Z",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/9",
+              "id": 9,
+              "name": "20261129.9"
+            },
+            {
+              "_links": {
+                "self": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/8"
+                },
+                "web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=8"
+                },
+                "pipeline.web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+                },
+                "pipeline": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+                }
+              },
+              "templateParameters": {},
+              "pipeline": {
+                "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+                "id": 1,
+                "revision": 1,
+                "name": "sample-app-ci",
+                "folder": "\\"
+              },
+              "state": "completed",
+              "result": "succeeded",
+              "createdDate": "1970-01-01T19:09:30.7578647Z",
+              "finishedDate": "1970-01-01T19:09:46.8369031Z",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/8",
+              "id": 8,
+              "name": "20261129.8"
+            },
+            {
+              "_links": {
+                "self": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/7"
+                },
+                "web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=7"
+                },
+                "pipeline.web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+                },
+                "pipeline": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+                }
+              },
+              "templateParameters": {},
+              "pipeline": {
+                "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+                "id": 1,
+                "revision": 1,
+                "name": "sample-app-ci",
+                "folder": "\\"
+              },
+              "state": "completed",
+              "result": "succeeded",
+              "createdDate": "1970-01-01T19:01:30.5543449Z",
+              "finishedDate": "1970-01-01T19:01:43.0261308Z",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/7",
+              "id": 7,
+              "name": "20261129.7"
+            },
+            {
+              "_links": {
+                "self": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/6"
+                },
+                "web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=6"
+                },
+                "pipeline.web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+                },
+                "pipeline": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+                }
+              },
+              "templateParameters": {},
+              "pipeline": {
+                "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+                "id": 1,
+                "revision": 1,
+                "name": "sample-app-ci",
+                "folder": "\\"
+              },
+              "state": "completed",
+              "result": "succeeded",
+              "createdDate": "1970-01-01T19:00:41.3222581Z",
+              "finishedDate": "1970-01-01T19:00:53.324967Z",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/6",
+              "id": 6,
+              "name": "20261129.6"
+            },
+            {
+              "_links": {
+                "self": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/5"
+                },
+                "web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=5"
+                },
+                "pipeline.web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+                },
+                "pipeline": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+                }
+              },
+              "templateParameters": {},
+              "pipeline": {
+                "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+                "id": 1,
+                "revision": 1,
+                "name": "sample-app-ci",
+                "folder": "\\"
+              },
+              "state": "completed",
+              "result": "succeeded",
+              "createdDate": "1970-01-01T18:52:14.156356Z",
+              "finishedDate": "1970-01-01T18:57:20.8509562Z",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/5",
+              "id": 5,
+              "name": "20261129.5"
+            },
+            {
+              "_links": {
+                "self": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/4"
+                },
+                "web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=4"
+                },
+                "pipeline.web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+                },
+                "pipeline": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+                }
+              },
+              "templateParameters": {},
+              "pipeline": {
+                "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+                "id": 1,
+                "revision": 1,
+                "name": "sample-app-ci",
+                "folder": "\\"
+              },
+              "state": "completed",
+              "result": "succeeded",
+              "createdDate": "1970-01-01T18:50:43.0699907Z",
+              "finishedDate": "1970-01-01T18:52:17.0944961Z",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/4",
+              "id": 4,
+              "name": "20261129.4"
+            },
+            {
+              "_links": {
+                "self": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/3"
+                },
+                "web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=3"
+                },
+                "pipeline.web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+                },
+                "pipeline": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+                }
+              },
+              "templateParameters": {},
+              "pipeline": {
+                "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+                "id": 1,
+                "revision": 1,
+                "name": "sample-app-ci",
+                "folder": "\\"
+              },
+              "state": "completed",
+              "result": "succeeded",
+              "createdDate": "1970-01-01T18:48:30.3335467Z",
+              "finishedDate": "1970-01-01T18:52:03.3246638Z",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/3",
+              "id": 3,
+              "name": "20261129.3"
+            },
+            {
+              "_links": {
+                "self": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/2"
+                },
+                "web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=2"
+                },
+                "pipeline.web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+                },
+                "pipeline": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+                }
+              },
+              "templateParameters": {},
+              "pipeline": {
+                "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+                "id": 1,
+                "revision": 1,
+                "name": "sample-app-ci",
+                "folder": "\\"
+              },
+              "state": "completed",
+              "result": "succeeded",
+              "createdDate": "1970-01-01T18:46:43.2854998Z",
+              "finishedDate": "1970-01-01T18:46:58.7736475Z",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/2",
+              "id": 2,
+              "name": "20261129.2"
+            },
+            {
+              "_links": {
+                "self": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/1"
+                },
+                "web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=1"
+                },
+                "pipeline.web": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+                },
+                "pipeline": {
+                  "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+                }
+              },
+              "templateParameters": {},
+              "pipeline": {
+                "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+                "id": 1,
+                "revision": 1,
+                "name": "sample-app-ci",
+                "folder": "\\"
+              },
+              "state": "completed",
+              "result": "succeeded",
+              "createdDate": "1970-01-01T18:39:45.8780161Z",
+              "finishedDate": "1970-01-01T18:40:04.7039946Z",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/1",
+              "id": 1,
+              "name": "20261129.1"
+            }
+          ]
+        },
+        "error": null
+      }
+    }
+  },
+  "scenarioName": "list_pipeline_runs--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

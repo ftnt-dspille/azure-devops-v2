@@ -1,0 +1,83 @@
+{
+  "name": "list_commits ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/git/repositories/sample-app/commits",
+    "queryParameters": {
+      "$top": {
+        "equalTo": "5"
+      },
+      "searchCriteria.itemVersion.version": {
+        "equalTo": "main"
+      },
+      "searchCriteria.itemVersion.versionType": {
+        "equalTo": "branch"
+      },
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "count": 1,
+      "value": [
+        {
+          "commitId": "06b466e5bae4d00c5fc101e27338a3cae6fa652f",
+          "author": {
+            "name": "Example User",
+            "email": "user-66dd6ad2@example.com",
+            "date": "1970-01-01T18:38:49Z"
+          },
+          "committer": {
+            "name": "Example User",
+            "email": "user-66dd6ad2@example.com",
+            "date": "1970-01-01T18:38:49Z"
+          },
+          "comment": "Initial placeholder commit",
+          "changeCounts": {
+            "Add": 3,
+            "Edit": 0,
+            "Delete": 0
+          },
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/06b466e5bae4d00c5fc101e27338a3cae6fa652f",
+          "remoteUrl": "{{pack.base_url}}/ado/example-org/Testing/_git/sample-app/commit/06b466e5bae4d00c5fc101e27338a3cae6fa652f"
+        }
+      ]
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "list_commits",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "$top": "5",
+          "searchCriteria.itemVersion.version": "main",
+          "searchCriteria.itemVersion.versionType": "branch",
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "list_commits--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

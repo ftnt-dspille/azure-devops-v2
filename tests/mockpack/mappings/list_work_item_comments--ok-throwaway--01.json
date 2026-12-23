@@ -1,0 +1,51 @@
+{
+  "name": "list_work_item_comments ok-throwaway step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/wit/workItems/24/comments",
+    "queryParameters": {
+      "$top": {
+        "equalTo": "10"
+      },
+      "api-version": {
+        "equalTo": "7.1-preview.4"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1-preview.4"
+    },
+    "jsonBody": {
+      "totalCount": 0,
+      "count": 0,
+      "comments": []
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "list_work_item_comments",
+      "case": "ok-throwaway",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "$top": "10",
+          "api-version": "7.1-preview.4"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "list_work_item_comments--ok-throwaway",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

@@ -1,0 +1,1238 @@
+{
+  "_about": "Recording plan for mockpack record. $env:NAME values come from a local env file at run time and are never stored.",
+  "data_class": "tenant",
+  "connector_config": {
+    "server_url": "https://dev.azure.com",
+    "organization": "example-org",
+    "project": "Testing",
+    "auth_type": "Entra ID Service Principal",
+    "tenant_id": "$env:M365_TENANT_ID",
+    "client_id": "$env:M365_CLIENT_ID",
+    "client_secret": "$env:M365_CLIENT_SECRET",
+    "api_version": "7.1",
+    "verify_ssl": true
+  },
+  "source": {
+    "vendor": "Azure DevOps Services",
+    "api_version": "7.1",
+    "docs": "https://learn.microsoft.com/rest/api/azure/devops/"
+  },
+  "cases": [
+    {
+      "operation": "list_projects",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "top": 10
+      },
+      "writes": false
+    },
+    {
+      "operation": "list_projects",
+      "case": "err-401",
+      "kind": "error",
+      "variant": "401",
+      "config": {
+        "client_secret": "REDACTED-wrong-on-purpose"
+      },
+      "params": {
+        "top": 1
+      },
+      "note": "Wrong client secret on purpose.",
+      "writes": false
+    },
+    {
+      "operation": "list_project_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {},
+      "writes": false
+    },
+    {
+      "operation": "list_repositories",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {},
+      "writes": false
+    },
+    {
+      "operation": "list_repositories",
+      "case": "err-404",
+      "kind": "error",
+      "variant": "404",
+      "params": {
+        "project": "no-such-project"
+      },
+      "note": "A project that does not exist answers 404 ProjectDoesNotExistWithNameException.",
+      "writes": false
+    },
+    {
+      "operation": "list_repository_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {},
+      "writes": false
+    },
+    {
+      "operation": "list_branches",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "top": 20
+      },
+      "writes": false
+    },
+    {
+      "operation": "list_branches",
+      "case": "ok-empty",
+      "kind": "success",
+      "variant": "empty",
+      "params": {
+        "repository_id": "Testing"
+      },
+      "note": "An empty repository has no branches.",
+      "writes": false
+    },
+    {
+      "operation": "list_branches",
+      "case": "err-404",
+      "kind": "error",
+      "variant": "404",
+      "params": {
+        "repository_id": "no-such-repo"
+      },
+      "writes": false
+    },
+    {
+      "operation": "list_branch_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app"
+      },
+      "writes": false
+    },
+    {
+      "operation": "list_commits",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "branch": "main",
+        "top": 5
+      },
+      "writes": false
+    },
+    {
+      "operation": "get_commit",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "commit_id": "43bdd0c218d8d8c9736824d9688fc2a4adde8dbe"
+      },
+      "writes": false
+    },
+    {
+      "operation": "get_commit",
+      "case": "err-404",
+      "kind": "error",
+      "variant": "404",
+      "params": {
+        "repository_id": "sample-app",
+        "commit_id": "0000000000000000000000000000000000000001"
+      },
+      "writes": false
+    },
+    {
+      "operation": "get_file_from_repository",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "branch": "main",
+        "path": "/README.md"
+      },
+      "writes": false
+    },
+    {
+      "operation": "get_file_from_repository",
+      "case": "err-404",
+      "kind": "error",
+      "variant": "404",
+      "params": {
+        "repository_id": "sample-app",
+        "branch": "main",
+        "path": "/no-such-file.md"
+      },
+      "writes": false
+    },
+    {
+      "operation": "list_pull_requests",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "status": "all",
+        "top": 5
+      },
+      "writes": false
+    },
+    {
+      "operation": "list_pull_requests",
+      "case": "ok-empty",
+      "kind": "success",
+      "variant": "empty",
+      "params": {
+        "repository_id": "Testing",
+        "status": "all"
+      },
+      "writes": false
+    },
+    {
+      "operation": "get_pull_requests_by_id",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "pull_request_id": 11
+      },
+      "writes": false
+    },
+    {
+      "operation": "get_pull_requests_by_id",
+      "case": "err-404",
+      "kind": "error",
+      "variant": "404",
+      "params": {
+        "pull_request_id": 999999
+      },
+      "writes": false
+    },
+    {
+      "operation": "list_pull_request_commits",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "pull_request_id": 11
+      },
+      "writes": false
+    },
+    {
+      "operation": "list_pull_request_reviewers",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "pull_request_id": 11
+      },
+      "writes": false
+    },
+    {
+      "operation": "list_pull_request_comment",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "pull_request_id": 11
+      },
+      "writes": false
+    },
+    {
+      "operation": "list_pull_request_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app"
+      },
+      "writes": false
+    },
+    {
+      "operation": "list_pipelines",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "top": 10
+      },
+      "writes": false
+    },
+    {
+      "operation": "list_pipeline_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {},
+      "writes": false
+    },
+    {
+      "operation": "list_pipeline_runs",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "pipeline_id": 1,
+        "top": 5
+      },
+      "writes": false
+    },
+    {
+      "operation": "list_pipeline_run_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "pipeline_id": 1
+      },
+      "writes": false
+    },
+    {
+      "operation": "get_pipeline_run",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "pipeline_id": 1,
+        "run_id": 16
+      },
+      "writes": false
+    },
+    {
+      "operation": "get_pipeline_run",
+      "case": "err-404",
+      "kind": "error",
+      "variant": "404",
+      "params": {
+        "pipeline_id": 1,
+        "run_id": 999999
+      },
+      "writes": false
+    },
+    {
+      "operation": "list_service_connections",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {},
+      "writes": false
+    },
+    {
+      "operation": "list_service_connection_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {},
+      "writes": false
+    },
+    {
+      "operation": "list_users",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "top": 10
+      },
+      "writes": false
+    },
+    {
+      "operation": "list_user_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {},
+      "writes": false
+    },
+    {
+      "operation": "list_wiki_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {},
+      "writes": false
+    },
+    {
+      "operation": "get_wiki_page",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "wiki_id": "sample-wiki",
+        "path": "/Example-Runbook"
+      },
+      "writes": false
+    },
+    {
+      "operation": "get_wiki_page",
+      "case": "err-404",
+      "kind": "error",
+      "variant": "404",
+      "params": {
+        "wiki_id": "sample-wiki",
+        "path": "/No-Such-Page"
+      },
+      "writes": false
+    },
+    {
+      "operation": "list_work_item_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {},
+      "note": "WIQL queries travel as POST; the guard needs writes true, but the call is read-only.",
+      "writes": true,
+      "throwaway_ids": [
+        "wit/wiql"
+      ]
+    },
+    {
+      "operation": "list_work_item_type_options",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {},
+      "writes": false
+    },
+    {
+      "operation": "get_work_item",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "work_item_id": 23
+      },
+      "writes": false
+    },
+    {
+      "operation": "get_work_item",
+      "case": "err-404",
+      "kind": "error",
+      "variant": "404",
+      "params": {
+        "work_item_id": 999999
+      },
+      "writes": false
+    },
+    {
+      "operation": "list_work_item_comments",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "work_item_id": 23,
+        "top": 10
+      },
+      "writes": false
+    },
+    {
+      "operation": "query_work_items",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "wiql": "Select [System.Id] From WorkItems Where [System.Id] = 23",
+        "top": 5
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "wit/wiql"
+      ]
+    },
+    {
+      "operation": "query_work_items",
+      "case": "ok-empty",
+      "kind": "success",
+      "variant": "empty",
+      "params": {
+        "wiql": "Select [System.Id] From WorkItems Where [System.Id] = 999999",
+        "top": 5
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "wit/wiql"
+      ]
+    },
+    {
+      "operation": "query_work_items",
+      "case": "err-400",
+      "kind": "error",
+      "variant": "400",
+      "params": {
+        "wiql": "Select From Where"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "wit/wiql"
+      ]
+    },
+    {
+      "operation": "list_audit_log",
+      "case": "err-403",
+      "kind": "error",
+      "variant": "permission",
+      "params": {
+        "start_time": "2026-01-01T00:00:00Z",
+        "end_time": "2026-01-02T00:00:00Z",
+        "top": 5
+      },
+      "note": "The audit log needs the organization level \"View audit log\" permission, which the service principal lacks (403).",
+      "writes": false
+    },
+    {
+      "operation": "execute_an_api_request",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "method": "GET",
+        "endpoint": "/_apis/projects",
+        "query_params": {
+          "api-version": "7.1",
+          "$top": 2
+        }
+      },
+      "writes": false
+    },
+    {
+      "operation": "execute_an_api_request",
+      "case": "err-404",
+      "kind": "error",
+      "variant": "404",
+      "params": {
+        "method": "GET",
+        "endpoint": "/_apis/git/repositories/30afe981-1909-5866-adce-78891f2ba6c6",
+        "query_params": {
+          "api-version": "7.1"
+        }
+      },
+      "writes": false
+    },
+    {
+      "operation": "create_repository",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "name": "mockpack-tw-repo"
+      },
+      "note": "Needs the Git \"Create repository\" permission at project scope. Throwaway repository.",
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "create_repository",
+      "case": "err-409",
+      "kind": "error",
+      "variant": "409",
+      "params": {
+        "name": "mockpack-tw-repo"
+      },
+      "note": "A repository with that name exists: 409 GitRepositoryNameAlreadyExistsException.",
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "create_branch",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "branch": "mockpack-tw-branch",
+        "source_branch": "main"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "create_branch",
+      "case": "ok-already-exists",
+      "kind": "success",
+      "variant": "already-exists",
+      "params": {
+        "repository_id": "sample-app",
+        "branch": "mockpack-tw-branch",
+        "source_branch": "main"
+      },
+      "note": "The branch already exists: the connector reports success.",
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "create_new_file_in_repository",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "branch": "mockpack-tw-branch",
+        "commit_message": "Add file",
+        "file_path": "/docs/tw.md",
+        "content": "hello"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "create_new_file_in_repository",
+      "case": "err-400",
+      "kind": "error",
+      "variant": "400",
+      "params": {
+        "repository_id": "sample-app",
+        "branch": "mockpack-tw-branch",
+        "commit_message": "Add file",
+        "file_path": "/docs/tw.md",
+        "content": "hello"
+      },
+      "note": "The file already exists on the branch.",
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "update_file_in_repository",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "branch": "mockpack-tw-branch",
+        "commit_message": "Edit file",
+        "file_path": "/docs/tw.md",
+        "content": "hello again"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "push_repository",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "branch": "mockpack-tw-branch",
+        "commit_message": "Push files",
+        "files": {
+          "docs/push.md": "pushed"
+        }
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "delete_existing_file_in_repository",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "branch": "mockpack-tw-branch",
+        "commit_message": "Remove file",
+        "file_path": "/docs/push.md"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "create_pull_request",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "source_branch": "mockpack-tw-branch",
+        "target_branch": "main",
+        "title": "mockpack throwaway PR",
+        "description": "throwaway"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "create_work_item",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "work_item_type": "Issue",
+        "title": "mockpack throwaway issue",
+        "description": "throwaway",
+        "fields": {
+          "System.Tags": "mockpack"
+        }
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "list_pull_request_reviewers",
+      "case": "ok-throwaway",
+      "kind": "success",
+      "variant": "throwaway",
+      "params": {
+        "repository_id": "sample-app",
+        "pull_request_id": 14
+      },
+      "writes": false
+    },
+    {
+      "operation": "create_pull_request_comment",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "pull_request_id": 14,
+        "content": "mockpack throwaway comment"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "list_pull_request_comment",
+      "case": "ok-throwaway",
+      "kind": "success",
+      "variant": "throwaway",
+      "params": {
+        "repository_id": "sample-app",
+        "pull_request_id": 14
+      },
+      "writes": false
+    },
+    {
+      "operation": "update_pull_request",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "pull_request_id": 14,
+        "title": "mockpack throwaway PR (abandoned)",
+        "status": "abandoned"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "add_pull_request_reviewer",
+      "case": "err-400",
+      "kind": "error",
+      "variant": "400",
+      "params": {
+        "repository_id": "sample-app",
+        "pull_request_id": 14,
+        "reviewer": "$env:MC_ADO_USER_ID2"
+      },
+      "note": "An abandoned pull request cannot be edited: TF401181.",
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "update_pull_request",
+      "case": "err-404",
+      "kind": "error",
+      "variant": "404",
+      "params": {
+        "repository_id": "sample-app",
+        "pull_request_id": 999999,
+        "title": "x"
+      },
+      "note": "Unknown pull request.",
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "update_work_item",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "work_item_id": 24,
+        "fields": {
+          "System.Title": "mockpack throwaway issue (updated)"
+        }
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "update_work_item",
+      "case": "err-404",
+      "kind": "error",
+      "variant": "404",
+      "params": {
+        "work_item_id": 999999,
+        "fields": {
+          "System.Title": "x"
+        }
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "add_work_item_comment",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "work_item_id": 24,
+        "text": "mockpack throwaway comment"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "add_work_item_comment",
+      "case": "err-5xx",
+      "kind": "error",
+      "variant": "5xx",
+      "params": {
+        "work_item_id": 999999,
+        "text": "x"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "list_work_item_comments",
+      "case": "ok-throwaway",
+      "kind": "success",
+      "variant": "throwaway",
+      "params": {
+        "work_item_id": 24,
+        "top": 10
+      },
+      "writes": false
+    },
+    {
+      "operation": "create_or_update_wiki_page",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "wiki_id": "sample-wiki",
+        "path": "/Mockpack-Throwaway",
+        "content": "# throwaway"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "execute_an_api_request",
+      "case": "ok-delete-work-item",
+      "kind": "success",
+      "variant": "delete-work-item",
+      "params": {
+        "method": "DELETE",
+        "endpoint": "/Testing/_apis/wit/workitems/24",
+        "query_params": {
+          "api-version": "7.1"
+        }
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "create_merge_request",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "parents": "43bdd0c218d8d8c9736824d9688fc2a4adde8dbe,95f13b8bac0d6ae70f53bac279938c20f5c644dc",
+        "comment": "mockpack throwaway merge"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "delete_branch",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "branch": "mockpack-tw-branch"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "delete_branch",
+      "case": "err-refusal",
+      "kind": "error",
+      "variant": "refusal",
+      "params": {
+        "repository_id": "sample-app",
+        "branch": "mockpack-tw-branch"
+      },
+      "note": "The branch is already deleted: the connector looks it up first and refuses locally.",
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "update_repository",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "mockpack-tw-repo",
+        "name": "mockpack-tw-repo-renamed"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "run_pipeline",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "pipeline_id": 1,
+        "branch": "main"
+      },
+      "note": "Starts a run of the sample pipeline; no hosted agent is needed to queue it.",
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "revoke_service_connection_pipeline_access",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "service_connection_id": "$env:MC_ADO_SVC",
+        "authorized": false
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "update_user_access",
+      "case": "err-403",
+      "kind": "error",
+      "variant": "permission",
+      "params": {
+        "user": "$env:MC_ADO_USER_ID",
+        "access_level": "express"
+      },
+      "note": "Changing user access needs the organization level \"Manage users\" permission (Project Collection Administrators), which the service principal lacks.",
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "create_branch",
+      "case": "ok-second",
+      "kind": "success",
+      "variant": "second",
+      "params": {
+        "repository_id": "sample-app",
+        "branch": "mockpack-tw-branch2",
+        "source_branch": "main"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "create_new_file_in_repository",
+      "case": "ok-second",
+      "kind": "success",
+      "variant": "second",
+      "params": {
+        "repository_id": "sample-app",
+        "branch": "mockpack-tw-branch2",
+        "commit_message": "Add file",
+        "file_path": "/docs/tw2.md",
+        "content": "hello"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "create_pull_request",
+      "case": "ok-second",
+      "kind": "success",
+      "variant": "second",
+      "params": {
+        "repository_id": "sample-app",
+        "source_branch": "mockpack-tw-branch2",
+        "target_branch": "main",
+        "title": "mockpack throwaway PR 2",
+        "description": "throwaway",
+        "is_draft": true
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "add_pull_request_reviewer",
+      "case": "ok-normal",
+      "kind": "success",
+      "variant": "normal",
+      "params": {
+        "repository_id": "sample-app",
+        "pull_request_id": 15,
+        "reviewer": "$env:MC_ADO_USER_ID2",
+        "is_required": false
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "list_pull_request_reviewers",
+      "case": "ok-second",
+      "kind": "success",
+      "variant": "second",
+      "params": {
+        "repository_id": "sample-app",
+        "pull_request_id": 15
+      },
+      "writes": false
+    },
+    {
+      "operation": "update_pull_request",
+      "case": "ok-abandon",
+      "kind": "success",
+      "variant": "abandon",
+      "params": {
+        "repository_id": "sample-app",
+        "pull_request_id": 15,
+        "status": "abandoned"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    },
+    {
+      "operation": "delete_branch",
+      "case": "ok-second",
+      "kind": "success",
+      "variant": "second",
+      "params": {
+        "repository_id": "sample-app",
+        "branch": "mockpack-tw-branch2"
+      },
+      "writes": true,
+      "throwaway_ids": [
+        "_apis/wiki/",
+        "_apis/wit/workitems",
+        "_apis/wit/workItems",
+        "_apis/git/repositories",
+        "mockpack-tw-repo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "create_pull_request_comment ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/example-org/Testing/_apis/git/repositories/sample-app/pullRequests/14/threads",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "pullRequestThreadContext": null,
+      "id": 100,
+      "publishedDate": "1970-01-01T15:58:34.83Z",
+      "lastUpdatedDate": "1970-01-01T15:58:34.83Z",
+      "comments": [
+        {
+          "id": 1,
+          "parentCommentId": 0,
+          "author": {
+            "displayName": "example-app",
+            "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "_links": {
+              "avatar": {
+                "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+              }
+            },
+            "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "uniqueName": "",
+            "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+            "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+          },
+          "content": "mockpack throwaway comment",
+          "publishedDate": "1970-01-01T15:58:34.83Z",
+          "lastUpdatedDate": "1970-01-01T15:58:34.83Z",
+          "lastContentUpdatedDate": "1970-01-01T15:58:34.83Z",
+          "commentType": "text",
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/14/threads/100/comments/1"
+            },
+            "repository": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+            },
+            "threads": {
+              "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/14/threads/100"
+            },
+            "pullRequests": {
+              "href": "{{pack.base_url}}/ado/example-org/_apis/git/pullRequests/14"
+            }
+          }
+        }
+      ],
+      "status": "active",
+      "threadContext": null,
+      "properties": null,
+      "identities": null,
+      "isDeleted": false,
+      "_links": {
+        "self": {
+          "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/14/threads/100"
+        },
+        "repository": {
+          "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+        }
+      }
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_pull_request_comment",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"comments\": [{\"parentCommentId\": 0, \"content\": \"mockpack throwaway comment\", \"commentType\": 1}], \"status\": 1}"
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "create_pull_request_comment--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

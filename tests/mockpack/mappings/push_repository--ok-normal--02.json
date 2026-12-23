@@ -1,0 +1,118 @@
+{
+  "name": "push_repository ok-normal step 2",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/git/repositories/sample-app/items",
+    "queryParameters": {
+      "recursionLevel": {
+        "equalTo": "full"
+      },
+      "versionDescriptor.version": {
+        "equalTo": "mockpack-tw-branch"
+      },
+      "versionDescriptor.versionType": {
+        "equalTo": "branch"
+      },
+      "scopePath": {
+        "equalTo": "/"
+      },
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "count": 7,
+      "value": [
+        {
+          "objectId": "0274c58dbec367a730672cb008ca35437650146d",
+          "gitObjectType": "tree",
+          "commitId": "1368f21425bd44d3cff6b21d62699827b357127c",
+          "path": "/",
+          "isFolder": true,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/items?path=%2F&versionType=Branch&version=mockpack-tw-branch&versionOptions=None"
+        },
+        {
+          "objectId": "c3719705491ee525cce25aad60950fc84470e064",
+          "gitObjectType": "blob",
+          "commitId": "1368f21425bd44d3cff6b21d62699827b357127c",
+          "path": "/README.md",
+          "url": "{{pack.base_url}}/ado/example-org/Testing/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/items//README.md?versionType=Branch&version=mockpack-tw-branch&versionOptions=None"
+        },
+        {
+          "objectId": "378a572136cd90e966f7e3a34c3516051055f2ab",
+          "gitObjectType": "blob",
+          "commitId": "1368f21425bd44d3cff6b21d62699827b357127c",
+          "path": "/azure-pipelines.yml",
+          "url": "{{pack.base_url}}/ado/example-org/Testing/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/items//azure-pipelines.yml?versionType=Branch&version=mockpack-tw-branch&versionOptions=None"
+        },
+        {
+          "objectId": "66873c6ad1a3ba4bec439ee4c57da823ca2ce9dc",
+          "gitObjectType": "tree",
+          "commitId": "1368f21425bd44d3cff6b21d62699827b357127c",
+          "path": "/docs",
+          "isFolder": true,
+          "url": "{{pack.base_url}}/ado/example-org/Testing/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/items//docs?versionType=Branch&version=mockpack-tw-branch&versionOptions=None"
+        },
+        {
+          "objectId": "5fc3a27876f4d94b666562d74b62627d33879aa1",
+          "gitObjectType": "blob",
+          "commitId": "1368f21425bd44d3cff6b21d62699827b357127c",
+          "path": "/docs/tw.md",
+          "url": "{{pack.base_url}}/ado/example-org/Testing/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/items//docs/tw.md?versionType=Branch&version=mockpack-tw-branch&versionOptions=None"
+        },
+        {
+          "objectId": "c0770f8421725983d7fc95035b2883a5c864dccd",
+          "gitObjectType": "tree",
+          "commitId": "1368f21425bd44d3cff6b21d62699827b357127c",
+          "path": "/src",
+          "isFolder": true,
+          "url": "{{pack.base_url}}/ado/example-org/Testing/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/items//src?versionType=Branch&version=mockpack-tw-branch&versionOptions=None"
+        },
+        {
+          "objectId": "a2565cdf04513fb2cf94360a4401f74da5faf08c",
+          "gitObjectType": "blob",
+          "commitId": "1368f21425bd44d3cff6b21d62699827b357127c",
+          "path": "/src/app.py",
+          "url": "{{pack.base_url}}/ado/example-org/Testing/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/items//src/app.py?versionType=Branch&version=mockpack-tw-branch&versionOptions=None"
+        }
+      ]
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "push_repository",
+      "case": "ok-normal",
+      "step": 2,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "recursionLevel": "full",
+          "versionDescriptor.version": "mockpack-tw-branch",
+          "versionDescriptor.versionType": "branch",
+          "scopePath": "/",
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "push_repository--ok-normal",
+  "requiredScenarioState": "step-2",
+  "newScenarioState": "step-3"
+}

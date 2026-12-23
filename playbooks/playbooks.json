@@ -9,7 +9,7 @@
   "data": [
     {
       "@type": "WorkflowCollection",
-      "name": "Sample - Azure DevOps v2 - 3.1.1",
+      "name": "Sample - Azure DevOps v2 - 3.1.2",
       "description": "Use-case playbooks for the \"Azure DevOps v2\" connector: turning an incident into a work item, gating on pull request review, and revoking a service connection's pipeline access. Clone these into your own collection before editing.",
       "visible": true,
       "image": null,
@@ -142,7 +142,7 @@
                   "description": "{{ vars.incident_description }}"
                 },
                 "mock_result": "{\n  \"data\": {\n    \"id\": 3,\n    \"rev\": 1,\n    \"fields\": {\n      \"System.Title\": \"Example incident follow-up\",\n      \"System.WorkItemType\": \"Issue\",\n      \"System.State\": \"To Do\"\n    }\n  },\n  \"status\": \"success\",\n  \"message\": \"\",\n  \"operation\": \"create_work_item\"\n}",
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Create Work Item",
                 "step_variables": [],
@@ -196,7 +196,7 @@
                   "text": "Linked from a FortiSOAR incident: {{ vars.incident_title }}"
                 },
                 "mock_result": "{\n  \"data\": {\n    \"id\": 4,\n    \"text\": \"Linked from a FortiSOAR incident\"\n  },\n  \"status\": \"success\",\n  \"message\": \"\",\n  \"operation\": \"add_work_item_comment\"\n}",
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Add Work Item Comment",
                 "step_variables": [],
@@ -222,7 +222,7 @@
                   "work_item_id": "{{ vars.steps.Create_Work_Item.data.id }}"
                 },
                 "mock_result": "{\n  \"data\": {\n    \"id\": 3,\n    \"rev\": 1,\n    \"fields\": {\n      \"System.Title\": \"Example incident follow-up\",\n      \"System.State\": \"To Do\"\n    }\n  },\n  \"status\": \"success\",\n  \"message\": \"\",\n  \"operation\": \"get_work_item\"\n}",
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Get Work Item",
                 "step_variables": [],
@@ -475,7 +475,7 @@
                   "pull_request_id": "{{ vars.input.params.pull_request_id }}"
                 },
                 "mock_result": "{\n  \"data\": {\n    \"count\": 1,\n    \"value\": [\n      {\n        \"displayName\": \"Example Reviewer\",\n        \"vote\": 0,\n        \"isRequired\": false\n      }\n    ]\n  },\n  \"status\": \"success\",\n  \"message\": \"\",\n  \"operation\": \"list_pull_request_reviewers\"\n}",
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "List Pull Request Reviewers",
                 "step_variables": [],
@@ -545,7 +545,7 @@
                   "content": "FortiSOAR review gate: this pull request needs an approving review before it merges."
                 },
                 "mock_result": "{\n  \"data\": {\n    \"count\": 1,\n    \"value\": [\n      {\n        \"id\": 9,\n        \"content\": \"FortiSOAR review gate\"\n      }\n    ]\n  },\n  \"status\": \"success\",\n  \"message\": \"\",\n  \"operation\": \"create_pull_request_comment\"\n}",
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Create Pull Request Comment",
                 "step_variables": [],
@@ -754,7 +754,7 @@
                   "type": "generic"
                 },
                 "mock_result": "{\n  \"data\": {\n    \"count\": 1,\n    \"value\": [\n      {\n        \"id\": \"00000000-0000-0000-0000-000000000001\",\n        \"name\": \"example-generic-connection\",\n        \"type\": \"generic\"\n      }\n    ]\n  },\n  \"status\": \"success\",\n  \"message\": \"\",\n  \"operation\": \"list_service_connections\"\n}",
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "List Service Connections",
                 "step_variables": [],
@@ -807,7 +807,7 @@
                   "authorized": false
                 },
                 "mock_result": "{\n  \"data\": {\n    \"allPipelines\": {\n      \"authorized\": false\n    }\n  },\n  \"status\": \"success\",\n  \"message\": \"\",\n  \"operation\": \"revoke_service_connection_pipeline_access\"\n}",
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Revoke Service Connection Pipeline Access",
                 "step_variables": [],
@@ -1066,7 +1066,7 @@
                   "reviewer": "{{ vars.input.params.reviewer }}",
                   "is_required": "{{ vars.input.params.is_required }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Add Pull Request Reviewer",
                 "step_variables": [],
@@ -1270,7 +1270,7 @@
                   "branch": "{{ vars.input.params.branch }}",
                   "source_branch": "{{ vars.input.params.source_branch }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Create Branch",
                 "step_variables": [],
@@ -1474,7 +1474,7 @@
                   "parents": "{{ vars.input.params.parents }}",
                   "comment": "{{ vars.input.params.comment }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Create Merge Commit",
                 "step_variables": [],
@@ -1698,7 +1698,7 @@
                   "file_path": "{{ vars.input.params.file_path }}",
                   "content": "{{ vars.input.params.content }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Create File In Repository",
                 "step_variables": [],
@@ -1902,7 +1902,7 @@
                   "path": "{{ vars.input.params.path }}",
                   "content": "{{ vars.input.params.content }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Create Or Update Wiki Page",
                 "step_variables": [],
@@ -2146,7 +2146,7 @@
                   "reviewers": "{{ vars.input.params.reviewers }}",
                   "is_draft": "{{ vars.input.params.is_draft }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Create Pull Request",
                 "step_variables": [],
@@ -2330,7 +2330,7 @@
                   "project": "{{ vars.input.params.project }}",
                   "name": "{{ vars.input.params.name }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Create Repository",
                 "step_variables": [],
@@ -2524,7 +2524,7 @@
                   "repository_id": "{{ vars.input.params.repository_id }}",
                   "branch": "{{ vars.input.params.branch }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Delete Branch",
                 "step_variables": [],
@@ -2738,7 +2738,7 @@
                   "commit_message": "{{ vars.input.params.commit_message }}",
                   "file_path": "{{ vars.input.params.file_path }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Delete File In Repository",
                 "step_variables": [],
@@ -2952,7 +2952,7 @@
                   "payload": "{{ vars.input.params.payload }}",
                   "content_type": "{{ vars.input.params.content_type }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Execute API Request",
                 "step_variables": [],
@@ -3146,7 +3146,7 @@
                   "repository_id": "{{ vars.input.params.repository_id }}",
                   "commit_id": "{{ vars.input.params.commit_id }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Get Commit",
                 "step_variables": [],
@@ -3350,7 +3350,7 @@
                   "branch": "{{ vars.input.params.branch }}",
                   "path": "{{ vars.input.params.path }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Get File From Repository",
                 "step_variables": [],
@@ -3544,7 +3544,7 @@
                   "pipeline_id": "{{ vars.input.params.pipeline_id }}",
                   "run_id": "{{ vars.input.params.run_id }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Get Pipeline Run",
                 "step_variables": [],
@@ -3728,7 +3728,7 @@
                   "project": "{{ vars.input.params.project }}",
                   "pull_request_id": "{{ vars.input.params.pull_request_id }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Get Pull Request",
                 "step_variables": [],
@@ -3922,7 +3922,7 @@
                   "wiki_id": "{{ vars.input.params.wiki_id }}",
                   "path": "{{ vars.input.params.path }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Get Wiki Page",
                 "step_variables": [],
@@ -4126,7 +4126,7 @@
                   "top": "{{ vars.input.params.top }}",
                   "action_ids": "{{ vars.input.params.action_ids }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "List Audit Log",
                 "step_variables": [],
@@ -4330,7 +4330,7 @@
                   "filter_contains": "{{ vars.input.params.filter_contains }}",
                   "top": "{{ vars.input.params.top }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "List Branches",
                 "step_variables": [],
@@ -4534,7 +4534,7 @@
                   "branch": "{{ vars.input.params.branch }}",
                   "top": "{{ vars.input.params.top }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "List Commits",
                 "step_variables": [],
@@ -4728,7 +4728,7 @@
                   "pipeline_id": "{{ vars.input.params.pipeline_id }}",
                   "top": "{{ vars.input.params.top }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "List Pipeline Runs",
                 "step_variables": [],
@@ -4912,7 +4912,7 @@
                   "project": "{{ vars.input.params.project }}",
                   "top": "{{ vars.input.params.top }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "List Pipelines",
                 "step_variables": [],
@@ -5096,7 +5096,7 @@
                   "top": "{{ vars.input.params.top }}",
                   "state_filter": "{{ vars.input.params.state_filter }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "List Projects",
                 "step_variables": [],
@@ -5300,7 +5300,7 @@
                   "pull_request_id": "{{ vars.input.params.pull_request_id }}",
                   "thread_id": "{{ vars.input.params.thread_id }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "List Pull Request Comments",
                 "step_variables": [],
@@ -5494,7 +5494,7 @@
                   "repository_id": "{{ vars.input.params.repository_id }}",
                   "pull_request_id": "{{ vars.input.params.pull_request_id }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "List Pull Request Commits",
                 "step_variables": [],
@@ -5698,7 +5698,7 @@
                   "status": "{{ vars.input.params.status }}",
                   "top": "{{ vars.input.params.top }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "List Pull Requests",
                 "step_variables": [],
@@ -5872,7 +5872,7 @@
                 "params": {
                   "project": "{{ vars.input.params.project }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "List Repositories",
                 "step_variables": [],
@@ -6046,7 +6046,7 @@
                 "params": {
                   "top": "{{ vars.input.params.top }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "List Users",
                 "step_variables": [],
@@ -6240,7 +6240,7 @@
                   "work_item_id": "{{ vars.input.params.work_item_id }}",
                   "top": "{{ vars.input.params.top }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "List Work Item Comments",
                 "step_variables": [],
@@ -6454,7 +6454,7 @@
                   "commit_message": "{{ vars.input.params.commit_message }}",
                   "files": "{{ vars.input.params.files }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Push Files To Repository",
                 "step_variables": [],
@@ -6648,7 +6648,7 @@
                   "wiql": "{{ vars.input.params.wiql }}",
                   "top": "{{ vars.input.params.top }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Query Work Items",
                 "step_variables": [],
@@ -6852,7 +6852,7 @@
                   "branch": "{{ vars.input.params.branch }}",
                   "variables": "{{ vars.input.params.variables }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Run Pipeline",
                 "step_variables": [],
@@ -7086,7 +7086,7 @@
                   "content": "{{ vars.input.params.content }}",
                   "operation": "{{ vars.input.params.operation }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Update File In Repository",
                 "step_variables": [],
@@ -7320,7 +7320,7 @@
                   "status": "{{ vars.input.params.status }}",
                   "is_draft": "{{ vars.input.params.is_draft }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Update Pull Request",
                 "step_variables": [],
@@ -7524,7 +7524,7 @@
                   "name": "{{ vars.input.params.name }}",
                   "is_disabled": "{{ vars.input.params.is_disabled }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Update Repository",
                 "step_variables": [],
@@ -7708,7 +7708,7 @@
                   "user": "{{ vars.input.params.user }}",
                   "access_level": "{{ vars.input.params.access_level }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Update User Access",
                 "step_variables": [],
@@ -7902,7 +7902,7 @@
                   "work_item_id": "{{ vars.input.params.work_item_id }}",
                   "fields": "{{ vars.input.params.fields }}"
                 },
-                "version": "3.1.1",
+                "version": "3.1.2",
                 "name": "Azure DevOps v2",
                 "operationTitle": "Update Work Item",
                 "step_variables": [],

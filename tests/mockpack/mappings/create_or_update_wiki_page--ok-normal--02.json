@@ -1,0 +1,61 @@
+{
+  "name": "create_or_update_wiki_page ok-normal step 2",
+  "priority": 5,
+  "request": {
+    "method": "PUT",
+    "urlPath": "/example-org/Testing/_apis/wiki/wikis/sample-wiki/pages",
+    "queryParameters": {
+      "path": {
+        "equalTo": "/Mockpack-Throwaway"
+      },
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 201,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1",
+      "etag": "\"acf16d0c9ba1d92d9dd8f1f4c34d80ed19c98a23\""
+    },
+    "jsonBody": {
+      "path": "/Mockpack-Throwaway",
+      "order": 1,
+      "gitItemPath": "/Mockpack%2DThrowaway.md",
+      "subPages": [],
+      "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wiki/wikis/e191f9c3-8cba-5d4e-b6cb-ae7ab362860c/pages/%2FMockpack-Throwaway",
+      "remoteUrl": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_wiki/wikis/e191f9c3-8cba-5d4e-b6cb-ae7ab362860c?pagePath=%2FMockpack-Throwaway",
+      "id": 5,
+      "content": "# throwaway"
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_or_update_wiki_page",
+      "case": "ok-normal",
+      "step": 2,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "path": "/Mockpack-Throwaway",
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"content\": \"# throwaway\"}"
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "create_or_update_wiki_page--ok-normal",
+  "requiredScenarioState": "step-2",
+  "newScenarioState": "step-3"
+}

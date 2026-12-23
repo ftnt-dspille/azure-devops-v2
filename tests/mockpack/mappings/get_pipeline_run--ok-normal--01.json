@@ -1,0 +1,98 @@
+{
+  "name": "get_pipeline_run ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/pipelines/1/runs/16",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "yamlDetails": {
+        "rootYamlFile": {
+          "ref": "refs/heads/main",
+          "yamlFile": "azure-pipelines.yml",
+          "repoAlias": "self"
+        },
+        "expandedYamlUrl": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/build/builds/16/logs/1"
+      },
+      "_links": {
+        "self": {
+          "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/16"
+        },
+        "web": {
+          "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/results?buildId=16"
+        },
+        "pipeline.web": {
+          "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_build/definition?definitionId=1"
+        },
+        "pipeline": {
+          "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1"
+        }
+      },
+      "templateParameters": {},
+      "pipeline": {
+        "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1?revision=1",
+        "id": 1,
+        "revision": 1,
+        "name": "sample-app-ci",
+        "folder": "\\"
+      },
+      "state": "completed",
+      "result": "succeeded",
+      "createdDate": "1970-01-01T22:10:10.4025159Z",
+      "finishedDate": "1970-01-01T22:10:24.9014407Z",
+      "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/pipelines/1/runs/16",
+      "resources": {
+        "repositories": {
+          "self": {
+            "repository": {
+              "id": "364a1782-9e94-54aa-8726-7aa38031fca2",
+              "fullName": "Testing/sample-app",
+              "type": "azureReposGit"
+            },
+            "refName": "refs/heads/main",
+            "version": "06b466e5bae4d00c5fc101e27338a3cae6fa652f"
+          }
+        }
+      },
+      "tags": [],
+      "id": 16,
+      "name": "20261201.5"
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_pipeline_run",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "get_pipeline_run--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

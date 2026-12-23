@@ -1,0 +1,59 @@
+{
+  "name": "list_audit_log ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/_apis/audit/auditlog",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1-preview.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "jsonBody": {
+      "decoratedAuditLogEntries": [
+        {
+          "id": "44970c36-03cb-5370-8aa8-299f5eda1037",
+          "correlationId": "350d81fe-4ae4-5956-b7eb-849400c1773d",
+          "activityId": "0ccd47f1-28b6-5a33-a655-7f66f536d7f9",
+          "actorCUID": "040409c4-6671-5e95-95cf-f7fb337f6fb1",
+          "actorUserId": "040409c4-6671-5e95-95cf-f7fb337f6fb1",
+          "actorDisplayName": "person-00000000",
+          "timestamp": "1970-01-01T00:00:00.0000000+00:00",
+          "scopeType": "organization",
+          "scopeDisplayName": "example-org (Organization)",
+          "scopeId": "e04102db-515b-51a0-a4f7-05ce9233218d",
+          "ipAddress": "198.51.100.1",
+          "userAgent": "Mozilla/5.0",
+          "actionId": "Security.ModifyPermission",
+          "data": {},
+          "details": "Example audit event",
+          "area": "Security",
+          "category": "modify",
+          "categoryDisplayName": "Modify",
+          "actorImageUrl": ""
+        }
+      ],
+      "continuationToken": "",
+      "hasMore": false,
+      "noMoreData": true
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "list_audit_log",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "derived",
+      "auth": true,
+      "note": "Derived from the Azure DevOps audit log reference: the service principal lacks the organization level \"View audit log\" permission, so only the 403 was recorded.",
+      "host": "audit"
+    }
+  }
+}

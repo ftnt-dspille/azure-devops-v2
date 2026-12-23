@@ -1,0 +1,104 @@
+{
+  "name": "list_service_connections ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/7b5e151a-0dc4-50fd-b691-360f35f13756/oauth2/v2.0/token"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-ms-request-id": "4ce21160-ae1b-55ad-9fea-27e08ad8e368"
+    },
+    "jsonBody": {
+      "token_type": "Bearer",
+      "expires_in": 3599,
+      "ext_expires_in": 3599,
+      "access_token": "REDACTED"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "list_service_connections",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/x-www-form-urlencoded"
+        },
+        "request_body": "grant_type=client_credentials&client_id=dad70caa-d6ff-5f0d-91a5-5132280a09d1&client_secret=REDACTED&scope=db58b3cd-5e34-57fb-94d1-f6d802c976ce%2F.default"
+      },
+      "host": "login",
+      "case_meta": {
+        "config": {
+          "server_url": "https://dev.azure.com",
+          "organization": "example-org",
+          "project": "Testing",
+          "auth_type": "Entra ID Service Principal",
+          "tenant_id": "7b5e151a-0dc4-50fd-b691-360f35f13756",
+          "client_id": "dad70caa-d6ff-5f0d-91a5-5132280a09d1",
+          "client_secret": "REDACTED",
+          "api_version": "7.1",
+          "verify_ssl": true
+        },
+        "params": {},
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "count": 1,
+          "value": [
+            {
+              "data": {},
+              "id": "c7638672-083b-57cd-bdb3-930c42d428d3",
+              "name": "example-generic-connection",
+              "type": "generic",
+              "url": "https://example.com",
+              "createdBy": {
+                "displayName": "person-a82cfeff",
+                "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/a73cc45a-f06d-506d-b08d-071f0263228f",
+                "_links": {
+                  "avatar": {
+                    "href": "https://dev.azure.com/example-org/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+                  }
+                },
+                "id": "a73cc45a-f06d-506d-b08d-071f0263228f",
+                "uniqueName": "user-66dd6ad2@example.com",
+                "imageUrl": "https://dev.azure.com/example-org/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+                "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+              },
+              "description": "",
+              "authorization": "REDACTED",
+              "isShared": false,
+              "isOutdated": false,
+              "isReady": true,
+              "isDisabled": false,
+              "creationDate": "1970-01-01T18:39:45.72Z",
+              "owner": "Library",
+              "serviceEndpointProjectReferences": [
+                {
+                  "projectReference": {
+                    "id": "b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+                    "name": "Testing"
+                  },
+                  "name": "example-generic-connection"
+                }
+              ],
+              "serviceManagementReference": null
+            }
+          ]
+        },
+        "error": null
+      }
+    }
+  },
+  "scenarioName": "list_service_connections--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

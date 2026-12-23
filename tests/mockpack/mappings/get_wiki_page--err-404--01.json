@@ -1,0 +1,59 @@
+{
+  "name": "get_wiki_page err-404 step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/wiki/wikis/sample-wiki/pages",
+    "queryParameters": {
+      "path": {
+        "equalTo": "/No-Such-Page"
+      },
+      "includeContent": {
+        "equalTo": "true"
+      },
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "jsonBody": {
+      "$id": "1",
+      "innerException": null,
+      "message": "Wiki page ‘/No-Such-Page’ could not be found. Ensure that the path of the page is correct and the page exists.",
+      "typeName": "Microsoft.TeamFoundation.Wiki.Server.WikiPageNotFoundException, Microsoft.TeamFoundation.Wiki.Server",
+      "typeKey": "WikiPageNotFoundException",
+      "errorCode": 0,
+      "eventId": 3000
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_wiki_page",
+      "case": "err-404",
+      "step": 1,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "path": "/No-Such-Page",
+          "includeContent": "true",
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "get_wiki_page--err-404",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

@@ -1,0 +1,52 @@
+{
+  "name": "create_repository err-409 step 2",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/example-org/Testing/_apis/git/repositories",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 409,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "jsonBody": {
+      "$id": "1",
+      "innerException": null,
+      "message": "TF400948: A Git repository with the name mockpack-tw-repo already exists.",
+      "typeName": "Microsoft.TeamFoundation.Git.Server.GitRepositoryNameAlreadyExistsException, Microsoft.TeamFoundation.Git.Server",
+      "typeKey": "GitRepositoryNameAlreadyExistsException",
+      "errorCode": 0,
+      "eventId": 3000
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_repository",
+      "case": "err-409",
+      "step": 2,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"name\": \"mockpack-tw-repo\", \"project\": {\"id\": \"b18cbae1-a287-570a-bf94-5fc4c88bc1aa\"}}"
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "create_repository--err-409",
+  "requiredScenarioState": "step-2",
+  "newScenarioState": "step-3"
+}

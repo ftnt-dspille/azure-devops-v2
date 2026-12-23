@@ -1,0 +1,59 @@
+{
+  "name": "list_branches err-404 step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/git/repositories/no-such-repo/refs",
+    "queryParameters": {
+      "filter": {
+        "equalTo": "heads/"
+      },
+      "$top": {
+        "equalTo": "100"
+      },
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "jsonBody": {
+      "$id": "1",
+      "innerException": null,
+      "message": "TF401019: The Git repository with name or identifier no-such-repo does not exist or you do not have permissions for the operation you are attempting.",
+      "typeName": "Microsoft.TeamFoundation.Git.Server.GitRepositoryNotFoundException, Microsoft.TeamFoundation.Git.Server",
+      "typeKey": "GitRepositoryNotFoundException",
+      "errorCode": 0,
+      "eventId": 3000
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "list_branches",
+      "case": "err-404",
+      "step": 1,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "filter": "heads/",
+          "$top": "100",
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "list_branches--err-404",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

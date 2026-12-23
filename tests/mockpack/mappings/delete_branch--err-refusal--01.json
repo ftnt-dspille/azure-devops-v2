@@ -1,0 +1,50 @@
+{
+  "name": "delete_branch err-refusal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/git/repositories/sample-app/refs",
+    "queryParameters": {
+      "filter": {
+        "equalTo": "heads/mockpack-tw-branch"
+      },
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "value": [],
+      "count": 0
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "delete_branch",
+      "case": "err-refusal",
+      "step": 1,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "filter": "heads/mockpack-tw-branch",
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "delete_branch--err-refusal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

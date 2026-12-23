@@ -1,7 +1,7 @@
 {
   "name": "azure-devops-v2",
   "label": "Azure DevOps v2",
-  "version": "3.1.1",
+  "version": "3.1.2",
   "publisher": "Fortinet",
   "description": "Azure DevOps connector. Manages repositories, branches, files, pull requests and merges, pipelines and runs, work items and wiki pages, service connection pipeline access and user access in an Azure DevOps organization, and reads the organization audit log. Authenticates with a Microsoft Entra ID app registration (client credentials, recommended) or a personal access token. Includes an execute API request operation that calls any Azure DevOps REST endpoint of the organization with the connector credentials.",
   "cs_approved": false,
@@ -28,8 +28,8 @@
         "editable": true,
         "visible": true,
         "value": "https://dev.azure.com",
-        "description": "Azure DevOps base URL. Use https://dev.azure.com for Azure DevOps Services.",
-        "tooltip": "Azure DevOps base URL. Use https://dev.azure.com for Azure DevOps Services."
+        "description": "Azure DevOps base URL. Use https://dev.azure.com for Azure DevOps Services. To use a mock server for demos and tests, set it to the mock URL (the identities, entitlements and audit hosts have their own override fields below).",
+        "tooltip": "Azure DevOps base URL. Use https://dev.azure.com for Azure DevOps Services. To use a mock server for demos and tests, set it to the mock URL (the identities, entitlements and audit hosts have their own override fields below)."
       },
       {
         "title": "Organization Name",
@@ -133,6 +133,50 @@
         "value": "7.1",
         "description": "Azure DevOps REST API version.",
         "tooltip": "Azure DevOps REST API version."
+      },
+      {
+        "title": "Authority Base URL (override)",
+        "name": "auth_base_url",
+        "type": "text",
+        "required": false,
+        "editable": true,
+        "visible": true,
+        "value": "",
+        "description": "Microsoft Entra ID login URL, for example https://login.microsoftonline.com. Leave empty for the real service; set to a mock server for demos and tests.",
+        "tooltip": "Microsoft Entra ID login URL, for example https://login.microsoftonline.com. Leave empty for the real service; set to a mock server for demos and tests."
+      },
+      {
+        "title": "Identities Base URL (override)",
+        "name": "vssps_base_url",
+        "type": "text",
+        "required": false,
+        "editable": true,
+        "visible": true,
+        "value": "",
+        "description": "Base URL of the Azure DevOps identities (vssps) service, for example https://vssps.dev.azure.com. Leave empty for the real service; set to a mock server for demos and tests.",
+        "tooltip": "Base URL of the Azure DevOps identities (vssps) service, for example https://vssps.dev.azure.com. Leave empty for the real service; set to a mock server for demos and tests."
+      },
+      {
+        "title": "Entitlements Base URL (override)",
+        "name": "vsaex_base_url",
+        "type": "text",
+        "required": false,
+        "editable": true,
+        "visible": true,
+        "value": "",
+        "description": "Base URL of the Azure DevOps user entitlements (vsaex) service, for example https://vsaex.dev.azure.com. Leave empty for the real service; set to a mock server for demos and tests.",
+        "tooltip": "Base URL of the Azure DevOps user entitlements (vsaex) service, for example https://vsaex.dev.azure.com. Leave empty for the real service; set to a mock server for demos and tests."
+      },
+      {
+        "title": "Audit Base URL (override)",
+        "name": "audit_base_url",
+        "type": "text",
+        "required": false,
+        "editable": true,
+        "visible": true,
+        "value": "",
+        "description": "Base URL of the Azure DevOps audit service, for example https://auditservice.dev.azure.com. Leave empty for the real service; set to a mock server for demos and tests.",
+        "tooltip": "Base URL of the Azure DevOps audit service, for example https://auditservice.dev.azure.com. Leave empty for the real service; set to a mock server for demos and tests."
       },
       {
         "title": "Verify SSL",

@@ -1,0 +1,63 @@
+{
+  "name": "execute_an_api_request ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/_apis/projects",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1"
+      },
+      "$top": {
+        "equalTo": "2"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "count": 1,
+      "value": [
+        {
+          "id": "b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+          "name": "Testing",
+          "url": "{{pack.base_url}}/ado/example-org/_apis/projects/b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+          "state": "wellFormed",
+          "revision": 12,
+          "visibility": "private",
+          "lastUpdateTime": "1970-01-01T18:39:07.76Z"
+        }
+      ]
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "execute_an_api_request",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "api-version": "7.1",
+          "$top": "2"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "execute_an_api_request--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

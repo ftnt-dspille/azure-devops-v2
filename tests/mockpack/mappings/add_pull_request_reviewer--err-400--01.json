@@ -1,0 +1,52 @@
+{
+  "name": "add_pull_request_reviewer err-400 step 1",
+  "priority": 5,
+  "request": {
+    "method": "PUT",
+    "urlPath": "/example-org/Testing/_apis/git/repositories/sample-app/pullRequests/14/reviewers/c7e3c319-0373-508e-ae4c-118200e78a1b",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "jsonBody": {
+      "$id": "1",
+      "innerException": null,
+      "message": "TF401181: The pull request cannot be edited due to its state.",
+      "typeName": "Microsoft.TeamFoundation.Git.Server.GitPullRequestNotEditableException, Microsoft.TeamFoundation.Git.Server",
+      "typeKey": "GitPullRequestNotEditableException",
+      "errorCode": 0,
+      "eventId": 3000
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "add_pull_request_reviewer",
+      "case": "err-400",
+      "step": 1,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"id\": \"c7e3c319-0373-508e-ae4c-118200e78a1b\", \"isRequired\": false}"
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "add_pull_request_reviewer--err-400",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

@@ -1,0 +1,64 @@
+{
+  "name": "get_wiki_page ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/wiki/wikis/sample-wiki/pages",
+    "queryParameters": {
+      "path": {
+        "equalTo": "/Example-Runbook"
+      },
+      "includeContent": {
+        "equalTo": "true"
+      },
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1",
+      "etag": "\"6cccefd7467d3aaf167e66593d34c3ec8443c440\""
+    },
+    "jsonBody": {
+      "path": "/Example-Runbook",
+      "order": 1,
+      "gitItemPath": "/Example%2DRunbook.md",
+      "subPages": [],
+      "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wiki/wikis/e191f9c3-8cba-5d4e-b6cb-ae7ab362860c/pages/%2FExample-Runbook",
+      "remoteUrl": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_wiki/wikis/e191f9c3-8cba-5d4e-b6cb-ae7ab362860c?pagePath=%2FExample-Runbook",
+      "id": 3,
+      "content": "# Runbook\n\nPlaceholder (example.com)."
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_wiki_page",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "path": "/Example-Runbook",
+          "includeContent": "true",
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "get_wiki_page--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

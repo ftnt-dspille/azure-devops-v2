@@ -19,7 +19,7 @@ import json
 import re
 import threading
 import time
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 
 import requests
 
@@ -30,6 +30,9 @@ logger = get_logger('azure-devops-v2')
 ADO_RESOURCE = '499b84ac-1321-427f-aa17-267ca6975798'
 AUTHORITY_HOST = 'https://login.microsoftonline.com'
 DEFAULT_SERVER = 'https://dev.azure.com'
+VSSPS = 'https://vssps.dev.azure.com/'
+VSAEX = 'https://vsaex.dev.azure.com/'
+AUDIT = 'https://auditservice.dev.azure.com/'
 AUTH_SP = 'Entra ID Service Principal'
 AUTH_PAT = 'Personal Access Token'
 API_VERSION = '7.1'
@@ -44,6 +47,24 @@ _HOST_ALLOW = ('dev.azure.com', 'vssps.dev.azure.com', 'vsaex.dev.azure.com', 'a
 
 _token_cache: dict = {}
 _token_lock = threading.Lock()
+
+
+def override_base(value, default: str, label: str) -> str:
+    """The base URL of an optional override field. Empty means the real service (``default``); anything else
+    must be an http(s) URL with no credentials, query or fragment, so a mock server or proxy can stand in."""
+    value = str(value or '').strip()
+    if not value:
+        return default
+    try:
+        parts = urlsplit(value)
+        valid = (parts.scheme in ('http', 'https') and bool(parts.hostname) and not parts.username
+                 and not parts.password and not parts.query and not parts.fragment)
+    except ValueError:
+        valid = False
+    if not valid:
+        raise ConnectorError('%s must be an http or https URL without credentials, query or fragment: %r'
+                             % (label, value))
+    return value.rstrip('/')
 
 
 def check_organization(name: str) -> str:
@@ -102,8 +123,9 @@ def _error_text(method: str, path: str, response) -> str:
 class _EntraToken:
     """Client-credentials token for the Azure DevOps resource."""
 
-    def __init__(self, tenant_id, client_id, client_secret, verify_ssl):
-        self.key = (tenant_id, client_id, hashlib.sha256(client_secret.encode()).hexdigest())
+    def __init__(self, tenant_id, client_id, client_secret, verify_ssl, authority=AUTHORITY_HOST):
+        self.authority = authority
+        self.key = (authority, tenant_id, client_id, hashlib.sha256(client_secret.encode()).hexdigest())
         self.tenant_id = tenant_id
         self.client_id = client_id
         self.client_secret = client_secret
@@ -116,7 +138,7 @@ class _EntraToken:
                 return cached['token']
             data = {'grant_type': 'client_credentials', 'client_id': self.client_id,
                     'client_secret': self.client_secret, 'scope': ADO_RESOURCE + '/.default'}
-            url = '%s/%s/oauth2/v2.0/token' % (AUTHORITY_HOST, self.tenant_id)
+            url = '%s/%s/oauth2/v2.0/token' % (self.authority, self.tenant_id)
             try:
                 response = requests.post(url, data=data, timeout=DEFAULT_TIMEOUT, verify=self.verify_ssl)
             except requests.RequestException as error:
@@ -145,6 +167,22 @@ class AzureDevOpsClient:
             server = 'https://' + server
         self.organization = organization
         self.org_base = '%s/%s' % (server, organization)
+        # Optional overrides (empty = the real Azure DevOps hosts) so a mock server can stand in for demos and
+        # tests. server_url already names the organization host; the sibling hosts and the Entra authority get
+        # their own fields. Only a host the administrator typed into one of these fields is added to the allow-list.
+        self.vssps_base = '%s%s' % (VSSPS, organization)
+        self.vsaex_base = '%s%s' % (VSAEX, organization)
+        self.audit_base = '%s%s' % (AUDIT, organization)
+        self._extra_hosts = set()
+        if server != DEFAULT_SERVER:
+            self._extra_hosts.add(urlsplit(server).netloc)
+        for attr, key, default in (('vssps_base', 'vssps_base_url', VSSPS), ('vsaex_base', 'vsaex_base_url', VSAEX),
+                                   ('audit_base', 'audit_base_url', AUDIT)):
+            value = override_base(config.get(key), '', key)
+            if value:
+                setattr(self, attr, '%s/%s' % (value, organization))
+                self._extra_hosts.add(urlsplit(value).netloc)
+        authority = override_base(config.get('auth_base_url'), AUTHORITY_HOST, 'Authority base URL (override)')
         self.verify_ssl = bool(config.get('verify_ssl', True))
         self.api_version = str(config.get('api_version') or API_VERSION)
         self.default_project = config.get('project') or ''
@@ -162,7 +200,7 @@ class AzureDevOpsClient:
             secret = config.get('client_secret') or ''
             if not secret:
                 raise ConnectorError('Client secret is required for the service principal auth type')
-            self._token = _EntraToken(tenant_id, client_id, secret, self.verify_ssl)
+            self._token = _EntraToken(tenant_id, client_id, secret, self.verify_ssl, authority)
         else:
             raise ConnectorError('Unsupported auth type: %s' % auth_type)
 
@@ -182,7 +220,7 @@ class AzureDevOpsClient:
         with_headers=True returns (body, response headers), for ETag and version headers."""
         url = self._url(path, base)
         host = url.split('/')[2]
-        if host not in _HOST_ALLOW and not host.endswith('.dev.azure.com'):
+        if host not in _HOST_ALLOW and not host.endswith('.dev.azure.com') and host not in self._extra_hosts:
             raise ConnectorError('Refusing to call a host outside Azure DevOps: %s' % host)
         query = dict(params or {})
         query.setdefault('api-version', self.api_version)

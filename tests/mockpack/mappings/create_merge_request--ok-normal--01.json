@@ -1,0 +1,53 @@
+{
+  "name": "create_merge_request ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/example-org/Testing/_apis/git/repositories/sample-app/merges",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 201,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "mergeOperationId": 14,
+      "status": "queued",
+      "detailedStatus": {},
+      "parents": [
+        "43bdd0c218d8d8c9736824d9688fc2a4adde8dbe",
+        "95f13b8bac0d6ae70f53bac279938c20f5c644dc"
+      ],
+      "comment": "mockpack throwaway merge"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_merge_request",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"parents\": [\"43bdd0c218d8d8c9736824d9688fc2a4adde8dbe\", \"95f13b8bac0d6ae70f53bac279938c20f5c644dc\"], \"comment\": \"mockpack throwaway merge\"}"
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "create_merge_request--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

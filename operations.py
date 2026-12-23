@@ -78,7 +78,7 @@ def _identity_id(client: AzureDevOpsClient, query: str) -> str:
         raise ConnectorError('Reviewer is required')
     if re.match(r'^[0-9a-fA-F-]{36}$', query):
         return query
-    base = VSSPS + client.organization
+    base = client.vssps_base
     found = client.request('GET', '/_apis/identities', params={'searchFilter': 'General', 'filterValue': query,
                                                                'api-version': PREVIEW_IDENTITY},
                            base=base) or {}
@@ -396,7 +396,7 @@ def list_users(config, params):
     client = _client(config)
     return client.request('GET', '/_apis/graph/users', params={'$top': params.get('top', 100),
                                                                'api-version': PREVIEW_IDENTITY},
-                          base=VSSPS + client.organization)
+                          base=client.vssps_base)
 
 
 # ---------------------------------------------------------------- work items
@@ -513,12 +513,12 @@ def list_audit_log(config, params):
              'api-version': PREVIEW_AUDIT}
     if params.get('action_ids'):
         query['actionIds'] = params['action_ids']
-    return client.request('GET', '/_apis/audit/auditlog', params=query, base=AUDIT + client.organization)
+    return client.request('GET', '/_apis/audit/auditlog', params=query, base=client.audit_base)
 
 
 def update_user_access(config, params):
     client = _client(config)
-    base = VSAEX + client.organization
+    base = client.vsaex_base
     wanted = str(params['user']).strip().lower()
     found = client.request('GET', '/_apis/userentitlements', params={'top': 1000, 'api-version': PREVIEW_ENTITLEMENT},
                            base=base) or {}

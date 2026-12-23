@@ -1,0 +1,818 @@
+{
+  "name": "list_pull_request_comment ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/git/repositories/sample-app/pullRequests/11/threads",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "value": [
+        {
+          "pullRequestThreadContext": null,
+          "id": 58,
+          "publishedDate": "1970-01-01T22:06:04.863Z",
+          "lastUpdatedDate": "1970-01-01T22:06:04.863Z",
+          "comments": [
+            {
+              "id": 1,
+              "parentCommentId": 0,
+              "author": {
+                "displayName": "Microsoft.VisualStudio.Services.TFS",
+                "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/36969c0f-29c5-52e0-9cff-6ac0cfc0c25a",
+                "_links": {
+                  "avatar": {
+                    "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/s2s.ID269256e099737e"
+                  }
+                },
+                "id": "36969c0f-29c5-52e0-9cff-6ac0cfc0c25a",
+                "uniqueName": "",
+                "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/s2s.ID269256e099737e",
+                "descriptor": "s2s.ID269256e099737e"
+              },
+              "content": "The reference refs/heads/feature/second was updated.",
+              "publishedDate": "1970-01-01T22:06:04.863Z",
+              "lastUpdatedDate": "1970-01-01T22:06:04.863Z",
+              "lastContentUpdatedDate": "1970-01-01T22:06:04.863Z",
+              "commentType": "system",
+              "usersLiked": [],
+              "_links": {
+                "self": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/58/comments/1"
+                },
+                "repository": {
+                  "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+                },
+                "threads": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/58"
+                },
+                "pullRequests": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/pullRequests/11"
+                }
+              }
+            }
+          ],
+          "threadContext": null,
+          "properties": {
+            "CodeReviewThreadType": {
+              "$type": "System.String",
+              "$value": "RefUpdate"
+            },
+            "CodeReviewRefName": {
+              "$type": "System.String",
+              "$value": "refs/heads/feature/second"
+            },
+            "CodeReviewRefNewCommits": {
+              "$type": "System.String",
+              "$value": "6ecd9ad0c229a8bb9d3cff60b2012b580bec9d3a"
+            },
+            "CodeReviewRefNewCommitsCount": {
+              "$type": "System.Int32",
+              "$value": 1
+            },
+            "CodeReviewRefNewHeadCommit": {
+              "$type": "System.String",
+              "$value": "6ecd9ad0c229a8bb9d3cff60b2012b580bec9d3a"
+            },
+            "CodeReviewRefUpdatedByIdentity": {
+              "$type": "System.String",
+              "$value": "1"
+            }
+          },
+          "identities": {
+            "1": {
+              "displayName": "example-app",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "_links": {
+                "avatar": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+              "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "isDeleted": false,
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/58"
+            },
+            "repository": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+            }
+          }
+        },
+        {
+          "pullRequestThreadContext": null,
+          "id": 61,
+          "publishedDate": "1970-01-01T22:06:06.06Z",
+          "lastUpdatedDate": "1970-01-01T22:06:06.06Z",
+          "comments": [
+            {
+              "id": 1,
+              "parentCommentId": 0,
+              "author": {
+                "displayName": "Microsoft.VisualStudio.Services.TFS",
+                "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/36969c0f-29c5-52e0-9cff-6ac0cfc0c25a",
+                "_links": {
+                  "avatar": {
+                    "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/s2s.ID269256e099737e"
+                  }
+                },
+                "id": "36969c0f-29c5-52e0-9cff-6ac0cfc0c25a",
+                "uniqueName": "",
+                "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/s2s.ID269256e099737e",
+                "descriptor": "s2s.ID269256e099737e"
+              },
+              "content": "The reference refs/heads/feature/second was updated.",
+              "publishedDate": "1970-01-01T22:06:06.06Z",
+              "lastUpdatedDate": "1970-01-01T22:06:06.06Z",
+              "lastContentUpdatedDate": "1970-01-01T22:06:06.06Z",
+              "commentType": "system",
+              "usersLiked": [],
+              "_links": {
+                "self": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/61/comments/1"
+                },
+                "repository": {
+                  "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+                },
+                "threads": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/61"
+                },
+                "pullRequests": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/pullRequests/11"
+                }
+              }
+            }
+          ],
+          "threadContext": null,
+          "properties": {
+            "CodeReviewThreadType": {
+              "$type": "System.String",
+              "$value": "RefUpdate"
+            },
+            "CodeReviewRefName": {
+              "$type": "System.String",
+              "$value": "refs/heads/feature/second"
+            },
+            "CodeReviewRefNewCommits": {
+              "$type": "System.String",
+              "$value": "eeb19c8955d8971631c4af73080df6737019f476"
+            },
+            "CodeReviewRefNewCommitsCount": {
+              "$type": "System.Int32",
+              "$value": 1
+            },
+            "CodeReviewRefNewHeadCommit": {
+              "$type": "System.String",
+              "$value": "eeb19c8955d8971631c4af73080df6737019f476"
+            },
+            "CodeReviewRefUpdatedByIdentity": {
+              "$type": "System.String",
+              "$value": "1"
+            }
+          },
+          "identities": {
+            "1": {
+              "displayName": "example-app",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "_links": {
+                "avatar": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+              "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "isDeleted": false,
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/61"
+            },
+            "repository": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+            }
+          }
+        },
+        {
+          "pullRequestThreadContext": null,
+          "id": 66,
+          "publishedDate": "1970-01-01T22:06:07.31Z",
+          "lastUpdatedDate": "1970-01-01T22:06:07.31Z",
+          "comments": [
+            {
+              "id": 1,
+              "parentCommentId": 0,
+              "author": {
+                "displayName": "Microsoft.VisualStudio.Services.TFS",
+                "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/36969c0f-29c5-52e0-9cff-6ac0cfc0c25a",
+                "_links": {
+                  "avatar": {
+                    "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/s2s.ID269256e099737e"
+                  }
+                },
+                "id": "36969c0f-29c5-52e0-9cff-6ac0cfc0c25a",
+                "uniqueName": "",
+                "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/s2s.ID269256e099737e",
+                "descriptor": "s2s.ID269256e099737e"
+              },
+              "content": "The reference refs/heads/feature/second was updated.",
+              "publishedDate": "1970-01-01T22:06:07.31Z",
+              "lastUpdatedDate": "1970-01-01T22:06:07.31Z",
+              "lastContentUpdatedDate": "1970-01-01T22:06:07.31Z",
+              "commentType": "system",
+              "usersLiked": [],
+              "_links": {
+                "self": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/66/comments/1"
+                },
+                "repository": {
+                  "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+                },
+                "threads": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/66"
+                },
+                "pullRequests": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/pullRequests/11"
+                }
+              }
+            }
+          ],
+          "threadContext": null,
+          "properties": {
+            "CodeReviewThreadType": {
+              "$type": "System.String",
+              "$value": "RefUpdate"
+            },
+            "CodeReviewRefName": {
+              "$type": "System.String",
+              "$value": "refs/heads/feature/second"
+            },
+            "CodeReviewRefNewCommits": {
+              "$type": "System.String",
+              "$value": "06491c2335250b85159b26aafee272bfc221e0fa"
+            },
+            "CodeReviewRefNewCommitsCount": {
+              "$type": "System.Int32",
+              "$value": 1
+            },
+            "CodeReviewRefNewHeadCommit": {
+              "$type": "System.String",
+              "$value": "06491c2335250b85159b26aafee272bfc221e0fa"
+            },
+            "CodeReviewRefUpdatedByIdentity": {
+              "$type": "System.String",
+              "$value": "1"
+            }
+          },
+          "identities": {
+            "1": {
+              "displayName": "example-app",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "_links": {
+                "avatar": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+              "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "isDeleted": false,
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/66"
+            },
+            "repository": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+            }
+          }
+        },
+        {
+          "pullRequestThreadContext": null,
+          "id": 70,
+          "publishedDate": "1970-01-01T22:06:08.373Z",
+          "lastUpdatedDate": "1970-01-01T22:06:08.373Z",
+          "comments": [
+            {
+              "id": 1,
+              "parentCommentId": 0,
+              "author": {
+                "displayName": "Microsoft.VisualStudio.Services.TFS",
+                "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/36969c0f-29c5-52e0-9cff-6ac0cfc0c25a",
+                "_links": {
+                  "avatar": {
+                    "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/s2s.ID269256e099737e"
+                  }
+                },
+                "id": "36969c0f-29c5-52e0-9cff-6ac0cfc0c25a",
+                "uniqueName": "",
+                "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/s2s.ID269256e099737e",
+                "descriptor": "s2s.ID269256e099737e"
+              },
+              "content": "The reference refs/heads/feature/second was updated.",
+              "publishedDate": "1970-01-01T22:06:08.373Z",
+              "lastUpdatedDate": "1970-01-01T22:06:08.373Z",
+              "lastContentUpdatedDate": "1970-01-01T22:06:08.373Z",
+              "commentType": "system",
+              "usersLiked": [],
+              "_links": {
+                "self": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/70/comments/1"
+                },
+                "repository": {
+                  "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+                },
+                "threads": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/70"
+                },
+                "pullRequests": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/pullRequests/11"
+                }
+              }
+            }
+          ],
+          "threadContext": null,
+          "properties": {
+            "CodeReviewThreadType": {
+              "$type": "System.String",
+              "$value": "RefUpdate"
+            },
+            "CodeReviewRefName": {
+              "$type": "System.String",
+              "$value": "refs/heads/feature/second"
+            },
+            "CodeReviewRefNewCommits": {
+              "$type": "System.String",
+              "$value": "64685459d7a1bffb5a866ab506851b06a6bad427"
+            },
+            "CodeReviewRefNewCommitsCount": {
+              "$type": "System.Int32",
+              "$value": 1
+            },
+            "CodeReviewRefNewHeadCommit": {
+              "$type": "System.String",
+              "$value": "64685459d7a1bffb5a866ab506851b06a6bad427"
+            },
+            "CodeReviewRefUpdatedByIdentity": {
+              "$type": "System.String",
+              "$value": "1"
+            }
+          },
+          "identities": {
+            "1": {
+              "displayName": "example-app",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "_links": {
+                "avatar": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+              "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "isDeleted": false,
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/70"
+            },
+            "repository": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+            }
+          }
+        },
+        {
+          "pullRequestThreadContext": null,
+          "id": 78,
+          "publishedDate": "1970-01-01T22:10:19.77Z",
+          "lastUpdatedDate": "1970-01-01T22:10:19.77Z",
+          "comments": [
+            {
+              "id": 1,
+              "parentCommentId": 0,
+              "author": {
+                "displayName": "Microsoft.VisualStudio.Services.TFS",
+                "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/36969c0f-29c5-52e0-9cff-6ac0cfc0c25a",
+                "_links": {
+                  "avatar": {
+                    "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/s2s.ID269256e099737e"
+                  }
+                },
+                "id": "36969c0f-29c5-52e0-9cff-6ac0cfc0c25a",
+                "uniqueName": "",
+                "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/s2s.ID269256e099737e",
+                "descriptor": "s2s.ID269256e099737e"
+              },
+              "content": "The reference refs/heads/feature/second was updated.",
+              "publishedDate": "1970-01-01T22:10:19.77Z",
+              "lastUpdatedDate": "1970-01-01T22:10:19.77Z",
+              "lastContentUpdatedDate": "1970-01-01T22:10:19.77Z",
+              "commentType": "system",
+              "usersLiked": [],
+              "_links": {
+                "self": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/78/comments/1"
+                },
+                "repository": {
+                  "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+                },
+                "threads": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/78"
+                },
+                "pullRequests": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/pullRequests/11"
+                }
+              }
+            }
+          ],
+          "threadContext": null,
+          "properties": {
+            "CodeReviewThreadType": {
+              "$type": "System.String",
+              "$value": "RefUpdate"
+            },
+            "CodeReviewRefName": {
+              "$type": "System.String",
+              "$value": "refs/heads/feature/second"
+            },
+            "CodeReviewRefNewCommits": {
+              "$type": "System.String",
+              "$value": "54edbd1881eaeb620f432bcb1ee53a1e0772f342"
+            },
+            "CodeReviewRefNewCommitsCount": {
+              "$type": "System.Int32",
+              "$value": 1
+            },
+            "CodeReviewRefNewHeadCommit": {
+              "$type": "System.String",
+              "$value": "54edbd1881eaeb620f432bcb1ee53a1e0772f342"
+            },
+            "CodeReviewRefUpdatedByIdentity": {
+              "$type": "System.String",
+              "$value": "1"
+            }
+          },
+          "identities": {
+            "1": {
+              "displayName": "example-app",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "_links": {
+                "avatar": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+              "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "isDeleted": false,
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/78"
+            },
+            "repository": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+            }
+          }
+        },
+        {
+          "pullRequestThreadContext": null,
+          "id": 82,
+          "publishedDate": "1970-01-01T22:10:20.64Z",
+          "lastUpdatedDate": "1970-01-01T22:10:20.64Z",
+          "comments": [
+            {
+              "id": 1,
+              "parentCommentId": 0,
+              "author": {
+                "displayName": "Microsoft.VisualStudio.Services.TFS",
+                "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/36969c0f-29c5-52e0-9cff-6ac0cfc0c25a",
+                "_links": {
+                  "avatar": {
+                    "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/s2s.ID269256e099737e"
+                  }
+                },
+                "id": "36969c0f-29c5-52e0-9cff-6ac0cfc0c25a",
+                "uniqueName": "",
+                "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/s2s.ID269256e099737e",
+                "descriptor": "s2s.ID269256e099737e"
+              },
+              "content": "The reference refs/heads/feature/second was updated.",
+              "publishedDate": "1970-01-01T22:10:20.64Z",
+              "lastUpdatedDate": "1970-01-01T22:10:20.64Z",
+              "lastContentUpdatedDate": "1970-01-01T22:10:20.64Z",
+              "commentType": "system",
+              "usersLiked": [],
+              "_links": {
+                "self": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/82/comments/1"
+                },
+                "repository": {
+                  "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+                },
+                "threads": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/82"
+                },
+                "pullRequests": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/pullRequests/11"
+                }
+              }
+            }
+          ],
+          "threadContext": null,
+          "properties": {
+            "CodeReviewThreadType": {
+              "$type": "System.String",
+              "$value": "RefUpdate"
+            },
+            "CodeReviewRefName": {
+              "$type": "System.String",
+              "$value": "refs/heads/feature/second"
+            },
+            "CodeReviewRefNewCommits": {
+              "$type": "System.String",
+              "$value": "42413539d6afe2ef548c2761468dc600c11ee171"
+            },
+            "CodeReviewRefNewCommitsCount": {
+              "$type": "System.Int32",
+              "$value": 1
+            },
+            "CodeReviewRefNewHeadCommit": {
+              "$type": "System.String",
+              "$value": "42413539d6afe2ef548c2761468dc600c11ee171"
+            },
+            "CodeReviewRefUpdatedByIdentity": {
+              "$type": "System.String",
+              "$value": "1"
+            }
+          },
+          "identities": {
+            "1": {
+              "displayName": "example-app",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "_links": {
+                "avatar": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+              "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "isDeleted": false,
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/82"
+            },
+            "repository": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+            }
+          }
+        },
+        {
+          "pullRequestThreadContext": null,
+          "id": 88,
+          "publishedDate": "1970-01-01T22:10:21.86Z",
+          "lastUpdatedDate": "1970-01-01T22:10:21.86Z",
+          "comments": [
+            {
+              "id": 1,
+              "parentCommentId": 0,
+              "author": {
+                "displayName": "Microsoft.VisualStudio.Services.TFS",
+                "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/36969c0f-29c5-52e0-9cff-6ac0cfc0c25a",
+                "_links": {
+                  "avatar": {
+                    "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/s2s.ID269256e099737e"
+                  }
+                },
+                "id": "36969c0f-29c5-52e0-9cff-6ac0cfc0c25a",
+                "uniqueName": "",
+                "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/s2s.ID269256e099737e",
+                "descriptor": "s2s.ID269256e099737e"
+              },
+              "content": "The reference refs/heads/feature/second was updated.",
+              "publishedDate": "1970-01-01T22:10:21.86Z",
+              "lastUpdatedDate": "1970-01-01T22:10:21.86Z",
+              "lastContentUpdatedDate": "1970-01-01T22:10:21.86Z",
+              "commentType": "system",
+              "usersLiked": [],
+              "_links": {
+                "self": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/88/comments/1"
+                },
+                "repository": {
+                  "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+                },
+                "threads": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/88"
+                },
+                "pullRequests": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/pullRequests/11"
+                }
+              }
+            }
+          ],
+          "threadContext": null,
+          "properties": {
+            "CodeReviewThreadType": {
+              "$type": "System.String",
+              "$value": "RefUpdate"
+            },
+            "CodeReviewRefName": {
+              "$type": "System.String",
+              "$value": "refs/heads/feature/second"
+            },
+            "CodeReviewRefNewCommits": {
+              "$type": "System.String",
+              "$value": "be203f78ea218925533befedac67f8434554625e"
+            },
+            "CodeReviewRefNewCommitsCount": {
+              "$type": "System.Int32",
+              "$value": 1
+            },
+            "CodeReviewRefNewHeadCommit": {
+              "$type": "System.String",
+              "$value": "be203f78ea218925533befedac67f8434554625e"
+            },
+            "CodeReviewRefUpdatedByIdentity": {
+              "$type": "System.String",
+              "$value": "1"
+            }
+          },
+          "identities": {
+            "1": {
+              "displayName": "example-app",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "_links": {
+                "avatar": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+              "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "isDeleted": false,
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/88"
+            },
+            "repository": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+            }
+          }
+        },
+        {
+          "pullRequestThreadContext": null,
+          "id": 93,
+          "publishedDate": "1970-01-01T22:10:23.04Z",
+          "lastUpdatedDate": "1970-01-01T22:10:23.04Z",
+          "comments": [
+            {
+              "id": 1,
+              "parentCommentId": 0,
+              "author": {
+                "displayName": "Microsoft.VisualStudio.Services.TFS",
+                "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/36969c0f-29c5-52e0-9cff-6ac0cfc0c25a",
+                "_links": {
+                  "avatar": {
+                    "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/s2s.ID269256e099737e"
+                  }
+                },
+                "id": "36969c0f-29c5-52e0-9cff-6ac0cfc0c25a",
+                "uniqueName": "",
+                "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/s2s.ID269256e099737e",
+                "descriptor": "s2s.ID269256e099737e"
+              },
+              "content": "The reference refs/heads/feature/second was updated.",
+              "publishedDate": "1970-01-01T22:10:23.04Z",
+              "lastUpdatedDate": "1970-01-01T22:10:23.04Z",
+              "lastContentUpdatedDate": "1970-01-01T22:10:23.04Z",
+              "commentType": "system",
+              "usersLiked": [],
+              "_links": {
+                "self": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/93/comments/1"
+                },
+                "repository": {
+                  "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+                },
+                "threads": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/93"
+                },
+                "pullRequests": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/git/pullRequests/11"
+                }
+              }
+            }
+          ],
+          "threadContext": null,
+          "properties": {
+            "CodeReviewThreadType": {
+              "$type": "System.String",
+              "$value": "RefUpdate"
+            },
+            "CodeReviewRefName": {
+              "$type": "System.String",
+              "$value": "refs/heads/feature/second"
+            },
+            "CodeReviewRefNewCommits": {
+              "$type": "System.String",
+              "$value": "8350b0cc694817d81e95b21e6104d93aabcc4a9a"
+            },
+            "CodeReviewRefNewCommitsCount": {
+              "$type": "System.Int32",
+              "$value": 1
+            },
+            "CodeReviewRefNewHeadCommit": {
+              "$type": "System.String",
+              "$value": "8350b0cc694817d81e95b21e6104d93aabcc4a9a"
+            },
+            "CodeReviewRefUpdatedByIdentity": {
+              "$type": "System.String",
+              "$value": "1"
+            }
+          },
+          "identities": {
+            "1": {
+              "displayName": "example-app",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "_links": {
+                "avatar": {
+                  "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+              "imageUrl": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            }
+          },
+          "isDeleted": false,
+          "_links": {
+            "self": {
+              "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11/threads/93"
+            },
+            "repository": {
+              "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+            }
+          }
+        }
+      ],
+      "count": 8
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "list_pull_request_comment",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "list_pull_request_comment--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

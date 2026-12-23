@@ -1,0 +1,46 @@
+{
+  "name": "list_pull_request_reviewers ok-throwaway step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/git/repositories/sample-app/pullRequests/14/reviewers",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "count": 0,
+      "value": []
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "list_pull_request_reviewers",
+      "case": "ok-throwaway",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "list_pull_request_reviewers--ok-throwaway",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

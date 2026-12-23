@@ -1,0 +1,141 @@
+{
+  "name": "create_work_item ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/7b5e151a-0dc4-50fd-b691-360f35f13756/oauth2/v2.0/token"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-ms-request-id": "2714d148-c37c-5cbe-b785-4c63de4e02d5"
+    },
+    "jsonBody": {
+      "token_type": "Bearer",
+      "expires_in": 3599,
+      "ext_expires_in": 3599,
+      "access_token": "REDACTED"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_work_item",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/x-www-form-urlencoded"
+        },
+        "request_body": "grant_type=client_credentials&client_id=dad70caa-d6ff-5f0d-91a5-5132280a09d1&client_secret=REDACTED&scope=db58b3cd-5e34-57fb-94d1-f6d802c976ce%2F.default"
+      },
+      "host": "login",
+      "case_meta": {
+        "config": {
+          "server_url": "https://dev.azure.com",
+          "organization": "example-org",
+          "project": "Testing",
+          "auth_type": "Entra ID Service Principal",
+          "tenant_id": "7b5e151a-0dc4-50fd-b691-360f35f13756",
+          "client_id": "dad70caa-d6ff-5f0d-91a5-5132280a09d1",
+          "client_secret": "REDACTED",
+          "api_version": "7.1",
+          "verify_ssl": true
+        },
+        "params": {
+          "work_item_type": "Issue",
+          "title": "mockpack throwaway issue",
+          "description": "throwaway",
+          "fields": {
+            "System.Tags": "mockpack"
+          }
+        },
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "id": 24,
+          "rev": 1,
+          "fields": {
+            "System.AreaPath": "Testing",
+            "System.TeamProject": "Testing",
+            "System.IterationPath": "Testing",
+            "System.WorkItemType": "Issue",
+            "System.State": "To Do",
+            "System.Reason": "Added to backlog",
+            "System.CreatedDate": "1970-01-01T15:57:20.627Z",
+            "System.CreatedBy": {
+              "displayName": "person-0ee6f4e4",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+              "imageUrl": "https://dev.azure.com/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            },
+            "System.ChangedDate": "1970-01-01T15:57:20.627Z",
+            "System.ChangedBy": {
+              "displayName": "person-0ee6f4e4",
+              "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+                }
+              },
+              "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+              "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+              "imageUrl": "https://dev.azure.com/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh",
+              "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+            },
+            "System.CommentCount": 0,
+            "System.Title": "mockpack throwaway issue",
+            "Microsoft.VSTS.Common.StateChangeDate": "1970-01-01T15:57:20.627Z",
+            "Microsoft.VSTS.Common.Priority": 2,
+            "System.Description": "throwaway",
+            "System.Tags": "mockpack"
+          },
+          "multilineFieldsFormat": {
+            "System.Description": "html"
+          },
+          "_links": {
+            "self": {
+              "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/24"
+            },
+            "workItemUpdates": {
+              "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/24/updates"
+            },
+            "workItemRevisions": {
+              "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/24/revisions"
+            },
+            "workItemComments": {
+              "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/24/comments"
+            },
+            "html": {
+              "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_workitems/edit/24"
+            },
+            "workItemType": {
+              "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItemTypes/Issue"
+            },
+            "fields": {
+              "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields"
+            }
+          },
+          "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/24"
+        },
+        "error": null
+      }
+    }
+  },
+  "scenarioName": "create_work_item--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

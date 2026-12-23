@@ -1,0 +1,71 @@
+{
+  "name": "get_file_from_repository err-404 step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/git/repositories/sample-app/items",
+    "queryParameters": {
+      "path": {
+        "equalTo": "/no-such-file.md"
+      },
+      "versionDescriptor.version": {
+        "equalTo": "main"
+      },
+      "versionDescriptor.versionType": {
+        "equalTo": "branch"
+      },
+      "includeContent": {
+        "equalTo": "true"
+      },
+      "$format": {
+        "equalTo": "json"
+      },
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "jsonBody": {
+      "$id": "1",
+      "innerException": null,
+      "message": "TF401174: The item 'no-such-file.md' could not be found in the repository 'sample-app' at the version specified by '<Branch: main >' (resolved to commit '06b466e5bae4d00c5fc101e27338a3cae6fa652f')",
+      "typeName": "Microsoft.TeamFoundation.Git.Server.GitItemNotFoundException, Microsoft.TeamFoundation.Git.Server",
+      "typeKey": "GitItemNotFoundException",
+      "errorCode": 0,
+      "eventId": 3000
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_file_from_repository",
+      "case": "err-404",
+      "step": 1,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "path": "/no-such-file.md",
+          "versionDescriptor.version": "main",
+          "versionDescriptor.versionType": "branch",
+          "includeContent": "true",
+          "$format": "json",
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "get_file_from_repository--err-404",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

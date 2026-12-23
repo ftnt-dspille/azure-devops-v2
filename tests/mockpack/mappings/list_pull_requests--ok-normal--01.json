@@ -1,0 +1,323 @@
+{
+  "name": "list_pull_requests ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/git/repositories/sample-app/pullrequests",
+    "queryParameters": {
+      "searchCriteria.status": {
+        "equalTo": "all"
+      },
+      "$top": {
+        "equalTo": "5"
+      },
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "value": [
+        {
+          "repository": {
+            "id": "364a1782-9e94-54aa-8726-7aa38031fca2",
+            "name": "sample-app",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2",
+            "project": {
+              "id": "b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+              "name": "Testing",
+              "state": "unchanged",
+              "visibility": "unchanged",
+              "lastUpdateTime": "1970-01-01T00:00:00"
+            }
+          },
+          "pullRequestId": 13,
+          "codeReviewId": 13,
+          "status": "active",
+          "createdBy": {
+            "displayName": "example-app",
+            "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "_links": {
+              "avatar": {
+                "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+              }
+            },
+            "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+            "imageUrl": "{{pack.base_url}}/ado/example-org/_api/_common/identityImage?id=7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+          },
+          "creationDate": "1970-01-01T22:10:29.4128262Z",
+          "title": "Example live pull request 160959",
+          "description": "Placeholder (example.com).",
+          "sourceRefName": "refs/heads/feature/second",
+          "targetRefName": "refs/heads/live-target-160959",
+          "mergeStatus": "succeeded",
+          "isDraft": false,
+          "mergeId": "b2bc49e8-e80a-5eb0-8c2b-71636c1af42e",
+          "lastMergeSourceCommit": {
+            "commitId": "8350b0cc694817d81e95b21e6104d93aabcc4a9a",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/8350b0cc694817d81e95b21e6104d93aabcc4a9a"
+          },
+          "lastMergeTargetCommit": {
+            "commitId": "06b466e5bae4d00c5fc101e27338a3cae6fa652f",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/06b466e5bae4d00c5fc101e27338a3cae6fa652f"
+          },
+          "lastMergeCommit": {
+            "commitId": "95f13b8bac0d6ae70f53bac279938c20f5c644dc",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/95f13b8bac0d6ae70f53bac279938c20f5c644dc"
+          },
+          "reviewers": [],
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/13",
+          "supportsIterations": true
+        },
+        {
+          "repository": {
+            "id": "364a1782-9e94-54aa-8726-7aa38031fca2",
+            "name": "sample-app",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2",
+            "project": {
+              "id": "b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+              "name": "Testing",
+              "state": "unchanged",
+              "visibility": "unchanged",
+              "lastUpdateTime": "1970-01-01T00:00:00"
+            }
+          },
+          "pullRequestId": 12,
+          "codeReviewId": 12,
+          "status": "active",
+          "createdBy": {
+            "displayName": "example-app",
+            "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "_links": {
+              "avatar": {
+                "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+              }
+            },
+            "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+            "imageUrl": "{{pack.base_url}}/ado/example-org/_api/_common/identityImage?id=7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+          },
+          "creationDate": "1970-01-01T22:06:14.9567531Z",
+          "title": "Example live pull request 160544",
+          "description": "Placeholder (example.com).",
+          "sourceRefName": "refs/heads/feature/second",
+          "targetRefName": "refs/heads/live-target-160544",
+          "mergeStatus": "succeeded",
+          "isDraft": false,
+          "mergeId": "3b449e5b-19c7-5581-9218-e557cfe6edf7",
+          "lastMergeSourceCommit": {
+            "commitId": "8350b0cc694817d81e95b21e6104d93aabcc4a9a",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/8350b0cc694817d81e95b21e6104d93aabcc4a9a"
+          },
+          "lastMergeTargetCommit": {
+            "commitId": "06b466e5bae4d00c5fc101e27338a3cae6fa652f",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/06b466e5bae4d00c5fc101e27338a3cae6fa652f"
+          },
+          "lastMergeCommit": {
+            "commitId": "4b4cba1f0ffed14c3e98e4671ac7fea0b6f5cb5a",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/4b4cba1f0ffed14c3e98e4671ac7fea0b6f5cb5a"
+          },
+          "reviewers": [],
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/12",
+          "supportsIterations": true
+        },
+        {
+          "repository": {
+            "id": "364a1782-9e94-54aa-8726-7aa38031fca2",
+            "name": "sample-app",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2",
+            "project": {
+              "id": "b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+              "name": "Testing",
+              "state": "unchanged",
+              "visibility": "unchanged",
+              "lastUpdateTime": "1970-01-01T00:00:00"
+            }
+          },
+          "pullRequestId": 11,
+          "codeReviewId": 11,
+          "status": "active",
+          "createdBy": {
+            "displayName": "example-app",
+            "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "_links": {
+              "avatar": {
+                "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+              }
+            },
+            "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+            "imageUrl": "{{pack.base_url}}/ado/example-org/_api/_common/identityImage?id=7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+          },
+          "creationDate": "1970-01-01T22:05:07.1097311Z",
+          "title": "Example live pull request 160431",
+          "description": "Placeholder (example.com).",
+          "sourceRefName": "refs/heads/feature/second",
+          "targetRefName": "refs/heads/live-target-160431",
+          "mergeStatus": "succeeded",
+          "isDraft": false,
+          "mergeId": "4bdff7a3-db32-5b96-8a59-eec7a0f60fc1",
+          "lastMergeSourceCommit": {
+            "commitId": "8350b0cc694817d81e95b21e6104d93aabcc4a9a",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/8350b0cc694817d81e95b21e6104d93aabcc4a9a"
+          },
+          "lastMergeTargetCommit": {
+            "commitId": "06b466e5bae4d00c5fc101e27338a3cae6fa652f",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/06b466e5bae4d00c5fc101e27338a3cae6fa652f"
+          },
+          "lastMergeCommit": {
+            "commitId": "49257bd7abe7185a76acdeaaaef3f2f568751891",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/49257bd7abe7185a76acdeaaaef3f2f568751891"
+          },
+          "reviewers": [],
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11",
+          "supportsIterations": true
+        },
+        {
+          "repository": {
+            "id": "364a1782-9e94-54aa-8726-7aa38031fca2",
+            "name": "sample-app",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2",
+            "project": {
+              "id": "b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+              "name": "Testing",
+              "state": "unchanged",
+              "visibility": "unchanged",
+              "lastUpdateTime": "1970-01-01T00:00:00"
+            }
+          },
+          "pullRequestId": 10,
+          "codeReviewId": 10,
+          "status": "active",
+          "createdBy": {
+            "displayName": "example-app",
+            "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "_links": {
+              "avatar": {
+                "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+              }
+            },
+            "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+            "imageUrl": "{{pack.base_url}}/ado/example-org/_api/_common/identityImage?id=7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+          },
+          "creationDate": "1970-01-01T23:49:03.1555248Z",
+          "title": "Example live pull request 174828",
+          "description": "Placeholder (example.com).",
+          "sourceRefName": "refs/heads/feature/second",
+          "targetRefName": "refs/heads/live-target-174828",
+          "mergeStatus": "succeeded",
+          "isDraft": false,
+          "mergeId": "2d1fe53f-5eb3-559c-afec-608c06c632e8",
+          "lastMergeSourceCommit": {
+            "commitId": "8350b0cc694817d81e95b21e6104d93aabcc4a9a",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/8350b0cc694817d81e95b21e6104d93aabcc4a9a"
+          },
+          "lastMergeTargetCommit": {
+            "commitId": "06b466e5bae4d00c5fc101e27338a3cae6fa652f",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/06b466e5bae4d00c5fc101e27338a3cae6fa652f"
+          },
+          "lastMergeCommit": {
+            "commitId": "0d57651d0174c900b39048a343a772735ae5d9b9",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/0d57651d0174c900b39048a343a772735ae5d9b9"
+          },
+          "reviewers": [],
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/10",
+          "supportsIterations": true
+        },
+        {
+          "repository": {
+            "id": "364a1782-9e94-54aa-8726-7aa38031fca2",
+            "name": "sample-app",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2",
+            "project": {
+              "id": "b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+              "name": "Testing",
+              "state": "unchanged",
+              "visibility": "unchanged",
+              "lastUpdateTime": "1970-01-01T00:00:00"
+            }
+          },
+          "pullRequestId": 8,
+          "codeReviewId": 8,
+          "status": "active",
+          "createdBy": {
+            "displayName": "example-app",
+            "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "_links": {
+              "avatar": {
+                "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+              }
+            },
+            "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+            "imageUrl": "{{pack.base_url}}/ado/example-org/_api/_common/identityImage?id=7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+          },
+          "creationDate": "1970-01-01T19:12:00.9929175Z",
+          "title": "Example live pull request r131133",
+          "description": "Placeholder (example.com).",
+          "sourceRefName": "refs/heads/feature/second",
+          "targetRefName": "refs/heads/live-target-r131133",
+          "mergeStatus": "succeeded",
+          "isDraft": false,
+          "mergeId": "ad35c561-4987-5a46-929d-c33ef2ec6786",
+          "lastMergeSourceCommit": {
+            "commitId": "8350b0cc694817d81e95b21e6104d93aabcc4a9a",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/8350b0cc694817d81e95b21e6104d93aabcc4a9a"
+          },
+          "lastMergeTargetCommit": {
+            "commitId": "06b466e5bae4d00c5fc101e27338a3cae6fa652f",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/06b466e5bae4d00c5fc101e27338a3cae6fa652f"
+          },
+          "lastMergeCommit": {
+            "commitId": "2cd4322251ce498bf5764c7d4436bf6512d39085",
+            "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/2cd4322251ce498bf5764c7d4436bf6512d39085"
+          },
+          "reviewers": [],
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/8",
+          "supportsIterations": true
+        }
+      ],
+      "count": 5
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "list_pull_requests",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "searchCriteria.status": "all",
+          "$top": "5",
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "list_pull_requests--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

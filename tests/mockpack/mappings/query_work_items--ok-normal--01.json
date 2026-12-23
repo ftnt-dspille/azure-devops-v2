@@ -1,0 +1,68 @@
+{
+  "name": "query_work_items ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/example-org/Testing/_apis/wit/wiql",
+    "queryParameters": {
+      "$top": {
+        "equalTo": "5"
+      },
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "queryType": "flat",
+      "queryResultType": "workItem",
+      "asOf": "1970-01-01T15:55:33.037Z",
+      "columns": [
+        {
+          "referenceName": "System.Id",
+          "name": "ID",
+          "url": "{{pack.base_url}}/ado/example-org/_apis/wit/fields/System.Id"
+        }
+      ],
+      "workItems": [
+        {
+          "id": 23,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/23"
+        }
+      ]
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "query_work_items",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "$top": "5",
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"query\": \"Select [System.Id] From WorkItems Where [System.Id] = 23\"}"
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "query_work_items--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

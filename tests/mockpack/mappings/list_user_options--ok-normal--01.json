@@ -1,0 +1,168 @@
+{
+  "name": "list_user_options ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/_apis/graph/users",
+    "queryParameters": {
+      "$top": {
+        "equalTo": "100"
+      },
+      "api-version": {
+        "equalTo": "7.1-preview.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1-preview.1"
+    },
+    "jsonBody": {
+      "count": 4,
+      "value": [
+        {
+          "subjectKind": "user",
+          "domain": "Build",
+          "principalName": "b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+          "mailAddress": "",
+          "origin": "vsts",
+          "originId": "c7e3c319-0373-508e-ae4c-118200e78a1b",
+          "displayName": "Example Build Service (example-org)",
+          "_links": {
+            "self": {
+              "href": "https://vssps.dev.azure.com/example-org/_apis/Graph/Users/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOmY0M2QxNmMxLTViOTMtNDBjZS04ZWY3LWUxYjg4NzNmZTJkMQ"
+            },
+            "memberships": {
+              "href": "https://vssps.dev.azure.com/example-org/_apis/Graph/Memberships/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOmY0M2QxNmMxLTViOTMtNDBjZS04ZWY3LWUxYjg4NzNmZTJkMQ"
+            },
+            "membershipState": {
+              "href": "https://vssps.dev.azure.com/example-org/_apis/Graph/MembershipStates/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOmY0M2QxNmMxLTViOTMtNDBjZS04ZWY3LWUxYjg4NzNmZTJkMQ"
+            },
+            "storageKey": {
+              "href": "https://vssps.dev.azure.com/example-org/_apis/Graph/StorageKeys/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOmY0M2QxNmMxLTViOTMtNDBjZS04ZWY3LWUxYjg4NzNmZTJkMQ"
+            },
+            "avatar": {
+              "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOmY0M2QxNmMxLTViOTMtNDBjZS04ZWY3LWUxYjg4NzNmZTJkMQ"
+            }
+          },
+          "url": "https://vssps.dev.azure.com/example-org/_apis/Graph/Users/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOmY0M2QxNmMxLTViOTMtNDBjZS04ZWY3LWUxYjg4NzNmZTJkMQ",
+          "descriptor": "svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOmY0M2QxNmMxLTViOTMtNDBjZS04ZWY3LWUxYjg4NzNmZTJkMQ"
+        },
+        {
+          "subjectKind": "user",
+          "domain": "Build",
+          "principalName": "128d586d-b875-511e-b563-1119e3ebf463",
+          "mailAddress": "",
+          "origin": "vsts",
+          "originId": "2e4e0056-7f19-5885-a011-730710549d22",
+          "displayName": "Project Collection Build Service (P128d586d-b875-511e-b563-1119e3ebf463)",
+          "_links": {
+            "self": {
+              "href": "https://vssps.dev.azure.com/example-org/_apis/Graph/Users/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOjE1MzUyZjIzLWI0YzktNDJjOC1iZjIxLTE4YjA0ODVjN2FiMw"
+            },
+            "memberships": {
+              "href": "https://vssps.dev.azure.com/example-org/_apis/Graph/Memberships/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOjE1MzUyZjIzLWI0YzktNDJjOC1iZjIxLTE4YjA0ODVjN2FiMw"
+            },
+            "membershipState": {
+              "href": "https://vssps.dev.azure.com/example-org/_apis/Graph/MembershipStates/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOjE1MzUyZjIzLWI0YzktNDJjOC1iZjIxLTE4YjA0ODVjN2FiMw"
+            },
+            "storageKey": {
+              "href": "https://vssps.dev.azure.com/example-org/_apis/Graph/StorageKeys/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOjE1MzUyZjIzLWI0YzktNDJjOC1iZjIxLTE4YjA0ODVjN2FiMw"
+            },
+            "avatar": {
+              "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOjE1MzUyZjIzLWI0YzktNDJjOC1iZjIxLTE4YjA0ODVjN2FiMw"
+            }
+          },
+          "url": "https://vssps.dev.azure.com/example-org/_apis/Graph/Users/svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOjE1MzUyZjIzLWI0YzktNDJjOC1iZjIxLTE4YjA0ODVjN2FiMw",
+          "descriptor": "svc.ODk0YzRjZGUtM2U5OS00MGQ2LWI2NGUtODAwYWZiNjMxOTMzOkJ1aWxkOjE1MzUyZjIzLWI0YzktNDJjOC1iZjIxLTE4YjA0ODVjN2FiMw"
+        },
+        {
+          "subjectKind": "user",
+          "domain": "AgentPool",
+          "principalName": "8fdc8400-7d69-5453-853a-682d3e4ba8ee",
+          "mailAddress": "",
+          "origin": "vsts",
+          "originId": "89d8572b-44e2-5c68-81be-539a16c565c6",
+          "displayName": "Agent Pool Service (9)",
+          "_links": {
+            "self": {
+              "href": "https://vssps.dev.azure.com/example-org/_apis/Graph/Users/svc.MTUzNTJmMjMtYjRjOS00MmM4LWJmMjEtMThiMDQ4NWM3YWIzOkFnZW50UG9vbDo5NWYyMDVjMi1lNWMwLTRjMGItODFiNy0xOTE2ZTQzZDE2M2E"
+            },
+            "memberships": {
+              "href": "https://vssps.dev.azure.com/example-org/_apis/Graph/Memberships/svc.MTUzNTJmMjMtYjRjOS00MmM4LWJmMjEtMThiMDQ4NWM3YWIzOkFnZW50UG9vbDo5NWYyMDVjMi1lNWMwLTRjMGItODFiNy0xOTE2ZTQzZDE2M2E"
+            },
+            "membershipState": {
+              "href": "https://vssps.dev.azure.com/example-org/_apis/Graph/MembershipStates/svc.MTUzNTJmMjMtYjRjOS00MmM4LWJmMjEtMThiMDQ4NWM3YWIzOkFnZW50UG9vbDo5NWYyMDVjMi1lNWMwLTRjMGItODFiNy0xOTE2ZTQzZDE2M2E"
+            },
+            "storageKey": {
+              "href": "https://vssps.dev.azure.com/example-org/_apis/Graph/StorageKeys/svc.MTUzNTJmMjMtYjRjOS00MmM4LWJmMjEtMThiMDQ4NWM3YWIzOkFnZW50UG9vbDo5NWYyMDVjMi1lNWMwLTRjMGItODFiNy0xOTE2ZTQzZDE2M2E"
+            },
+            "avatar": {
+              "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/svc.MTUzNTJmMjMtYjRjOS00MmM4LWJmMjEtMThiMDQ4NWM3YWIzOkFnZW50UG9vbDo5NWYyMDVjMi1lNWMwLTRjMGItODFiNy0xOTE2ZTQzZDE2M2E"
+            }
+          },
+          "url": "https://vssps.dev.azure.com/example-org/_apis/Graph/Users/svc.MTUzNTJmMjMtYjRjOS00MmM4LWJmMjEtMThiMDQ4NWM3YWIzOkFnZW50UG9vbDo5NWYyMDVjMi1lNWMwLTRjMGItODFiNy0xOTE2ZTQzZDE2M2E",
+          "descriptor": "svc.MTUzNTJmMjMtYjRjOS00MmM4LWJmMjEtMThiMDQ4NWM3YWIzOkFnZW50UG9vbDo5NWYyMDVjMi1lNWMwLTRjMGItODFiNy0xOTE2ZTQzZDE2M2E"
+        },
+        {
+          "subjectKind": "user",
+          "metaType": "member",
+          "directoryAlias": "example-org",
+          "domain": "7b5e151a-0dc4-50fd-b691-360f35f13756",
+          "principalName": "user-66dd6ad2@example.com",
+          "mailAddress": "user-66dd6ad2@example.com",
+          "origin": "aad",
+          "originId": "b83b0517-dc57-5663-9b61-06e0bfd66bce",
+          "displayName": "Example User",
+          "_links": {
+            "self": {
+              "href": "https://vssps.dev.azure.com/example-org/_apis/Graph/Users/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+            },
+            "memberships": {
+              "href": "https://vssps.dev.azure.com/example-org/_apis/Graph/Memberships/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+            },
+            "membershipState": {
+              "href": "https://vssps.dev.azure.com/example-org/_apis/Graph/MembershipStates/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+            },
+            "storageKey": {
+              "href": "https://vssps.dev.azure.com/example-org/_apis/Graph/StorageKeys/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+            },
+            "avatar": {
+              "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+            }
+          },
+          "url": "https://vssps.dev.azure.com/example-org/_apis/Graph/Users/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi",
+          "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+        }
+      ]
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "list_user_options",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "$top": "100",
+          "api-version": "7.1-preview.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "vssps"
+    }
+  },
+  "scenarioName": "list_user_options--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

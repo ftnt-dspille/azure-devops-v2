@@ -1,0 +1,136 @@
+{
+  "name": "get_pull_requests_by_id ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/7b5e151a-0dc4-50fd-b691-360f35f13756/oauth2/v2.0/token"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-ms-request-id": "763e2ef8-24c3-5a7c-8534-12b827369835"
+    },
+    "jsonBody": {
+      "token_type": "Bearer",
+      "expires_in": 3599,
+      "ext_expires_in": 3599,
+      "access_token": "REDACTED"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_pull_requests_by_id",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/x-www-form-urlencoded"
+        },
+        "request_body": "grant_type=client_credentials&client_id=dad70caa-d6ff-5f0d-91a5-5132280a09d1&client_secret=REDACTED&scope=db58b3cd-5e34-57fb-94d1-f6d802c976ce%2F.default"
+      },
+      "host": "login",
+      "case_meta": {
+        "config": {
+          "server_url": "https://dev.azure.com",
+          "organization": "example-org",
+          "project": "Testing",
+          "auth_type": "Entra ID Service Principal",
+          "tenant_id": "7b5e151a-0dc4-50fd-b691-360f35f13756",
+          "client_id": "dad70caa-d6ff-5f0d-91a5-5132280a09d1",
+          "client_secret": "REDACTED",
+          "api_version": "7.1",
+          "verify_ssl": true
+        },
+        "params": {
+          "pull_request_id": 11
+        },
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "repository": {
+            "id": "364a1782-9e94-54aa-8726-7aa38031fca2",
+            "name": "sample-app",
+            "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2",
+            "project": {
+              "id": "b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+              "name": "Testing",
+              "url": "https://dev.azure.com/example-org/_apis/projects/b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+              "state": "wellFormed",
+              "revision": 12,
+              "visibility": "private",
+              "lastUpdateTime": "1970-01-01T18:39:07.76Z"
+            },
+            "size": 14840,
+            "remoteUrl": "https://user-a838fe4a@example.com/example-org/Testing/_git/sample-app",
+            "sshUrl": "user-f7b2af2f@example.com:v3/example-org/Testing/sample-app",
+            "webUrl": "https://dev.azure.com/example-org/Testing/_git/sample-app",
+            "isDisabled": false,
+            "isInMaintenance": false
+          },
+          "pullRequestId": 11,
+          "codeReviewId": 11,
+          "status": "active",
+          "createdBy": {
+            "displayName": "person-0ee6f4e4",
+            "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+              }
+            },
+            "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+            "imageUrl": "https://dev.azure.com/example-org/_api/_common/identityImage?id=7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+          },
+          "creationDate": "1970-01-01T22:05:07.1097311Z",
+          "title": "Example live pull request 160431",
+          "description": "Placeholder (example.com).",
+          "sourceRefName": "refs/heads/feature/second",
+          "targetRefName": "refs/heads/live-target-160431",
+          "mergeStatus": "succeeded",
+          "isDraft": false,
+          "mergeId": "4bdff7a3-db32-5b96-8a59-eec7a0f60fc1",
+          "lastMergeSourceCommit": {
+            "commitId": "8350b0cc694817d81e95b21e6104d93aabcc4a9a",
+            "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/8350b0cc694817d81e95b21e6104d93aabcc4a9a"
+          },
+          "lastMergeTargetCommit": {
+            "commitId": "06b466e5bae4d00c5fc101e27338a3cae6fa652f",
+            "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/06b466e5bae4d00c5fc101e27338a3cae6fa652f"
+          },
+          "lastMergeCommit": {
+            "commitId": "49257bd7abe7185a76acdeaaaef3f2f568751891",
+            "author": {
+              "name": "example-app",
+              "email": "example-app",
+              "date": "1970-01-01T22:10:23Z"
+            },
+            "committer": {
+              "name": "example-app",
+              "email": "example-app",
+              "date": "1970-01-01T22:10:23Z"
+            },
+            "comment": "Merge pull request 11 from feature/second into live-target-160431",
+            "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/49257bd7abe7185a76acdeaaaef3f2f568751891"
+          },
+          "reviewers": [],
+          "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pullRequests/11",
+          "supportsIterations": true,
+          "artifactId": "vstfs:///Git/PullRequestId/b18cbae1-a287-570a-bf94-5fc4c88bc1aa%2f8856ff91-a68c-4faa-bf02-cfb7c238d2cf%2f11"
+        },
+        "error": null
+      }
+    }
+  },
+  "scenarioName": "get_pull_requests_by_id--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

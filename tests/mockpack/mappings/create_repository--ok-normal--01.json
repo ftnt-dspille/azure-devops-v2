@@ -1,0 +1,70 @@
+{
+  "name": "create_repository ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/_apis/projects/Testing",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "id": "b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+      "name": "Testing",
+      "url": "{{pack.base_url}}/ado/example-org/_apis/projects/b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+      "state": "wellFormed",
+      "revision": 12,
+      "_links": {
+        "self": {
+          "href": "{{pack.base_url}}/ado/example-org/_apis/projects/b18cbae1-a287-570a-bf94-5fc4c88bc1aa"
+        },
+        "collection": {
+          "href": "{{pack.base_url}}/ado/example-org/_apis/projectCollections/128d586d-b875-511e-b563-1119e3ebf463"
+        },
+        "web": {
+          "href": "{{pack.base_url}}/ado/example-org/Testing"
+        }
+      },
+      "visibility": "private",
+      "defaultTeam": {
+        "id": "fd412344-e612-52b2-87f3-e54441d3b99c",
+        "name": "Testing Team",
+        "url": "{{pack.base_url}}/ado/example-org/_apis/projects/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/teams/fd412344-e612-52b2-87f3-e54441d3b99c"
+      },
+      "lastUpdateTime": "1970-01-01T18:39:07.76Z"
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_repository",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "create_repository--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "revoke_service_connection_pipeline_access ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "PATCH",
+    "urlPath": "/example-org/Testing/_apis/pipelines/pipelinePermissions/endpoint/c7638672-083b-57cd-bdb3-930c42d428d3",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1-preview.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "jsonBody": {
+      "resource": {
+        "id": "c7638672-083b-57cd-bdb3-930c42d428d3",
+        "type": "endpoint"
+      },
+      "allPipelines": {
+        "authorized": false,
+        "authorizedBy": {
+          "displayName": "example-app",
+          "id": "00000000-0000-0000-0000-000000000000"
+        },
+        "authorizedOn": "1970-01-01T00:00:00.000Z"
+      },
+      "pipelines": []
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "revoke_service_connection_pipeline_access",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "derived",
+      "auth": true,
+      "note": "Derived from the Azure DevOps REST API 7.1 reference: the operation changes shared organization state (pipeline runs, service connection authorization, user licenses), so it was not run against the test organization.",
+      "host": "ado"
+    }
+  }
+}

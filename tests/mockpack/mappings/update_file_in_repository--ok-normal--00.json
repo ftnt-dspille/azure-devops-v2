@@ -1,0 +1,149 @@
+{
+  "name": "update_file_in_repository ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/7b5e151a-0dc4-50fd-b691-360f35f13756/oauth2/v2.0/token"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-ms-request-id": "3a1caa24-ab6a-5fb5-b84c-9cfe001662ed"
+    },
+    "jsonBody": {
+      "token_type": "Bearer",
+      "expires_in": 3599,
+      "ext_expires_in": 3599,
+      "access_token": "REDACTED"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "update_file_in_repository",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/x-www-form-urlencoded"
+        },
+        "request_body": "grant_type=client_credentials&client_id=dad70caa-d6ff-5f0d-91a5-5132280a09d1&client_secret=REDACTED&scope=db58b3cd-5e34-57fb-94d1-f6d802c976ce%2F.default"
+      },
+      "host": "login",
+      "case_meta": {
+        "config": {
+          "server_url": "https://dev.azure.com",
+          "organization": "example-org",
+          "project": "Testing",
+          "auth_type": "Entra ID Service Principal",
+          "tenant_id": "7b5e151a-0dc4-50fd-b691-360f35f13756",
+          "client_id": "dad70caa-d6ff-5f0d-91a5-5132280a09d1",
+          "client_secret": "REDACTED",
+          "api_version": "7.1",
+          "verify_ssl": true
+        },
+        "params": {
+          "repository_id": "sample-app",
+          "branch": "mockpack-tw-branch",
+          "commit_message": "Edit file",
+          "file_path": "/docs/tw.md",
+          "content": "hello again"
+        },
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "commits": [
+            {
+              "treeId": "0274c58dbec367a730672cb008ca35437650146d",
+              "commitId": "1368f21425bd44d3cff6b21d62699827b357127c",
+              "author": {
+                "name": "example-app",
+                "date": "1970-01-01T15:57:15Z"
+              },
+              "committer": {
+                "name": "example-app",
+                "date": "1970-01-01T15:57:15Z"
+              },
+              "comment": "Edit file",
+              "parents": [
+                "45a9a481c5df17597cc9ee789661cdc1672ce394"
+              ],
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/1368f21425bd44d3cff6b21d62699827b357127c"
+            }
+          ],
+          "refUpdates": [
+            {
+              "repositoryId": "364a1782-9e94-54aa-8726-7aa38031fca2",
+              "name": "refs/heads/mockpack-tw-branch",
+              "oldObjectId": "45a9a481c5df17597cc9ee789661cdc1672ce394",
+              "newObjectId": "1368f21425bd44d3cff6b21d62699827b357127c"
+            }
+          ],
+          "repository": {
+            "id": "364a1782-9e94-54aa-8726-7aa38031fca2",
+            "name": "sample-app",
+            "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2",
+            "project": {
+              "id": "b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+              "name": "Testing",
+              "url": "https://dev.azure.com/example-org/_apis/projects/b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+              "state": "wellFormed",
+              "revision": 12,
+              "visibility": "private",
+              "lastUpdateTime": "1970-01-01T18:39:07.76Z"
+            },
+            "size": 14840,
+            "remoteUrl": "https://user-a838fe4a@example.com/example-org/Testing/_git/sample-app",
+            "sshUrl": "user-f7b2af2f@example.com:v3/example-org/Testing/sample-app",
+            "webUrl": "https://dev.azure.com/example-org/Testing/_git/sample-app",
+            "isDisabled": false,
+            "isInMaintenance": false
+          },
+          "pushedBy": {
+            "displayName": "person-0ee6f4e4",
+            "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+              }
+            },
+            "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+            "imageUrl": "https://dev.azure.com/example-org/_api/_common/identityImage?id=7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+            "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+          },
+          "pushId": 203,
+          "date": "1970-01-01T15:57:15.4271868Z",
+          "url": "https://dev.azure.com/example-org/Testing/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pushes/203",
+          "_links": {
+            "self": {
+              "href": "https://dev.azure.com/example-org/Testing/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pushes/203"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+            },
+            "commits": {
+              "href": "https://dev.azure.com/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pushes/203/commits"
+            },
+            "pusher": {
+              "href": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e"
+            },
+            "refs": {
+              "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/refs/heads/mockpack-tw-branch"
+            }
+          }
+        },
+        "error": null
+      }
+    }
+  },
+  "scenarioName": "update_file_in_repository--ok-normal",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

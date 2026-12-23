@@ -1,0 +1,128 @@
+{
+  "name": "delete_existing_file_in_repository ok-normal step 2",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/example-org/Testing/_apis/git/repositories/sample-app/pushes",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 201,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "commits": [
+        {
+          "treeId": "0274c58dbec367a730672cb008ca35437650146d",
+          "commitId": "68c45eec83322fb631562783a0dfbf5cc51d5984",
+          "author": {
+            "name": "example-app",
+            "date": "1970-01-01T15:57:18Z"
+          },
+          "committer": {
+            "name": "example-app",
+            "date": "1970-01-01T15:57:18Z"
+          },
+          "comment": "Remove file",
+          "parents": [
+            "5e1c86e346f64def0b7ee749e99e8ad2f1e47682"
+          ],
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/commits/68c45eec83322fb631562783a0dfbf5cc51d5984"
+        }
+      ],
+      "refUpdates": [
+        {
+          "repositoryId": "364a1782-9e94-54aa-8726-7aa38031fca2",
+          "name": "refs/heads/mockpack-tw-branch",
+          "oldObjectId": "5e1c86e346f64def0b7ee749e99e8ad2f1e47682",
+          "newObjectId": "68c45eec83322fb631562783a0dfbf5cc51d5984"
+        }
+      ],
+      "repository": {
+        "id": "364a1782-9e94-54aa-8726-7aa38031fca2",
+        "name": "sample-app",
+        "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2",
+        "project": {
+          "id": "b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+          "name": "Testing",
+          "url": "{{pack.base_url}}/ado/example-org/_apis/projects/b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+          "state": "wellFormed",
+          "revision": 12,
+          "visibility": "private",
+          "lastUpdateTime": "1970-01-01T18:39:07.76Z"
+        },
+        "size": 14840,
+        "remoteUrl": "https://user-a838fe4a@example.com/example-org/Testing/_git/sample-app",
+        "sshUrl": "user-f7b2af2f@example.com:v3/example-org/Testing/sample-app",
+        "webUrl": "{{pack.base_url}}/ado/example-org/Testing/_git/sample-app",
+        "isDisabled": false,
+        "isInMaintenance": false
+      },
+      "pushedBy": {
+        "displayName": "example-app",
+        "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+        "_links": {
+          "avatar": {
+            "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+          }
+        },
+        "id": "7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+        "uniqueName": "7b5e151a-0dc4-50fd-b691-360f35f13756\\1042e084-5f2d-5933-98d4-a3066448a38b",
+        "imageUrl": "{{pack.base_url}}/ado/example-org/_api/_common/identityImage?id=7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e",
+        "descriptor": "aadsp.OGY4ZTUyMTctMzJjOC03NjlmLWI2NDEtZDI1ZWExNWRmNjJh"
+      },
+      "pushId": 205,
+      "date": "1970-01-01T15:57:18.508275Z",
+      "url": "{{pack.base_url}}/ado/example-org/Testing/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pushes/205",
+      "_links": {
+        "self": {
+          "href": "{{pack.base_url}}/ado/example-org/Testing/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pushes/205"
+        },
+        "repository": {
+          "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+        },
+        "commits": {
+          "href": "{{pack.base_url}}/ado/example-org/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/pushes/205/commits"
+        },
+        "pusher": {
+          "href": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/7c42ed6d-2d62-57a7-a4fc-2f9a0ad7617e"
+        },
+        "refs": {
+          "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/refs/heads/mockpack-tw-branch"
+        }
+      }
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "delete_existing_file_in_repository",
+      "case": "ok-normal",
+      "step": 2,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"refUpdates\": [{\"name\": \"refs/heads/mockpack-tw-branch\", \"oldObjectId\": \"5e1c86e346f64def0b7ee749e99e8ad2f1e47682\"}], \"commits\": [{\"comment\": \"Remove file\", \"changes\": [{\"changeType\": \"delete\", \"item\": {\"path\": \"/docs/push.md\"}}]}]}"
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "delete_existing_file_in_repository--ok-normal",
+  "requiredScenarioState": "step-2",
+  "newScenarioState": "step-3"
+}

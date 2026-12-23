@@ -1,0 +1,72 @@
+{
+  "name": "create_branch ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/git/repositories/sample-app/refs",
+    "queryParameters": {
+      "filter": {
+        "equalTo": "heads/main"
+      },
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "value": [
+        {
+          "name": "refs/heads/main",
+          "objectId": "06b466e5bae4d00c5fc101e27338a3cae6fa652f",
+          "creator": {
+            "displayName": "Example User",
+            "url": "https://spsprodcus7.vssps.visualstudio.com/A894c4cde-3e99-40d6-b64e-800afb631933/_apis/Identities/a73cc45a-f06d-506d-b08d-071f0263228f",
+            "_links": {
+              "avatar": {
+                "href": "{{pack.base_url}}/ado/example-org/_apis/GraphProfile/MemberAvatars/aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+              }
+            },
+            "id": "a73cc45a-f06d-506d-b08d-071f0263228f",
+            "uniqueName": "user-66dd6ad2@example.com",
+            "imageUrl": "{{pack.base_url}}/ado/example-org/_api/_common/identityImage?id=a73cc45a-f06d-506d-b08d-071f0263228f",
+            "descriptor": "aad.OWFjNDgwMjEtMTIxZS03ZDZjLWI1NGMtZjEwOTE5MTcwNjBi"
+          },
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/refs?filter=heads%2Fmain"
+        }
+      ],
+      "count": 1
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_branch",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "filter": "heads/main",
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "create_branch--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

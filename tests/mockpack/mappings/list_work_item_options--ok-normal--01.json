@@ -1,0 +1,166 @@
+{
+  "name": "list_work_item_options ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/example-org/Testing/_apis/wit/wiql",
+    "queryParameters": {
+      "$top": {
+        "equalTo": "100"
+      },
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "queryType": "flat",
+      "queryResultType": "workItem",
+      "asOf": "1970-01-01T15:55:31.81Z",
+      "columns": [
+        {
+          "referenceName": "System.Id",
+          "name": "ID",
+          "url": "{{pack.base_url}}/ado/example-org/_apis/wit/fields/System.Id"
+        }
+      ],
+      "sortColumns": [
+        {
+          "field": {
+            "referenceName": "System.ChangedDate",
+            "name": "Changed Date",
+            "url": "{{pack.base_url}}/ado/example-org/_apis/wit/fields/System.ChangedDate"
+          },
+          "descending": true
+        }
+      ],
+      "workItems": [
+        {
+          "id": 23,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/23"
+        },
+        {
+          "id": 22,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/22"
+        },
+        {
+          "id": 21,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/21"
+        },
+        {
+          "id": 1,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/1"
+        },
+        {
+          "id": 20,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/20"
+        },
+        {
+          "id": 19,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/19"
+        },
+        {
+          "id": 18,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/18"
+        },
+        {
+          "id": 17,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/17"
+        },
+        {
+          "id": 16,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/16"
+        },
+        {
+          "id": 15,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/15"
+        },
+        {
+          "id": 14,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/14"
+        },
+        {
+          "id": 13,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/13"
+        },
+        {
+          "id": 12,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/12"
+        },
+        {
+          "id": 11,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/11"
+        },
+        {
+          "id": 10,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/10"
+        },
+        {
+          "id": 9,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/9"
+        },
+        {
+          "id": 8,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/8"
+        },
+        {
+          "id": 7,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/7"
+        },
+        {
+          "id": 6,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/6"
+        },
+        {
+          "id": 5,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/5"
+        },
+        {
+          "id": 4,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/4"
+        },
+        {
+          "id": 2,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/2"
+        },
+        {
+          "id": 3,
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItems/3"
+        }
+      ]
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "list_work_item_options",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "$top": "100",
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"query\": \"select [System.Id] from WorkItems where [System.TeamProject] = @project order by [System.ChangedDate] desc\"}"
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "list_work_item_options--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

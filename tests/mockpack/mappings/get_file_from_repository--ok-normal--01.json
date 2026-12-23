@@ -1,0 +1,84 @@
+{
+  "name": "get_file_from_repository ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/git/repositories/sample-app/items",
+    "queryParameters": {
+      "path": {
+        "equalTo": "/README.md"
+      },
+      "versionDescriptor.version": {
+        "equalTo": "main"
+      },
+      "versionDescriptor.versionType": {
+        "equalTo": "branch"
+      },
+      "includeContent": {
+        "equalTo": "true"
+      },
+      "$format": {
+        "equalTo": "json"
+      },
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "objectId": "c3719705491ee525cce25aad60950fc84470e064",
+      "gitObjectType": "blob",
+      "commitId": "06b466e5bae4d00c5fc101e27338a3cae6fa652f",
+      "path": "/README.md",
+      "content": "# sample-app\n\nPlaceholder repository for connector tests (example.com).\n",
+      "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/items?path=%2FREADME.md&versionType=Branch&version=main&versionOptions=None",
+      "_links": {
+        "self": {
+          "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/items?path=%2FREADME.md&versionType=Branch&version=main&versionOptions=None"
+        },
+        "repository": {
+          "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2"
+        },
+        "blob": {
+          "href": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/git/repositories/364a1782-9e94-54aa-8726-7aa38031fca2/blobs/c3719705491ee525cce25aad60950fc84470e064"
+        }
+      }
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_file_from_repository",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "path": "/README.md",
+          "versionDescriptor.version": "main",
+          "versionDescriptor.versionType": "branch",
+          "includeContent": "true",
+          "$format": "json",
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "get_file_from_repository--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

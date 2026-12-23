@@ -90,7 +90,7 @@ def list_user_options(config, params):
     """Organization users (Graph), value = principal name (a reviewer or user action resolves it)."""
     client = _client(config)
     data = client.request('GET', '/_apis/graph/users', params={'$top': PICK_LIMIT, 'api-version': PREVIEW_IDENTITY},
-                          base=VSSPS + client.organization)
+                          base=client.vssps_base)
     options = []
     for user in _items(data):
         value = user.get('principalName') or user.get('mailAddress')

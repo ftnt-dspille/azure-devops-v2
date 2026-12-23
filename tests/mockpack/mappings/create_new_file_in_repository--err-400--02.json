@@ -1,0 +1,52 @@
+{
+  "name": "create_new_file_in_repository err-400 step 2",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/example-org/Testing/_apis/git/repositories/sample-app/pushes",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "jsonBody": {
+      "$id": "1",
+      "innerException": null,
+      "message": "The path '/docs/tw.md' specified in the add operation already exists. Please specify a new path.\r\nParameter name: newPush",
+      "typeName": "Microsoft.TeamFoundation.SourceControl.WebServer.InvalidArgumentValueException, Microsoft.TeamFoundation.SourceControl.WebServer",
+      "typeKey": "InvalidArgumentValueException",
+      "errorCode": 0,
+      "eventId": 0
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "create_new_file_in_repository",
+      "case": "err-400",
+      "step": 2,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json",
+          "content-type": "application/json"
+        },
+        "request_body": "{\"refUpdates\": [{\"name\": \"refs/heads/mockpack-tw-branch\", \"oldObjectId\": \"68c45eec83322fb631562783a0dfbf5cc51d5984\"}], \"commits\": [{\"comment\": \"Add file\", \"changes\": [{\"changeType\": \"add\", \"item\": {\"path\": \"/docs/tw.md\"}, \"newContent\": {\"content\": \"hello\", \"contentType\": \"rawtext\"}}]}]}"
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "create_new_file_in_repository--err-400",
+  "requiredScenarioState": "step-2",
+  "newScenarioState": "step-3"
+}

@@ -10,7 +10,7 @@
 # production envelope, so `fsrpb run-playbook <name> --mock` runs end to end without an organization.
 # Live runs ignore mock_result and call Azure DevOps with the connector configuration.
 
-collection: Sample - Azure DevOps v2 - 3.1.1
+collection: Sample - Azure DevOps v2 - 3.1.2
 description: >-
   Use-case playbooks for the "Azure DevOps v2" connector: turning an incident into a work item, gating on pull
   request review, and revoking a service connection's pipeline access. Clone these into your own collection

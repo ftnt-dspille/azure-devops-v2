@@ -1,0 +1,2851 @@
+{
+  "name": "list_work_item_type_options ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/wit/workitemtypes",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "count": 12,
+      "value": [
+        {
+          "name": "Issue",
+          "referenceName": "Microsoft.VSTS.WorkItemTypes.Issue",
+          "description": "Issues track suggested improvements, changes or questions related to the project. Issues can also be used to break down an Epic into smaller chunks of work.",
+          "color": "339947",
+          "icon": {
+            "id": "icon_clipboard_issue",
+            "url": "https://tfsprodeus26.visualstudio.com/_apis/wit/workItemIcons/icon_clipboard_issue?color=339947&v=2"
+          },
+          "isDisabled": false,
+          "xmlForm": "<FORM><Layout HideReadOnlyEmptyFields=\"true\" HideControlBorders=\"true\"><Group Margin=\"(10,0,0,0)\"><Column PercentWidth=\"94\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"System.Title\" Type=\"FieldControl\" EmptyText=\"Enter title here\" ControlFontSize=\"large\" /></Column><Column PercentWidth=\"6\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"System.Id\" Type=\"FieldControl\" ControlFontSize=\"large\" /></Column></Group><Group Margin=\"(10,10,0,0)\"><Column PercentWidth=\"30\"><Control Label=\"Assi&amp;gned To\" LabelPosition=\"Left\" FieldName=\"System.AssignedTo\" Type=\"FieldControl\" EmptyText=\"Unassigned\" /><Control Label=\"Stat&amp;e\" LabelPosition=\"Left\" FieldName=\"System.State\" Type=\"FieldControl\" /><Control Label=\"Reason\" LabelPosition=\"Left\" FieldName=\"System.Reason\" Type=\"FieldControl\" /></Column><Column PercentWidth=\"40\"><Control Label=\"\" LabelPosition=\"Top\" Type=\"LabelControl\" /><Control Label=\"&amp;Area\" LabelPosition=\"Left\" FieldName=\"System.AreaPath\" Type=\"WorkItemClassificationControl\" /><Control Label=\"Ite&amp;ration\" LabelPosition=\"Left\" FieldName=\"System.IterationPath\" Type=\"WorkItemClassificationControl\" /></Column><Column PercentWidth=\"30\"><Control Label=\"\" LabelPosition=\"Top\" Name=\"2\" Type=\"LabelControl\" /><Control Label=\"\" LabelPosition=\"Top\" Name=\"3\" Type=\"LabelControl\" /><Control Label=\"Last Updated Date\" LabelPosition=\"Left\" FieldName=\"System.ChangedDate\" Type=\"DateTimeControl\" ReadOnly=\"True\" /></Column></Group><TabGroup Margin=\"(0,10,0,0)\"><Tab Label=\"Details\"><Group><Column PercentWidth=\"50\"><Group><Column PercentWidth=\"100\"><Group Label=\"Description\"><Column PercentWidth=\"100\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"System.Description\" Type=\"HtmlFieldControl\" Margin=\"(0,0,0,10)\" /></Column></Group></Column></Group></Column><Column PercentWidth=\"50\"><Group Margin=\"(20,0,0,0)\"><Column PercentWidth=\"25\"><Group><Column PercentWidth=\"100\"><Group Label=\"Planning\"><Column PercentWidth=\"100\"><Control Label=\"Priority\" LabelPosition=\"Top\" FieldName=\"Microsoft.VSTS.Common.Priority\" Type=\"FieldControl\" Margin=\"(0,0,0,10)\" /><Control Label=\"Effort\" LabelPosition=\"Top\" FieldName=\"Microsoft.VSTS.Scheduling.Effort\" Type=\"FieldControl\" Margin=\"(0,0,0,10)\" /></Column></Group></Column></Group></Column><Column PercentWidth=\"25\"><Group><Column PercentWidth=\"100\"><Group Label=\"Deployment\"><Column PercentWidth=\"100\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"Deployments\" Type=\"DeploymentsControl\" Margin=\"(0,0,0,10)\" /></Column></Group><Group Label=\"Development\"><Column PercentWidth=\"100\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"Development\" Type=\"LinksControl\" Margin=\"(0,0,0,10)\"><LinksControlOptions><WorkItemLinkFilters FilterType=\"excludeAll\" /><ExternalLinkFilters FilterType=\"include\"><Filter LinkType=\"Build\" /><Filter LinkType=\"Integrated in build\" /><Filter LinkType=\"Pull Request\" /><Filter LinkType=\"Branch\" /><Filter LinkType=\"Fixed in Commit\" /><Filter LinkType=\"Fixed in Changeset\" /><Filter LinkType=\"Source Code File\" /><Filter LinkType=\"Found in build\" /><Filter LinkType=\"GitHub Pull Request\" /><Filter LinkType=\"GitHub Commit\" /><Filter LinkType=\"GitHub Branch\" /><Filter LinkType=\"Security Alert\" /></ExternalLinkFilters><LinkColumns><LinkColumn RefName=\"System.Id\" /><LinkColumn RefName=\"System.Title\" /><LinkColumn LinkAttribute=\"System.Links.Comment\" /></LinkColumns></LinksControlOptions></Control></Column></Group><Group Label=\"Related Work\"><Column PercentWidth=\"100\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"Related Work\" Type=\"LinksControl\" Margin=\"(0,0,0,10)\"><LinksControlOptions><WorkItemLinkFilters FilterType=\"include\"><Filter LinkType=\"System.LinkTypes.Duplicate\" /><Filter LinkType=\"System.LinkTypes.Hierarchy\" /><Filter LinkType=\"Microsoft.VSTS.Common.TestedBy\" /><Filter LinkType=\"System.LinkTypes.Dependency\" /><Filter LinkType=\"System.LinkTypes.Related\" /></WorkItemLinkFilters><ExternalLinkFilters FilterType=\"include\"><Filter LinkType=\"GitHub Issue\" /></ExternalLinkFilters><LinkColumns><LinkColumn RefName=\"System.Id\" /><LinkColumn RefName=\"System.Title\" /><LinkColumn RefName=\"System.AssignedTo\" /><LinkColumn RefName=\"System.WorkItemType\" /><LinkColumn RefName=\"System.State\" /><LinkColumn RefName=\"System.ChangedDate\" /><LinkColumn LinkAttribute=\"System.Links.Comment\" /></LinkColumns></LinksControlOptions></Control></Column></Group></Column></Group></Column></Group></Column></Group></Tab><Tab Label=\"History\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"System.History\" Type=\"WorkItemLogControl\" Margin=\"(0,0,0,10)\" /></Column></Group></Column></Group></Column></Group></Tab><Tab Label=\"Links\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Control Label=\"\" LabelPosition=\"Top\" Type=\"LinksControl\" Margin=\"(0,0,0,10)\"><LinksControlOptions><LinkColumns><LinkColumn RefName=\"System.Id\" /><LinkColumn RefName=\"System.Title\" /><LinkColumn RefName=\"System.AssignedTo\" /><LinkColumn RefName=\"System.WorkItemType\" /><LinkColumn RefName=\"System.State\" /><LinkColumn RefName=\"System.ChangedDate\" /><LinkColumn LinkAttribute=\"System.Links.Comment\" /></LinkColumns></LinksControlOptions></Control></Column></Group></Column></Group></Column></Group></Tab><Tab Label=\"Attachments\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Control Label=\"Attachments\" LabelPosition=\"Top\" Type=\"AttachmentsControl\" Margin=\"(0,0,0,10)\" /></Column></Group></Column></Group></Column></Group></Tab></TabGroup></Layout></FORM>",
+          "fields": [
+            {
+              "defaultValue": null,
+              "helpText": "The sprint within which this issue will be implemented",
+              "alwaysRequired": false,
+              "referenceName": "System.IterationPath",
+              "name": "Iteration Path",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationPath"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": true,
+              "referenceName": "System.IterationId",
+              "name": "Iteration ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationId"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ExternalLinkCount",
+              "name": "External Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ExternalLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel7",
+              "name": "Iteration Level 7",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel7"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel6",
+              "name": "Iteration Level 6",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel6"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel5",
+              "name": "Iteration Level 5",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel5"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel4",
+              "name": "Iteration Level 4",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel4"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel3",
+              "name": "Iteration Level 3",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel3"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel2",
+              "name": "Iteration Level 2",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel2"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel1",
+              "name": "Iteration Level 1",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel1"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel7",
+              "name": "Area Level 7",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel7"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel6",
+              "name": "Area Level 6",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel6"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel5",
+              "name": "Area Level 5",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel5"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel4",
+              "name": "Area Level 4",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel4"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel3",
+              "name": "Area Level 3",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel3"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel2",
+              "name": "Area Level 2",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel2"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel1",
+              "name": "Area Level 1",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel1"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.TeamProject",
+              "name": "Team Project",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.TeamProject"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Parent",
+              "name": "Parent",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Parent"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RemoteLinkCount",
+              "name": "Remote Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RemoteLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CommentCount",
+              "name": "Comment Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CommentCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.HyperLinkCount",
+              "name": "Hyperlink Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.HyperLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AttachedFileCount",
+              "name": "Attached File Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AttachedFileCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.NodeName",
+              "name": "Node Name",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.NodeName"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The area of the product with which this issue is associated",
+              "alwaysRequired": false,
+              "referenceName": "System.AreaPath",
+              "name": "Area Path",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaPath"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RevisedDate",
+              "name": "Revised Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RevisedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ChangedDate",
+              "name": "Changed Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ChangedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Id",
+              "name": "ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Id"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": true,
+              "referenceName": "System.AreaId",
+              "name": "Area ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaId"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AuthorizedAs",
+              "name": "Authorized As",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AuthorizedAs"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "What the user will be able to do when this is implemented",
+              "alwaysRequired": true,
+              "referenceName": "System.Title",
+              "name": "Title",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Title"
+            },
+            {
+              "defaultValue": "To Do",
+              "helpText": "To Do = not started yet; Doing = work in progress; Done = work is complete",
+              "alwaysRequired": true,
+              "referenceName": "System.State",
+              "name": "State",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.State"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AuthorizedDate",
+              "name": "Authorized Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AuthorizedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Watermark",
+              "name": "Watermark",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Watermark"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Rev",
+              "name": "Rev",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Rev"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ChangedBy",
+              "name": "Changed By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ChangedBy"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The reason why the issue is in the current state",
+              "alwaysRequired": false,
+              "referenceName": "System.Reason",
+              "name": "Reason",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Reason"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The person currently working on this issue",
+              "alwaysRequired": false,
+              "referenceName": "System.AssignedTo",
+              "name": "Assigned To",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AssignedTo"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.WorkItemType",
+              "name": "Work Item Type",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.WorkItemType"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CreatedDate",
+              "name": "Created Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CreatedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CreatedBy",
+              "name": "Created By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CreatedBy"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "Description of work that must be done for this issue to be considered complete",
+              "alwaysRequired": false,
+              "referenceName": "System.Description",
+              "name": "Description",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Description"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.History",
+              "name": "History",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.History"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RelatedLinkCount",
+              "name": "Related Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RelatedLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Tags",
+              "name": "Tags",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Tags"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardColumn",
+              "name": "Board Column",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardColumn"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardColumnDone",
+              "name": "Board Column Done",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardColumnDone"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardLane",
+              "name": "Board Lane",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardLane"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.StateChangeDate",
+              "name": "State Change Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.StateChangeDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ActivatedDate",
+              "name": "Activated Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ActivatedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ActivatedBy",
+              "name": "Activated By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ActivatedBy"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ClosedDate",
+              "name": "Closed Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ClosedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ClosedBy",
+              "name": "Closed By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ClosedBy"
+            },
+            {
+              "defaultValue": "2",
+              "helpText": "Level of importance. 1 = High Priority, 4 = Low Priority.",
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.Priority",
+              "name": "Priority",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.Priority"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.StackRank",
+              "name": "Stack Rank",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.StackRank"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The estimated effort to complete this issue",
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Scheduling.Effort",
+              "name": "Effort",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Scheduling.Effort"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ResolvedBy",
+              "name": "Resolved By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ResolvedBy"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ResolvedDate",
+              "name": "Resolved Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ResolvedDate"
+            }
+          ],
+          "fieldInstances": [
+            {
+              "defaultValue": null,
+              "helpText": "The sprint within which this issue will be implemented",
+              "alwaysRequired": false,
+              "referenceName": "System.IterationPath",
+              "name": "Iteration Path",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationPath"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": true,
+              "referenceName": "System.IterationId",
+              "name": "Iteration ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationId"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ExternalLinkCount",
+              "name": "External Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ExternalLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel7",
+              "name": "Iteration Level 7",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel7"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel6",
+              "name": "Iteration Level 6",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel6"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel5",
+              "name": "Iteration Level 5",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel5"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel4",
+              "name": "Iteration Level 4",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel4"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel3",
+              "name": "Iteration Level 3",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel3"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel2",
+              "name": "Iteration Level 2",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel2"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel1",
+              "name": "Iteration Level 1",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel1"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel7",
+              "name": "Area Level 7",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel7"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel6",
+              "name": "Area Level 6",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel6"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel5",
+              "name": "Area Level 5",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel5"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel4",
+              "name": "Area Level 4",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel4"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel3",
+              "name": "Area Level 3",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel3"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel2",
+              "name": "Area Level 2",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel2"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel1",
+              "name": "Area Level 1",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel1"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.TeamProject",
+              "name": "Team Project",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.TeamProject"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Parent",
+              "name": "Parent",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Parent"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RemoteLinkCount",
+              "name": "Remote Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RemoteLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CommentCount",
+              "name": "Comment Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CommentCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.HyperLinkCount",
+              "name": "Hyperlink Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.HyperLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AttachedFileCount",
+              "name": "Attached File Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AttachedFileCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.NodeName",
+              "name": "Node Name",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.NodeName"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The area of the product with which this issue is associated",
+              "alwaysRequired": false,
+              "referenceName": "System.AreaPath",
+              "name": "Area Path",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaPath"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RevisedDate",
+              "name": "Revised Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RevisedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ChangedDate",
+              "name": "Changed Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ChangedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Id",
+              "name": "ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Id"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": true,
+              "referenceName": "System.AreaId",
+              "name": "Area ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaId"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AuthorizedAs",
+              "name": "Authorized As",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AuthorizedAs"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "What the user will be able to do when this is implemented",
+              "alwaysRequired": true,
+              "referenceName": "System.Title",
+              "name": "Title",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Title"
+            },
+            {
+              "defaultValue": "To Do",
+              "helpText": "To Do = not started yet; Doing = work in progress; Done = work is complete",
+              "alwaysRequired": true,
+              "referenceName": "System.State",
+              "name": "State",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.State"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AuthorizedDate",
+              "name": "Authorized Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AuthorizedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Watermark",
+              "name": "Watermark",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Watermark"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Rev",
+              "name": "Rev",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Rev"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ChangedBy",
+              "name": "Changed By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ChangedBy"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The reason why the issue is in the current state",
+              "alwaysRequired": false,
+              "referenceName": "System.Reason",
+              "name": "Reason",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Reason"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The person currently working on this issue",
+              "alwaysRequired": false,
+              "referenceName": "System.AssignedTo",
+              "name": "Assigned To",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AssignedTo"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.WorkItemType",
+              "name": "Work Item Type",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.WorkItemType"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CreatedDate",
+              "name": "Created Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CreatedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CreatedBy",
+              "name": "Created By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CreatedBy"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "Description of work that must be done for this issue to be considered complete",
+              "alwaysRequired": false,
+              "referenceName": "System.Description",
+              "name": "Description",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Description"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.History",
+              "name": "History",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.History"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RelatedLinkCount",
+              "name": "Related Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RelatedLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Tags",
+              "name": "Tags",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Tags"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardColumn",
+              "name": "Board Column",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardColumn"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardColumnDone",
+              "name": "Board Column Done",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardColumnDone"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardLane",
+              "name": "Board Lane",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardLane"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.StateChangeDate",
+              "name": "State Change Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.StateChangeDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ActivatedDate",
+              "name": "Activated Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ActivatedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ActivatedBy",
+              "name": "Activated By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ActivatedBy"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ClosedDate",
+              "name": "Closed Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ClosedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ClosedBy",
+              "name": "Closed By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ClosedBy"
+            },
+            {
+              "defaultValue": "2",
+              "helpText": "Level of importance. 1 = High Priority, 4 = Low Priority.",
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.Priority",
+              "name": "Priority",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.Priority"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.StackRank",
+              "name": "Stack Rank",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.StackRank"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The estimated effort to complete this issue",
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Scheduling.Effort",
+              "name": "Effort",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Scheduling.Effort"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ResolvedBy",
+              "name": "Resolved By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ResolvedBy"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ResolvedDate",
+              "name": "Resolved Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ResolvedDate"
+            }
+          ],
+          "transitions": {
+            "Doing": [
+              {
+                "to": "Doing",
+                "actions": null
+              },
+              {
+                "to": "Done",
+                "actions": [
+                  "Microsoft.VSTS.Actions.Checkin"
+                ]
+              },
+              {
+                "to": "To Do",
+                "actions": [
+                  "Microsoft.VSTS.Actions.StopWork"
+                ]
+              }
+            ],
+            "Done": [
+              {
+                "to": "Done",
+                "actions": null
+              },
+              {
+                "to": "Doing",
+                "actions": null
+              },
+              {
+                "to": "To Do",
+                "actions": null
+              }
+            ],
+            "To Do": [
+              {
+                "to": "To Do",
+                "actions": null
+              },
+              {
+                "to": "Done",
+                "actions": [
+                  "Microsoft.VSTS.Actions.Checkin"
+                ]
+              },
+              {
+                "to": "Doing",
+                "actions": [
+                  "Microsoft.VSTS.Actions.StartWork"
+                ]
+              }
+            ],
+            "": [
+              {
+                "to": "To Do",
+                "actions": null
+              }
+            ]
+          },
+          "states": [
+            {
+              "name": "To Do",
+              "color": "b2b2b2",
+              "category": "Proposed"
+            },
+            {
+              "name": "Doing",
+              "color": "007acc",
+              "category": "InProgress"
+            },
+            {
+              "name": "Done",
+              "color": "339933",
+              "category": "Completed"
+            }
+          ],
+          "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItemTypes/Issue"
+        },
+        {
+          "name": "Epic",
+          "referenceName": "Microsoft.VSTS.WorkItemTypes.Epic",
+          "description": "Epics can be defined as a large piece of work that has one common objective. Use an Epic to track the progress of complex features.",
+          "color": "E06C00",
+          "icon": {
+            "id": "icon_crown",
+            "url": "https://tfsprodeus26.visualstudio.com/_apis/wit/workItemIcons/icon_crown?color=E06C00&v=2"
+          },
+          "isDisabled": false,
+          "xmlForm": "<FORM><Layout HideReadOnlyEmptyFields=\"true\" HideControlBorders=\"true\"><Group Margin=\"(10,0,0,0)\"><Column PercentWidth=\"94\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"System.Title\" Type=\"FieldControl\" EmptyText=\"Enter title here\" ControlFontSize=\"large\" /></Column><Column PercentWidth=\"6\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"System.Id\" Type=\"FieldControl\" ControlFontSize=\"large\" /></Column></Group><Group Margin=\"(10,10,0,0)\"><Column PercentWidth=\"30\"><Control Label=\"Assi&amp;gned To\" LabelPosition=\"Left\" FieldName=\"System.AssignedTo\" Type=\"FieldControl\" EmptyText=\"Unassigned\" /><Control Label=\"Stat&amp;e\" LabelPosition=\"Left\" FieldName=\"System.State\" Type=\"FieldControl\" /><Control Label=\"Reason\" LabelPosition=\"Left\" FieldName=\"System.Reason\" Type=\"FieldControl\" /></Column><Column PercentWidth=\"40\"><Control Label=\"\" LabelPosition=\"Top\" Type=\"LabelControl\" /><Control Label=\"&amp;Area\" LabelPosition=\"Left\" FieldName=\"System.AreaPath\" Type=\"WorkItemClassificationControl\" /><Control Label=\"Ite&amp;ration\" LabelPosition=\"Left\" FieldName=\"System.IterationPath\" Type=\"WorkItemClassificationControl\" /></Column><Column PercentWidth=\"30\"><Control Label=\"\" LabelPosition=\"Top\" Name=\"2\" Type=\"LabelControl\" /><Control Label=\"\" LabelPosition=\"Top\" Name=\"3\" Type=\"LabelControl\" /><Control Label=\"Last Updated Date\" LabelPosition=\"Left\" FieldName=\"System.ChangedDate\" Type=\"DateTimeControl\" ReadOnly=\"True\" /></Column></Group><TabGroup Margin=\"(0,10,0,0)\"><Tab Label=\"Details\"><Group><Column PercentWidth=\"50\"><Group><Column PercentWidth=\"100\"><Group Label=\"Description\"><Column PercentWidth=\"100\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"System.Description\" Type=\"HtmlFieldControl\" Margin=\"(0,0,0,10)\" /></Column></Group></Column></Group></Column><Column PercentWidth=\"50\"><Group Margin=\"(20,0,0,0)\"><Column PercentWidth=\"25\"><Group><Column PercentWidth=\"100\"><Group Label=\"Planning\"><Column PercentWidth=\"100\"><Control Label=\"Priority\" LabelPosition=\"Top\" FieldName=\"Microsoft.VSTS.Common.Priority\" Type=\"FieldControl\" Margin=\"(0,0,0,10)\" /><Control Label=\"Start Date\" LabelPosition=\"Top\" FieldName=\"Microsoft.VSTS.Scheduling.StartDate\" Type=\"DateTimeControl\" Margin=\"(0,0,0,10)\" /><Control Label=\"Target Date\" LabelPosition=\"Top\" FieldName=\"Microsoft.VSTS.Scheduling.TargetDate\" Type=\"DateTimeControl\" Margin=\"(0,0,0,10)\" /></Column></Group></Column></Group></Column><Column PercentWidth=\"25\"><Group><Column PercentWidth=\"100\"><Group Label=\"Related Work\"><Column PercentWidth=\"100\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"Related Work\" Type=\"LinksControl\" Margin=\"(0,0,0,10)\"><LinksControlOptions><WorkItemLinkFilters FilterType=\"include\"><Filter LinkType=\"System.LinkTypes.Duplicate\" /><Filter LinkType=\"System.LinkTypes.Hierarchy\" /><Filter LinkType=\"Microsoft.VSTS.Common.TestedBy\" /><Filter LinkType=\"System.LinkTypes.Dependency\" /><Filter LinkType=\"System.LinkTypes.Related\" /></WorkItemLinkFilters><ExternalLinkFilters FilterType=\"include\"><Filter LinkType=\"GitHub Issue\" /></ExternalLinkFilters><LinkColumns><LinkColumn RefName=\"System.Id\" /><LinkColumn RefName=\"System.Title\" /><LinkColumn RefName=\"System.AssignedTo\" /><LinkColumn RefName=\"System.WorkItemType\" /><LinkColumn RefName=\"System.State\" /><LinkColumn RefName=\"System.ChangedDate\" /><LinkColumn LinkAttribute=\"System.Links.Comment\" /></LinkColumns></LinksControlOptions></Control></Column></Group></Column></Group></Column></Group></Column></Group></Tab><Tab Label=\"History\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"System.History\" Type=\"WorkItemLogControl\" Margin=\"(0,0,0,10)\" /></Column></Group></Column></Group></Column></Group></Tab><Tab Label=\"Links\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Control Label=\"\" LabelPosition=\"Top\" Type=\"LinksControl\" Margin=\"(0,0,0,10)\"><LinksControlOptions><LinkColumns><LinkColumn RefName=\"System.Id\" /><LinkColumn RefName=\"System.Title\" /><LinkColumn RefName=\"System.AssignedTo\" /><LinkColumn RefName=\"System.WorkItemType\" /><LinkColumn RefName=\"System.State\" /><LinkColumn RefName=\"System.ChangedDate\" /><LinkColumn LinkAttribute=\"System.Links.Comment\" /></LinkColumns></LinksControlOptions></Control></Column></Group></Column></Group></Column></Group></Tab><Tab Label=\"Attachments\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Control Label=\"Attachments\" LabelPosition=\"Top\" Type=\"AttachmentsControl\" Margin=\"(0,0,0,10)\" /></Column></Group></Column></Group></Column></Group></Tab></TabGroup></Layout></FORM>",
+          "fields": [
+            {
+              "defaultValue": null,
+              "helpText": "The sprint within which this epic will be implemented",
+              "alwaysRequired": false,
+              "referenceName": "System.IterationPath",
+              "name": "Iteration Path",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationPath"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": true,
+              "referenceName": "System.IterationId",
+              "name": "Iteration ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationId"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ExternalLinkCount",
+              "name": "External Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ExternalLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel7",
+              "name": "Iteration Level 7",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel7"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel6",
+              "name": "Iteration Level 6",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel6"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel5",
+              "name": "Iteration Level 5",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel5"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel4",
+              "name": "Iteration Level 4",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel4"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel3",
+              "name": "Iteration Level 3",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel3"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel2",
+              "name": "Iteration Level 2",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel2"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel1",
+              "name": "Iteration Level 1",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel1"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel7",
+              "name": "Area Level 7",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel7"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel6",
+              "name": "Area Level 6",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel6"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel5",
+              "name": "Area Level 5",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel5"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel4",
+              "name": "Area Level 4",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel4"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel3",
+              "name": "Area Level 3",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel3"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel2",
+              "name": "Area Level 2",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel2"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel1",
+              "name": "Area Level 1",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel1"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.TeamProject",
+              "name": "Team Project",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.TeamProject"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Parent",
+              "name": "Parent",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Parent"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RemoteLinkCount",
+              "name": "Remote Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RemoteLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CommentCount",
+              "name": "Comment Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CommentCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.HyperLinkCount",
+              "name": "Hyperlink Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.HyperLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AttachedFileCount",
+              "name": "Attached File Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AttachedFileCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.NodeName",
+              "name": "Node Name",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.NodeName"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The area of the product with which this epic is associated",
+              "alwaysRequired": false,
+              "referenceName": "System.AreaPath",
+              "name": "Area Path",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaPath"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RevisedDate",
+              "name": "Revised Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RevisedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ChangedDate",
+              "name": "Changed Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ChangedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Id",
+              "name": "ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Id"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": true,
+              "referenceName": "System.AreaId",
+              "name": "Area ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaId"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AuthorizedAs",
+              "name": "Authorized As",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AuthorizedAs"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "What the user will be able to do when this is implemented",
+              "alwaysRequired": true,
+              "referenceName": "System.Title",
+              "name": "Title",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Title"
+            },
+            {
+              "defaultValue": "To Do",
+              "helpText": "To Do = not started yet; Doing = work in progress; Done = work is complete",
+              "alwaysRequired": true,
+              "referenceName": "System.State",
+              "name": "State",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.State"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AuthorizedDate",
+              "name": "Authorized Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AuthorizedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Watermark",
+              "name": "Watermark",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Watermark"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Rev",
+              "name": "Rev",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Rev"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ChangedBy",
+              "name": "Changed By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ChangedBy"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The reason why the epic is in its current state",
+              "alwaysRequired": false,
+              "referenceName": "System.Reason",
+              "name": "Reason",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Reason"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The person currently owning the epic",
+              "alwaysRequired": false,
+              "referenceName": "System.AssignedTo",
+              "name": "Assigned To",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AssignedTo"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.WorkItemType",
+              "name": "Work Item Type",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.WorkItemType"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CreatedDate",
+              "name": "Created Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CreatedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CreatedBy",
+              "name": "Created By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CreatedBy"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "Description or acceptance criteria for this epic to be considered complete",
+              "alwaysRequired": false,
+              "referenceName": "System.Description",
+              "name": "Description",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Description"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.History",
+              "name": "History",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.History"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RelatedLinkCount",
+              "name": "Related Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RelatedLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Tags",
+              "name": "Tags",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Tags"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardColumn",
+              "name": "Board Column",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardColumn"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardColumnDone",
+              "name": "Board Column Done",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardColumnDone"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardLane",
+              "name": "Board Lane",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardLane"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.StateChangeDate",
+              "name": "State Change Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.StateChangeDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ActivatedDate",
+              "name": "Activated Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ActivatedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ActivatedBy",
+              "name": "Activated By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ActivatedBy"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ClosedDate",
+              "name": "Closed Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ClosedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ClosedBy",
+              "name": "Closed By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ClosedBy"
+            },
+            {
+              "defaultValue": "2",
+              "helpText": "Level of importance. 1 = High Priority, 4 = Low Priority.",
+              "alwaysRequired": true,
+              "referenceName": "Microsoft.VSTS.Common.Priority",
+              "name": "Priority",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.Priority"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.StackRank",
+              "name": "Stack Rank",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.StackRank"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The target date for completing the epic",
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Scheduling.TargetDate",
+              "name": "Target Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Scheduling.TargetDate"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The date to start the epic",
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Scheduling.StartDate",
+              "name": "Start Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Scheduling.StartDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ResolvedBy",
+              "name": "Resolved By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ResolvedBy"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ResolvedDate",
+              "name": "Resolved Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ResolvedDate"
+            }
+          ],
+          "fieldInstances": [
+            {
+              "defaultValue": null,
+              "helpText": "The sprint within which this epic will be implemented",
+              "alwaysRequired": false,
+              "referenceName": "System.IterationPath",
+              "name": "Iteration Path",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationPath"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": true,
+              "referenceName": "System.IterationId",
+              "name": "Iteration ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationId"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ExternalLinkCount",
+              "name": "External Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ExternalLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel7",
+              "name": "Iteration Level 7",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel7"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel6",
+              "name": "Iteration Level 6",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel6"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel5",
+              "name": "Iteration Level 5",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel5"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel4",
+              "name": "Iteration Level 4",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel4"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel3",
+              "name": "Iteration Level 3",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel3"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel2",
+              "name": "Iteration Level 2",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel2"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel1",
+              "name": "Iteration Level 1",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel1"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel7",
+              "name": "Area Level 7",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel7"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel6",
+              "name": "Area Level 6",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel6"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel5",
+              "name": "Area Level 5",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel5"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel4",
+              "name": "Area Level 4",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel4"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel3",
+              "name": "Area Level 3",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel3"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel2",
+              "name": "Area Level 2",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel2"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel1",
+              "name": "Area Level 1",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel1"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.TeamProject",
+              "name": "Team Project",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.TeamProject"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Parent",
+              "name": "Parent",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Parent"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RemoteLinkCount",
+              "name": "Remote Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RemoteLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CommentCount",
+              "name": "Comment Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CommentCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.HyperLinkCount",
+              "name": "Hyperlink Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.HyperLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AttachedFileCount",
+              "name": "Attached File Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AttachedFileCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.NodeName",
+              "name": "Node Name",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.NodeName"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The area of the product with which this epic is associated",
+              "alwaysRequired": false,
+              "referenceName": "System.AreaPath",
+              "name": "Area Path",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaPath"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RevisedDate",
+              "name": "Revised Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RevisedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ChangedDate",
+              "name": "Changed Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ChangedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Id",
+              "name": "ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Id"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": true,
+              "referenceName": "System.AreaId",
+              "name": "Area ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaId"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AuthorizedAs",
+              "name": "Authorized As",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AuthorizedAs"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "What the user will be able to do when this is implemented",
+              "alwaysRequired": true,
+              "referenceName": "System.Title",
+              "name": "Title",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Title"
+            },
+            {
+              "defaultValue": "To Do",
+              "helpText": "To Do = not started yet; Doing = work in progress; Done = work is complete",
+              "alwaysRequired": true,
+              "referenceName": "System.State",
+              "name": "State",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.State"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AuthorizedDate",
+              "name": "Authorized Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AuthorizedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Watermark",
+              "name": "Watermark",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Watermark"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Rev",
+              "name": "Rev",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Rev"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ChangedBy",
+              "name": "Changed By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ChangedBy"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The reason why the epic is in its current state",
+              "alwaysRequired": false,
+              "referenceName": "System.Reason",
+              "name": "Reason",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Reason"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The person currently owning the epic",
+              "alwaysRequired": false,
+              "referenceName": "System.AssignedTo",
+              "name": "Assigned To",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AssignedTo"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.WorkItemType",
+              "name": "Work Item Type",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.WorkItemType"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CreatedDate",
+              "name": "Created Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CreatedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CreatedBy",
+              "name": "Created By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CreatedBy"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "Description or acceptance criteria for this epic to be considered complete",
+              "alwaysRequired": false,
+              "referenceName": "System.Description",
+              "name": "Description",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Description"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.History",
+              "name": "History",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.History"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RelatedLinkCount",
+              "name": "Related Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RelatedLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Tags",
+              "name": "Tags",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Tags"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardColumn",
+              "name": "Board Column",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardColumn"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardColumnDone",
+              "name": "Board Column Done",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardColumnDone"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardLane",
+              "name": "Board Lane",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardLane"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.StateChangeDate",
+              "name": "State Change Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.StateChangeDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ActivatedDate",
+              "name": "Activated Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ActivatedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ActivatedBy",
+              "name": "Activated By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ActivatedBy"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ClosedDate",
+              "name": "Closed Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ClosedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ClosedBy",
+              "name": "Closed By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ClosedBy"
+            },
+            {
+              "defaultValue": "2",
+              "helpText": "Level of importance. 1 = High Priority, 4 = Low Priority.",
+              "alwaysRequired": true,
+              "referenceName": "Microsoft.VSTS.Common.Priority",
+              "name": "Priority",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.Priority"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.StackRank",
+              "name": "Stack Rank",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.StackRank"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The target date for completing the epic",
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Scheduling.TargetDate",
+              "name": "Target Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Scheduling.TargetDate"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The date to start the epic",
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Scheduling.StartDate",
+              "name": "Start Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Scheduling.StartDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ResolvedBy",
+              "name": "Resolved By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ResolvedBy"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ResolvedDate",
+              "name": "Resolved Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ResolvedDate"
+            }
+          ],
+          "transitions": {
+            "Doing": [
+              {
+                "to": "Doing",
+                "actions": null
+              },
+              {
+                "to": "Done",
+                "actions": null
+              },
+              {
+                "to": "To Do",
+                "actions": null
+              }
+            ],
+            "Done": [
+              {
+                "to": "Done",
+                "actions": null
+              },
+              {
+                "to": "Doing",
+                "actions": null
+              },
+              {
+                "to": "To Do",
+                "actions": null
+              }
+            ],
+            "To Do": [
+              {
+                "to": "To Do",
+                "actions": null
+              },
+              {
+                "to": "Done",
+                "actions": null
+              },
+              {
+                "to": "Doing",
+                "actions": null
+              }
+            ],
+            "": [
+              {
+                "to": "To Do",
+                "actions": null
+              }
+            ]
+          },
+          "states": [
+            {
+              "name": "To Do",
+              "color": "b2b2b2",
+              "category": "Proposed"
+            },
+            {
+              "name": "Doing",
+              "color": "007acc",
+              "category": "InProgress"
+            },
+            {
+              "name": "Done",
+              "color": "339933",
+              "category": "Completed"
+            }
+          ],
+          "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItemTypes/Epic"
+        },
+        {
+          "name": "Task",
+          "referenceName": "Microsoft.VSTS.WorkItemTypes.Task",
+          "description": "Tasks track the actual work that needs to be done.",
+          "color": "A4880A",
+          "icon": {
+            "id": "icon_check_box",
+            "url": "https://tfsprodeus26.visualstudio.com/_apis/wit/workItemIcons/icon_check_box?color=A4880A&v=2"
+          },
+          "isDisabled": false,
+          "xmlForm": "<FORM><Layout HideReadOnlyEmptyFields=\"true\" HideControlBorders=\"true\"><Group Margin=\"(10,0,0,0)\"><Column PercentWidth=\"94\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"System.Title\" Type=\"FieldControl\" EmptyText=\"Enter title here\" ControlFontSize=\"large\" /></Column><Column PercentWidth=\"6\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"System.Id\" Type=\"FieldControl\" ControlFontSize=\"large\" /></Column></Group><Group Margin=\"(10,10,0,0)\"><Column PercentWidth=\"30\"><Control Label=\"Assi&amp;gned To\" LabelPosition=\"Left\" FieldName=\"System.AssignedTo\" Type=\"FieldControl\" EmptyText=\"Unassigned\" /><Control Label=\"Stat&amp;e\" LabelPosition=\"Left\" FieldName=\"System.State\" Type=\"FieldControl\" /><Control Label=\"Reason\" LabelPosition=\"Left\" FieldName=\"System.Reason\" Type=\"FieldControl\" /></Column><Column PercentWidth=\"40\"><Control Label=\"\" LabelPosition=\"Top\" Type=\"LabelControl\" /><Control Label=\"&amp;Area\" LabelPosition=\"Left\" FieldName=\"System.AreaPath\" Type=\"WorkItemClassificationControl\" /><Control Label=\"Ite&amp;ration\" LabelPosition=\"Left\" FieldName=\"System.IterationPath\" Type=\"WorkItemClassificationControl\" /></Column><Column PercentWidth=\"30\"><Control Label=\"\" LabelPosition=\"Top\" Name=\"2\" Type=\"LabelControl\" /><Control Label=\"\" LabelPosition=\"Top\" Name=\"3\" Type=\"LabelControl\" /><Control Label=\"Last Updated Date\" LabelPosition=\"Left\" FieldName=\"System.ChangedDate\" Type=\"DateTimeControl\" ReadOnly=\"True\" /></Column></Group><TabGroup Margin=\"(0,10,0,0)\"><Tab Label=\"Details\"><Group><Column PercentWidth=\"50\"><Group><Column PercentWidth=\"100\"><Group Label=\"Description\"><Column PercentWidth=\"100\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"System.Description\" Type=\"HtmlFieldControl\" Margin=\"(0,0,0,10)\" /></Column></Group></Column></Group></Column><Column PercentWidth=\"50\"><Group Margin=\"(20,0,0,0)\"><Column PercentWidth=\"25\"><Group><Column PercentWidth=\"100\"><Group Label=\"Planning\"><Column PercentWidth=\"100\"><Control Label=\"Priority\" LabelPosition=\"Top\" FieldName=\"Microsoft.VSTS.Common.Priority\" Type=\"FieldControl\" Margin=\"(0,0,0,10)\" /><Control Label=\"Activity\" LabelPosition=\"Top\" FieldName=\"Microsoft.VSTS.Common.Activity\" Type=\"FieldControl\" Margin=\"(0,0,0,10)\" /><Control Label=\"Remaining Work\" LabelPosition=\"Top\" FieldName=\"Microsoft.VSTS.Scheduling.RemainingWork\" Type=\"FieldControl\" Margin=\"(0,0,0,10)\" /></Column></Group></Column></Group></Column><Column PercentWidth=\"25\"><Group><Column PercentWidth=\"100\"><Group Label=\"Deployment\"><Column PercentWidth=\"100\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"Deployments\" Type=\"DeploymentsControl\" Margin=\"(0,0,0,10)\" /></Column></Group><Group Label=\"Development\"><Column PercentWidth=\"100\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"Development\" Type=\"LinksControl\" Margin=\"(0,0,0,10)\"><LinksControlOptions><WorkItemLinkFilters FilterType=\"excludeAll\" /><ExternalLinkFilters FilterType=\"include\"><Filter LinkType=\"Build\" /><Filter LinkType=\"Integrated in build\" /><Filter LinkType=\"Pull Request\" /><Filter LinkType=\"Branch\" /><Filter LinkType=\"Fixed in Commit\" /><Filter LinkType=\"Fixed in Changeset\" /><Filter LinkType=\"Source Code File\" /><Filter LinkType=\"Found in build\" /><Filter LinkType=\"GitHub Pull Request\" /><Filter LinkType=\"GitHub Commit\" /><Filter LinkType=\"GitHub Branch\" /><Filter LinkType=\"Security Alert\" /></ExternalLinkFilters><LinkColumns><LinkColumn RefName=\"System.Id\" /><LinkColumn RefName=\"System.Title\" /><LinkColumn LinkAttribute=\"System.Links.Comment\" /></LinkColumns></LinksControlOptions></Control></Column></Group><Group Label=\"Related Work\"><Column PercentWidth=\"100\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"Related Work\" Type=\"LinksControl\" Margin=\"(0,0,0,10)\"><LinksControlOptions><WorkItemLinkFilters FilterType=\"include\"><Filter LinkType=\"System.LinkTypes.Duplicate\" /><Filter LinkType=\"System.LinkTypes.Hierarchy\" /><Filter LinkType=\"Microsoft.VSTS.Common.TestedBy\" /><Filter LinkType=\"System.LinkTypes.Dependency\" /><Filter LinkType=\"System.LinkTypes.Related\" /></WorkItemLinkFilters><ExternalLinkFilters FilterType=\"include\"><Filter LinkType=\"GitHub Issue\" /></ExternalLinkFilters><LinkColumns><LinkColumn RefName=\"System.Id\" /><LinkColumn RefName=\"System.Title\" /><LinkColumn RefName=\"System.AssignedTo\" /><LinkColumn RefName=\"System.WorkItemType\" /><LinkColumn RefName=\"System.State\" /><LinkColumn RefName=\"System.ChangedDate\" /><LinkColumn LinkAttribute=\"System.Links.Comment\" /></LinkColumns></LinksControlOptions></Control></Column></Group></Column></Group></Column></Group></Column></Group></Tab><Tab Label=\"History\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Control Label=\"\" LabelPosition=\"Top\" FieldName=\"System.History\" Type=\"WorkItemLogControl\" Margin=\"(0,0,0,10)\" /></Column></Group></Column></Group></Column></Group></Tab><Tab Label=\"Links\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Control Label=\"\" LabelPosition=\"Top\" Type=\"LinksControl\" Margin=\"(0,0,0,10)\"><LinksControlOptions><LinkColumns><LinkColumn RefName=\"System.Id\" /><LinkColumn RefName=\"System.Title\" /><LinkColumn RefName=\"System.AssignedTo\" /><LinkColumn RefName=\"System.WorkItemType\" /><LinkColumn RefName=\"System.State\" /><LinkColumn RefName=\"System.ChangedDate\" /><LinkColumn LinkAttribute=\"System.Links.Comment\" /></LinkColumns></LinksControlOptions></Control></Column></Group></Column></Group></Column></Group></Tab><Tab Label=\"Attachments\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Group><Column PercentWidth=\"100\"><Control Label=\"Attachments\" LabelPosition=\"Top\" Type=\"AttachmentsControl\" Margin=\"(0,0,0,10)\" /></Column></Group></Column></Group></Column></Group></Tab></TabGroup></Layout></FORM>",
+          "fields": [
+            {
+              "defaultValue": null,
+              "helpText": "The sprint within which this task will be implemented",
+              "alwaysRequired": false,
+              "referenceName": "System.IterationPath",
+              "name": "Iteration Path",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationPath"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": true,
+              "referenceName": "System.IterationId",
+              "name": "Iteration ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationId"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ExternalLinkCount",
+              "name": "External Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ExternalLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel7",
+              "name": "Iteration Level 7",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel7"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel6",
+              "name": "Iteration Level 6",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel6"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel5",
+              "name": "Iteration Level 5",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel5"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel4",
+              "name": "Iteration Level 4",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel4"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel3",
+              "name": "Iteration Level 3",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel3"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel2",
+              "name": "Iteration Level 2",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel2"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel1",
+              "name": "Iteration Level 1",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel1"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel7",
+              "name": "Area Level 7",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel7"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel6",
+              "name": "Area Level 6",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel6"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel5",
+              "name": "Area Level 5",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel5"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel4",
+              "name": "Area Level 4",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel4"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel3",
+              "name": "Area Level 3",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel3"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel2",
+              "name": "Area Level 2",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel2"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel1",
+              "name": "Area Level 1",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel1"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.TeamProject",
+              "name": "Team Project",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.TeamProject"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Parent",
+              "name": "Parent",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Parent"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RemoteLinkCount",
+              "name": "Remote Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RemoteLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CommentCount",
+              "name": "Comment Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CommentCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.HyperLinkCount",
+              "name": "Hyperlink Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.HyperLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AttachedFileCount",
+              "name": "Attached File Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AttachedFileCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.NodeName",
+              "name": "Node Name",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.NodeName"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The area of the product to which this task contributes",
+              "alwaysRequired": false,
+              "referenceName": "System.AreaPath",
+              "name": "Area Path",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaPath"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RevisedDate",
+              "name": "Revised Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RevisedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ChangedDate",
+              "name": "Changed Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ChangedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Id",
+              "name": "ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Id"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": true,
+              "referenceName": "System.AreaId",
+              "name": "Area ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaId"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AuthorizedAs",
+              "name": "Authorized As",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AuthorizedAs"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "What the user will be able to do when this is implemented",
+              "alwaysRequired": true,
+              "referenceName": "System.Title",
+              "name": "Title",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Title"
+            },
+            {
+              "defaultValue": "To Do",
+              "helpText": "To Do = not started yet; Doing = work in progress; Done = work is complete",
+              "alwaysRequired": true,
+              "referenceName": "System.State",
+              "name": "State",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.State"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AuthorizedDate",
+              "name": "Authorized Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AuthorizedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Watermark",
+              "name": "Watermark",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Watermark"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Rev",
+              "name": "Rev",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Rev"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ChangedBy",
+              "name": "Changed By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ChangedBy"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The reason why the task is in its current state",
+              "alwaysRequired": false,
+              "referenceName": "System.Reason",
+              "name": "Reason",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Reason"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The person currently working on this task",
+              "alwaysRequired": false,
+              "referenceName": "System.AssignedTo",
+              "name": "Assigned To",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AssignedTo"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.WorkItemType",
+              "name": "Work Item Type",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.WorkItemType"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CreatedDate",
+              "name": "Created Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CreatedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CreatedBy",
+              "name": "Created By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CreatedBy"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "Description of work that must be done for this task to be considered complete",
+              "alwaysRequired": false,
+              "referenceName": "System.Description",
+              "name": "Description",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Description"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.History",
+              "name": "History",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.History"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RelatedLinkCount",
+              "name": "Related Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RelatedLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Tags",
+              "name": "Tags",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Tags"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardColumn",
+              "name": "Board Column",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardColumn"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardColumnDone",
+              "name": "Board Column Done",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardColumnDone"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardLane",
+              "name": "Board Lane",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardLane"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "Type of work involved",
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.Activity",
+              "name": "Activity",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.Activity"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "An estimated amount of work remaining to complete this task",
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Scheduling.RemainingWork",
+              "name": "Remaining Work",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Scheduling.RemainingWork"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Scheduling.CompletedWork",
+              "name": "Completed Work",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Scheduling.CompletedWork"
+            },
+            {
+              "defaultValue": "2",
+              "helpText": "Level of importance. 1 = High Priority, 4 = Low Priority.",
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.Priority",
+              "name": "Priority",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.Priority"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.StackRank",
+              "name": "Stack Rank",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.StackRank"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.StateChangeDate",
+              "name": "State Change Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.StateChangeDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ActivatedDate",
+              "name": "Activated Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ActivatedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ActivatedBy",
+              "name": "Activated By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ActivatedBy"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ClosedDate",
+              "name": "Closed Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ClosedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ClosedBy",
+              "name": "Closed By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ClosedBy"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ResolvedBy",
+              "name": "Resolved By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ResolvedBy"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ResolvedDate",
+              "name": "Resolved Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ResolvedDate"
+            }
+          ],
+          "fieldInstances": [
+            {
+              "defaultValue": null,
+              "helpText": "The sprint within which this task will be implemented",
+              "alwaysRequired": false,
+              "referenceName": "System.IterationPath",
+              "name": "Iteration Path",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationPath"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": true,
+              "referenceName": "System.IterationId",
+              "name": "Iteration ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationId"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ExternalLinkCount",
+              "name": "External Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ExternalLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel7",
+              "name": "Iteration Level 7",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel7"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel6",
+              "name": "Iteration Level 6",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel6"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel5",
+              "name": "Iteration Level 5",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel5"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel4",
+              "name": "Iteration Level 4",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel4"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel3",
+              "name": "Iteration Level 3",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel3"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel2",
+              "name": "Iteration Level 2",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel2"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.IterationLevel1",
+              "name": "Iteration Level 1",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.IterationLevel1"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel7",
+              "name": "Area Level 7",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel7"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel6",
+              "name": "Area Level 6",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel6"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel5",
+              "name": "Area Level 5",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel5"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel4",
+              "name": "Area Level 4",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel4"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel3",
+              "name": "Area Level 3",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel3"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel2",
+              "name": "Area Level 2",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel2"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AreaLevel1",
+              "name": "Area Level 1",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaLevel1"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.TeamProject",
+              "name": "Team Project",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.TeamProject"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Parent",
+              "name": "Parent",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Parent"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RemoteLinkCount",
+              "name": "Remote Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RemoteLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CommentCount",
+              "name": "Comment Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CommentCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.HyperLinkCount",
+              "name": "Hyperlink Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.HyperLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AttachedFileCount",
+              "name": "Attached File Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AttachedFileCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.NodeName",
+              "name": "Node Name",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.NodeName"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The area of the product to which this task contributes",
+              "alwaysRequired": false,
+              "referenceName": "System.AreaPath",
+              "name": "Area Path",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaPath"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RevisedDate",
+              "name": "Revised Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RevisedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ChangedDate",
+              "name": "Changed Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ChangedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Id",
+              "name": "ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Id"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": true,
+              "referenceName": "System.AreaId",
+              "name": "Area ID",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AreaId"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AuthorizedAs",
+              "name": "Authorized As",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AuthorizedAs"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "What the user will be able to do when this is implemented",
+              "alwaysRequired": true,
+              "referenceName": "System.Title",
+              "name": "Title",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Title"
+            },
+            {
+              "defaultValue": "To Do",
+              "helpText": "To Do = not started yet; Doing = work in progress; Done = work is complete",
+              "alwaysRequired": true,
+              "referenceName": "System.State",
+              "name": "State",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.State"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.AuthorizedDate",
+              "name": "Authorized Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AuthorizedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Watermark",
+              "name": "Watermark",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Watermark"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Rev",
+              "name": "Rev",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Rev"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.ChangedBy",
+              "name": "Changed By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.ChangedBy"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The reason why the task is in its current state",
+              "alwaysRequired": false,
+              "referenceName": "System.Reason",
+              "name": "Reason",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Reason"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "The person currently working on this task",
+              "alwaysRequired": false,
+              "referenceName": "System.AssignedTo",
+              "name": "Assigned To",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.AssignedTo"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.WorkItemType",
+              "name": "Work Item Type",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.WorkItemType"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CreatedDate",
+              "name": "Created Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CreatedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.CreatedBy",
+              "name": "Created By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.CreatedBy"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "Description of work that must be done for this task to be considered complete",
+              "alwaysRequired": false,
+              "referenceName": "System.Description",
+              "name": "Description",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Description"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.History",
+              "name": "History",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.History"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.RelatedLinkCount",
+              "name": "Related Link Count",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.RelatedLinkCount"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.Tags",
+              "name": "Tags",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.Tags"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardColumn",
+              "name": "Board Column",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardColumn"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardColumnDone",
+              "name": "Board Column Done",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardColumnDone"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "System.BoardLane",
+              "name": "Board Lane",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/System.BoardLane"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "Type of work involved",
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.Activity",
+              "name": "Activity",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.Activity"
+            },
+            {
+              "defaultValue": null,
+              "helpText": "An estimated amount of work remaining to complete this task",
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Scheduling.RemainingWork",
+              "name": "Remaining Work",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Scheduling.RemainingWork"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Scheduling.CompletedWork",
+              "name": "Completed Work",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Scheduling.CompletedWork"
+            },
+            {
+              "defaultValue": "2",
+              "helpText": "Level of importance. 1 = High Priority, 4 = Low Priority.",
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.Priority",
+              "name": "Priority",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.Priority"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.StackRank",
+              "name": "Stack Rank",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.StackRank"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.StateChangeDate",
+              "name": "State Change Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.StateChangeDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ActivatedDate",
+              "name": "Activated Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ActivatedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ActivatedBy",
+              "name": "Activated By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ActivatedBy"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ClosedDate",
+              "name": "Closed Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ClosedDate"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ClosedBy",
+              "name": "Closed By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ClosedBy"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ResolvedBy",
+              "name": "Resolved By",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ResolvedBy"
+            },
+            {
+              "defaultValue": null,
+              "alwaysRequired": false,
+              "referenceName": "Microsoft.VSTS.Common.ResolvedDate",
+              "name": "Resolved Date",
+              "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields/Microsoft.VSTS.Common.ResolvedDate"
+            }
+          ],
+          "transitions": {
+            "Doing": [
+              {
+                "to": "Doing",
+                "actions": null
+              },
+              {
+                "to": "Done",
+                "actions": [
+                  "Microsoft.VSTS.Actions.Checkin"
+                ]
+              },
+              {
+                "to": "To Do",
+                "actions": [
+                  "Microsoft.VSTS.Actions.StopWork"
+                ]
+              }
+            ],
+            "Done": [
+              {
+                "to": "Done",
+                "actions": null
+              },
+              {
+                "to": "Doing",
+                "actions": null
+              },
+              {
+                "to": "To Do",
+                "actions": null
+              }
+            ],
+            "To Do": [
+              {
+                "to": "To Do",
+                "actions": null
+              },
+              {
+                "to": "Done",
+                "actions": [
+                  "Microsoft.VSTS.Actions.Checkin"
+                ]
+              },
+              {
+                "to": "Doing",
+                "actions": [
+                  "Microsoft.VSTS.Actions.StartWork"
+                ]
+              }
+            ],
+            "": [
+              {
+                "to": "To Do",
+                "actions": null
+              }
+            ]
+          },
+          "states": [
+            {
+              "name": "To Do",
+              "color": "b2b2b2",
+              "category": "Proposed"
+            },
+            {
+              "name": "Doing",
+              "color": "007acc",
+              "category": "InProgress"
+            },
+            {
+              "name": "Done",
+              "color": "339933",
+              "category": "Completed"
+            }
+          ],
+          "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItemTypes/Task"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "list_work_item_type_options",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "list_work_item_type_options--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

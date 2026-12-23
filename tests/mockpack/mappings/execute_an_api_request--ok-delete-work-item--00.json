@@ -1,0 +1,114 @@
+{
+  "name": "execute_an_api_request ok-delete-work-item step 0",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/7b5e151a-0dc4-50fd-b691-360f35f13756/oauth2/v2.0/token"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-ms-request-id": "2bcb48ac-6f67-5539-b12c-25a1261ad38d"
+    },
+    "jsonBody": {
+      "token_type": "Bearer",
+      "expires_in": 3599,
+      "ext_expires_in": 3599,
+      "access_token": "REDACTED"
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "execute_an_api_request",
+      "case": "ok-delete-work-item",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "exchange": {
+        "query": {},
+        "request_headers": {
+          "accept": "*/*",
+          "content-type": "application/x-www-form-urlencoded"
+        },
+        "request_body": "grant_type=client_credentials&client_id=dad70caa-d6ff-5f0d-91a5-5132280a09d1&client_secret=REDACTED&scope=db58b3cd-5e34-57fb-94d1-f6d802c976ce%2F.default"
+      },
+      "host": "login",
+      "case_meta": {
+        "config": {
+          "server_url": "https://dev.azure.com",
+          "organization": "example-org",
+          "project": "Testing",
+          "auth_type": "Entra ID Service Principal",
+          "tenant_id": "7b5e151a-0dc4-50fd-b691-360f35f13756",
+          "client_id": "dad70caa-d6ff-5f0d-91a5-5132280a09d1",
+          "client_secret": "REDACTED",
+          "api_version": "7.1",
+          "verify_ssl": true
+        },
+        "params": {
+          "method": "DELETE",
+          "endpoint": "/Testing/_apis/wit/workitems/24",
+          "query_params": {
+            "api-version": "7.1"
+          }
+        },
+        "variant": "delete-work-item",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "id": 24,
+          "type": "Issue",
+          "name": "mockpack throwaway issue (updated)",
+          "project": "Testing",
+          "deletedDate": "12/18/2026 3:59:35 PM",
+          "deletedBy": "example-app <1042e084-5f2d-5933-98d4-a3066448a38b>",
+          "code": 200,
+          "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/recyclebin/24",
+          "resource": {
+            "id": 24,
+            "rev": 4,
+            "fields": {
+              "System.AreaPath": "Testing",
+              "System.TeamProject": "Testing",
+              "System.IterationPath": "Testing",
+              "System.WorkItemType": "Issue",
+              "System.State": "To Do",
+              "System.Reason": "Added to backlog",
+              "System.CreatedDate": "1970-01-01T15:57:20.627Z",
+              "System.CreatedBy": "example-app <1042e084-5f2d-5933-98d4-a3066448a38b>",
+              "System.ChangedDate": "1970-01-01T15:59:35.7Z",
+              "System.ChangedBy": "example-app <1042e084-5f2d-5933-98d4-a3066448a38b>",
+              "System.CommentCount": 1,
+              "System.Title": "mockpack throwaway issue (updated)",
+              "Microsoft.VSTS.Common.StateChangeDate": "1970-01-01T15:57:20.627Z",
+              "Microsoft.VSTS.Common.Priority": 2,
+              "System.Description": "throwaway",
+              "System.Tags": "mockpack"
+            },
+            "multilineFieldsFormat": {
+              "System.Description": "html"
+            },
+            "_links": {
+              "self": {
+                "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/recyclebin/24"
+              },
+              "workItemType": {
+                "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/workItemTypes/Issue"
+              },
+              "fields": {
+                "href": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/fields"
+              }
+            },
+            "url": "https://dev.azure.com/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wit/recyclebin/24"
+          }
+        },
+        "error": null
+      }
+    }
+  },
+  "scenarioName": "execute_an_api_request--ok-delete-work-item",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

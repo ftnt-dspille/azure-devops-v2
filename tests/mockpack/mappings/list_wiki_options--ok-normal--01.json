@@ -1,0 +1,65 @@
+{
+  "name": "list_wiki_options ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/example-org/Testing/_apis/wiki/wikis",
+    "queryParameters": {
+      "api-version": {
+        "equalTo": "7.1"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8; api-version=7.1"
+    },
+    "jsonBody": {
+      "value": [
+        {
+          "id": "e191f9c3-8cba-5d4e-b6cb-ae7ab362860c",
+          "versions": [
+            {
+              "version": "wikiMaster"
+            }
+          ],
+          "url": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_apis/wiki/wikis/e191f9c3-8cba-5d4e-b6cb-ae7ab362860c",
+          "remoteUrl": "{{pack.base_url}}/ado/example-org/b18cbae1-a287-570a-bf94-5fc4c88bc1aa/_wiki/wikis/e191f9c3-8cba-5d4e-b6cb-ae7ab362860c",
+          "type": "projectWiki",
+          "name": "sample-wiki",
+          "projectId": "b18cbae1-a287-570a-bf94-5fc4c88bc1aa",
+          "repositoryId": "e191f9c3-8cba-5d4e-b6cb-ae7ab362860c",
+          "mappedPath": "/"
+        }
+      ],
+      "count": 1
+    },
+    "transformers": [
+      "response-template"
+    ]
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "list_wiki_options",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "api-version": "7.1"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      },
+      "host": "ado"
+    }
+  },
+  "scenarioName": "list_wiki_options--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}
